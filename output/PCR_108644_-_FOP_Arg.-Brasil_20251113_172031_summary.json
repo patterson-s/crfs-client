@@ -1,0 +1,598 @@
+{
+  "document_id": "PCR 108644 - FOP Arg.-Brasil",
+  "timestamp": "20251113_172031",
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "chunk_id": "PCR 108644 - FOP Arg.-Brasil_000",
+      "document_name": "PCR 108644 - FOP Arg.-Brasil.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Highlights"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate analyses found no substantive content in the source text. The text consists only of a section heading (\"Project Highlights\") and a question prompt. No actual results, outputs, or outcomes were described, and therefore no outcomes—immediate or intermediate—could be identified with any level of evidence. All outcomes were marked as \"present: false\" in both analyses."
+    },
+    {
+      "chunk_id": "PCR 108644 - FOP Arg.-Brasil_001",
+      "document_name": "PCR 108644 - FOP Arg.-Brasil.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Highlights"
+        },
+        {
+          "level": 2,
+          "text": "Policy Impact"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Southern civil society organizations (FIC Argentina and IDEC Brazil) were given prominent roles in national policy dialogues and regulatory processes, with FIC Argentina playing a technical and advocacy role in shaping one of the strongest FOP regulations globally, and IDEC participating in the official ANVISA committee. These represent southern perspectives being actively represented and influential in national policy development.",
+          "quote": "This was a major outcome given the technical and advocacy role played by FIC Argentina resulting in one of the strongest and most comprehensive regulations on healthy FOP food labelling globally",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Policy Impact"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Front of Package (FOP) labelling laws were adopted and implemented in both Argentina (November 2021) and Brazil (October 2020), representing concrete policy changes that promote healthy food systems. These policies were directly influenced by project partners who provided technical input and advocacy, with Argentina's law being one of the strongest and most comprehensive FOP regulations globally.",
+          "quote": "In Argentina the law was published in November 2021 Ley 27642 Promocion de la Alimentacion Saludable followed by the implementation decree 151/2022 Decreto 151/2022 published in March 2022. This was a major outcome given the technical and advocacy role played by FIC Argentina resulting in one of the strongest and most comprehensive regulations on healthy FOP food labelling globally.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Policy Impact"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern-led organizations (FIC Argentina and IDEC Brazil) played leading roles in national policy dialogues, with FIC Argentina providing legal rationale to counterbalance opposition and IDEC participating as part of the official ANVISA committee. These organizations were key actors in shaping national policy debates and decisions on food systems.",
+          "quote": "In Brazil, IDEC also played a relevant role as part of the committee convened by ANVISA in the development of the new policy.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Policy Impact"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+      "document_name": "PCR 108644 - FOP Arg.-Brasil.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Highlights"
+        },
+        {
+          "level": 2,
+          "text": "Strong Knowledge Translation Strategy"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research evidence in Argentina and Brazil on food labeling policies, including original scientific evidence on FOP labeling effectiveness and cost analysis of healthy diets. This research explicitly informs climate-resilient and healthy food systems policy.",
+          "quote": "FIC Argentina was the only organization in the country that provided local original new scientific evidence demostrating the effectiveness of the warning FOP labelling model as an outcome of the results provided by the project.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Strong Knowledge Translation Strategy"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers from multiple government branches and ministries gained improved understanding of food labeling policy solutions through extensive engagement. FIC participated in over 30 meetings with decision-makers and 10 policy dialogues, directly improving policymakers' understanding of effective food policy solutions.",
+          "quote": "FIC was engaged in more then 30 meetings with decision makers from the Legislative Branch and representatives from the Ministry of Health, Ministry of Commerce and Ministry of Agriculture. It was engaged in 10 policy dialogues at the Senate and Congress and was in charge of the review and recommendations made to eight draft bills, including the bill that was approved.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Strong Knowledge Translation Strategy"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "Multiple equitable partnerships and networks were formed to deliver innovations and share knowledge on healthy food systems, including the National Coalition to Prevent Obesity in Children convened by UNICEF and FIC Argentina with PAHO, FAO, and civil society organizations, demonstrating strong collaborative capacity.",
+          "quote": "UNICEF and FIC Argentina convened the National Coalition to Prevent Obesity in Children that played a very active advocacy role, with the support of PAHO, FAO and multiple civil society organizations.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Strong Knowledge Translation Strategy"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Southern organizations gained significant representation in key regional and national policy dialogues. FIC Argentina became the first civil society organization with access to Mercosur meetings on FOP nutritional policy, while regional events promoted southern perspectives in food labeling policy debates.",
+          "quote": "FIC Argentina was the first civil society organization with access to the Mercosur meetings where the FOP nutritional policy was discussed.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Strong Knowledge Translation Strategy"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The research directly informed the adoption and implementation of Front-of-Package food labelling policies in both Argentina and Brazil. FIC engaged in policy dialogues and reviewed draft bills including the approved legislation in Argentina, while IDEC participated in ANVISA's Working Group to plan new FOP policy in Brazil.",
+          "quote": "It was engaged in 10 policy dialogues at the Senate and Congress and was in charge of the review and recommendations made to eight draft bills, including the bill that was approved.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Strong Knowledge Translation Strategy"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern-led organizations (FIC Argentina and IDEC Brazil) demonstrated increased influence and leadership in regional and national policy dialogues. FIC became the first civil society organization with access to Mercosur meetings on FOP policy, while both organizations convened coalitions, led advocacy efforts, and organized regional events.",
+          "quote": "FIC Argentina was the first civil society organization with access to the Mercosur meetings where the FOP nutritional policy was discussed.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            },
+            {
+              "level": 2,
+              "text": "Strong Knowledge Translation Strategy"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108644 - FOP Arg.-Brasil_003",
+      "document_name": "PCR 108644 - FOP Arg.-Brasil.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Building of Capacities"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "Victoria Tiscornia's thesis work was published in a national journal of Public Health and explicitly contributed to political discussion of a new law. This represents high-quality, southern-based research evidence on food systems that informed policy solutions.",
+          "quote": "Victoria Tiscornia completed her Master's postgraduate training, her thesis work was published in the national journal of Public Health and contributed to the political discussion of the new law.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "FIC, a southern organization, secured an important grant from Bloomberg Philanthropies as a result of institutional strengthening supported by IDRC. This represents additional financial resources mobilized that amplify the impact of CRFS-related work.",
+          "quote": "FIC institutional strengthening process, supported by IDRC during this and previous projects, contributed to gain an important grant from Bloomberg Philantropies.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Victoria Tiscornia's published research contributed to the political discussion of a new law in Argentina. This demonstrates that project-generated evidence informed policy deliberations around legislation relevant to food systems and public health.",
+          "quote": "Victoria Tiscornia completed her Master's postgraduate training, her thesis work was published in the national journal of Public Health and contributed to the political discussion of the new law.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "FIC, a southern organization in Argentina, increased its legitimacy and leadership as a public health organization and strengthened institutionally to secure significant funding. This represents increased influence and recognition of a southern-led organization in health and food systems policy space.",
+          "quote": "The project enabled FIC to increase its legitimacy and leadership as a public health organization in Argentina. FIC institutional strengthening process, supported by IDRC during this and previous projects, contributed to gain an important grant from Bloomberg Philantropies.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Four outcomes were retained after applying resolution rules. \"Strengthening Diverse Southern Perspectives\" (immediate, moderate evidence) was excluded because it substantially overlaps with the stronger \"Southern Voice and Leadership\" (intermediate) outcome—both describe FIC's increased legitimacy and leadership. The intermediate outcome more precisely captures the organizational influence and recognition described. All retained outcomes have clear evidence of concrete changes with direct quotes supporting the claimed outcomes."
+    },
+    {
+      "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+      "document_name": "PCR 108644 - FOP Arg.-Brasil.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Building of Capacities"
+        },
+        {
+          "level": 2,
+          "text": "Binational Collaboration and Regional Networking"
+        }
+      ],
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced substantial southern-based research on front-of-package food labeling effectiveness, stakeholder arguments, cost analyses of healthy diets, and nutrient profiling systems. Multiple research protocols, reports, and peer-reviewed scientific articles were generated and disseminated openly to inform policy on healthy and sustainable food systems.",
+          "quote": "The two teams made relevant contributions by providing sound scientific outcomes in support of the new FOP food labelling policies at the national and regional level, by consolidating and disseminating the evidence as part of strong knowledge translation strategies",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The project demonstrably improved decision-makers' understanding of food system policy solutions through extensive knowledge translation activities, participation in policy dialogues, and dissemination of evidence on FOP labeling systems, stakeholder arguments, legal frameworks, and policy enablers/barriers that informed policy discussions.",
+          "quote": "The novel evidence-based policies promoting healthier food environments and empowering consumers to make healthier food choices will have a large-scale positive impact by contributing to reduce the epidemics of obesity and non communicable chronic diseases.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project consolidated binational collaboration between Argentina and Brazil teams and developed working links with multiple regional public health nutrition organizations (IECS Argentina, CLAS, CINUT-INTA Chile). These equitable partnerships strengthened southern organizations' leadership roles and contributed to the emergence of a Regional Community of Practice project.",
+          "quote": "A relevant outcome of the project was the consolidation of the binational collaboration and development of working links with other public health nutrition regional organizations such as IECS Argentina, the CLAS regional advocacy network, CINUT-INTA Chile and multiple others that joined the regional workshop.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project strengthened the leadership and legitimacy of southern organizations (FIC Argentina and IDEC Brazil) at national and regional levels in food systems policy dialogues. These organizations gained recognition and voice in regional and international policy discussions and were positioned as cutting-edge regional institutions.",
+          "quote": "This project contributed to strengthen the leadership role that IDEC Brazil plays at the national and regional level as a key organization with a sound approach to sustainable and healthy food systems.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project successfully mobilized additional financial resources from other funders including Bloomberg Philanthropies. FIC Argentina and IDEC became key partners of international organizations like UNICEF and PAHO/WHO, which implies additional resource mobilization that amplified the program's impact.",
+          "quote": "FIC Argentina and IDEC have emerged as key partners of international organizations as UNICEF and PAHO/WHO and have accessed to funding from other donors as Bloomberg Philanthropies.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project contributed directly to the approval and adoption of new front-of-package food labelling policies in both Argentina and Brazil. These concrete policy changes at the national level promote healthy food systems, with the project playing a key role that exceeded expectations.",
+          "quote": "The results go beyond the expectations in terms of the role played by the project in the two countries in support of the approval of the two new FOP food label policies.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern-led organizations (FIC Argentina and IDEC Brazil) achieved increased influence and leadership in national and regional policy dialogues. These organizations emerged as key partners of international organizations (UNICEF, PAHO/WHO), demonstrating institutional recognition of southern actors as leaders in regional and global policy spaces.",
+          "quote": "This project contributed to strengthen the leadership role that IDEC Brazil plays at the national and regional level as a key organization with a sound approach to sustainable and healthy food systems.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Building of Capacities"
+            },
+            {
+              "level": 2,
+              "text": "Binational Collaboration and Regional Networking"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108644 - FOP Arg.-Brasil_005",
+      "document_name": "PCR 108644 - FOP Arg.-Brasil.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project consolidated evidence on the comparative cost of accessing food according to nutritional contributions in Latin America and the Caribbean. This research output directly informed evidence-based advocacy efforts at national and regional levels on food systems and equity issues.",
+          "quote": "the consolidation of evidence on the comparative cost of access to food according to its nutritional contributions demonstrated IDRC's success in selecting this route of work for effective evidence-based advocacy at the national and regional levels",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Through a strategy of sensitization, research institutions successfully positioned food labeling and consumption information as central to development policy among decision-makers and actors in two countries. This represents enhanced understanding of food system policy solutions among policy-relevant audiences.",
+          "quote": "The strategy of sensitization of actors used by the research institutions, positioning this theme as a central component in the management of development policies at the domestic level and of international insertion of these two countries in food markets, was a creative and effective spring to achieve the rapid visibility of a necessary and effective solution.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "Two research institutions in Latin America were selected and supported to collaborate at the regional level, subsequently integrating into a new regional community of practice with enhanced capacities. This demonstrates successful formation and strengthening of networks among southern-based organizations.",
+          "quote": "The subsequent generation and integration of these two research institutions, with more experience and enhanced capacities, in a new community of practice at the regional level, augurs a successful trajectory in the expected advances in this field of informed food consumption at the regional and global levels.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Research evidence on food labeling and consumption was used to position this issue as a central component in the management of development policies at the domestic level in two Latin American countries, as well as in their international food market positioning. This demonstrates integration of CRFS-relevant approaches into national policy frameworks.",
+          "quote": "The strategy of sensitization of actors used by the research institutions, positioning this theme as a central component in the management of development policies at the domestic level and of international insertion of these two countries in food markets, was a creative and effective spring to achieve the rapid visibility of a necessary and effective solution.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Two Latin American research institutions with enhanced capacities and experience were integrated into a regional community of practice, positioning them for successful advancement of informed food consumption issues at regional and global levels. This represents increased influence and leadership of southern organizations in broader food systems dialogues.",
+          "quote": "The subsequent generation and integration of these two research institutions, with more experience and enhanced capacities, in a new community of practice at the regional level, augurs a successful trajectory in the expected advances in this field of informed food consumption at the regional and global levels.",
+          "chunk_id": "PCR 108644 - FOP Arg.-Brasil_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

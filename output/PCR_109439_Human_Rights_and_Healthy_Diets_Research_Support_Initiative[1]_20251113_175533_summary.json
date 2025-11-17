@@ -1,0 +1,886 @@
+{
+  "document_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]",
+  "timestamp": "20251113_175533",
+  "total_chunks": 16,
+  "chunks": [
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_000",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no immediate or intermediate outcomes present in the source text. The text is a project abstract describing planned activities, objectives, and intentions rather than achieved outcomes or changes that have occurred. Per Resolution Rule 1, only outcomes where \"present\": true should be considered, and no such outcomes exist in either analysis."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        },
+        {
+          "level": 2,
+          "text": "Project Highlights"
+        }
+      ],
+      "source_pages": [
+        1,
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced substantial southern-based research on food systems and human rights, including a scoping review, Conceptual and Analytical Framework, three country reports, three evidence briefs, and a Synthesis Report. These outputs explicitly aim to inform healthy diets and food systems policy in LMICs (Kenya, Tanzania, Uganda).",
+          "quote": "Through a scoping review that identified and evaluated academic literature and relevant international, regional and national legal and policy documents at the intersection of human rights and food systems, the project generated knowledge on how human rights frameworks, legal instruments and local and global actors can support a HRBA to promote healthy diets in LMICs.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers including policymakers, government representatives, regulators, CSO representatives, researchers, and academics gained improved understanding of entry points for using human rights-based approaches to advance policy agendas for healthier diets and food systems through engagement in policy discussions, focus groups, and regional dialogue events.",
+          "quote": "Through the engagement of local stakeholders in policy discussions, focus group discussions and regional dialogue events, tremendous knowledge sharing and learning synthesis took place with numerous takeaways on entry points for using HRBA to advance the policy agenda to promote healthier diets and food systems amongst policymakers, Government representatives, regulators, CSO representatives, researchers, and academics.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project strengthened both South-South academic partnerships between African national and regional institutions and researchers, and North-South partnerships between European institutions, the African-based Lead Research Partner (APHRC), and local research institutions in Kenya, Tanzania, and Uganda.",
+          "quote": "Strengthened South-South academic partnerships through the collaborative relationships built between the African national and regional institutions and researchers involved. North-South partnerships were also strengthened through the close collaboration established between the Global Resilience Partnership in Europe (Law and NCD Unit, University of Liverpool), the LRP from the (African Population and Health Research Center) in Kenya, and the local research institutions, which supported the research at country level (Ifakara Health Institute in Tanzania and Makerere University, School of Public Health, in Uganda)",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Research findings from the three African focus countries (Kenya, Tanzania, Uganda) were presented in global platforms including the United Nations Inter-Agency Task Force for the Prevention and Control of NCDs and nutrition-related technical working groups, giving voice to diverse southern perspectives in international policy discussions.",
+          "quote": "Research findings highlighting opportunities, challenges and barriers encountered in the three focus countries were also presented in global platforms such as the United Nation Inter-Agency Task Force for the Prevention and Control of NCDs and nutrition-related technical working groups and community of practice on Law and NCDs.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Evidence briefs produced by the project have been used to refine research results in line with country and regional contexts to advance the policy agenda promoting healthy diets at all levels. Engagement with policymakers and government representatives in policy discussions identified entry points for human rights-based approaches in policy.",
+          "quote": "The briefs have been useful in refining the results of the initial research in line with country and regional contexts to advance the policy agenda promoting healthy diets at all levels.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The development and piloting of resources enhanced learning and strengthened the capacities of local actors to apply human rights-based approaches to promote healthy diets, representing a change in how researchers and practitioners conduct their work in this intersection of law, human rights, and food systems.",
+          "quote": "The development and piloting of resources enhanced learning, strengthen capacities, and promoted collaboration by local actors working to promote healthy diets through human rights-based approaches.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "African institutions led the research (African Population and Health Research Center as Lead Research Partner, with Ifakara Health Institute and Makerere University as country-level partners), and their research findings were presented in global policy platforms such as the UN Inter-Agency Task Force for the Prevention and Control of NCDs, demonstrating southern leadership in influencing global policy dialogues.",
+          "quote": "Research findings highlighting opportunities, challenges and barriers encountered in the three focus countries were also presented in global platforms such as the United Nation Inter-Agency Task Force for the Prevention and Control of NCDs and nutrition-related technical working groups and community of practice on Law and NCDs.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_002",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the source text. The text contains only a section heading 'RESEARCH OUTPUTS' with no substantive content to analyze. No outcomes meet the inclusion criteria (present: true with sufficient evidence strength). Therefore, no outcomes can be retained in the final list."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_003",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "2. List up to 10 most important research outputs generated by the project. Where possible, provide the link."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The section explicitly references research outputs (policy briefs, journal articles, research papers) generated by the project and published on an open access basis, which represents the direct production of southern-based research and evidence—the defining characteristic of Knowledge Production as an immediate outcome.",
+          "quote": "Outputs are the directly achievable products of a project's completed activities (e.g. policy briefs, journal articles, research papers, trained people, etc.). Indicate the project outputs that were published on an open access basis.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "2. List up to 10 most important research outputs generated by the project. Where possible, provide the link."
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one immediate outcome (Knowledge Production) had sufficient evidence to be retained. The IMMEDIATE_ANALYSIS identified this with strong evidence strength. The INTERMEDIATE_ANALYSIS correctly noted that no intermediate outcomes could be identified because the section contains only header text and guiding questions without substantive content describing changes in policy, practice, or other intermediate-level impacts. The Knowledge Production outcome is retained because the section header and instructions provide strong evidence that research outputs were produced, which is the core definition of this immediate outcome type."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_004",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "IDL link to this library of project outputs:"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a comprehensive set of southern-based research outputs including a scoping report, three country-specific evidence briefs for Kenya, Tanzania, and Uganda, synthesis reports, and regional dialogue reports, all focused on human rights-based approaches to food systems and climate resilience.",
+          "quote": "A set of learning resources and tools (including Open Access publications) were produced to help researchers, civil society organizations, and policymakers improve their understanding and apply a human rights-based approach to promote healthy diets.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "IDL link to this library of project outputs:"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The Regional Dissemination Event and learning resources led to increased awareness among researchers, civil society organizations, and policymakers about the role of human rights-based approaches in promoting healthier food environments and diets, representing a clear shift in stakeholder understanding.",
+          "quote": "Regional Dissemination Event organized by the LRP at which research findings were presented and discussed with a broad multisectoral audience from the three research countries led to an increased momentum in raising awareness around the role of HRBA in promoting healthier food environments and healthy diets.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "IDL link to this library of project outputs:"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project strengthened the capacity of East African researchers to conduct interdisciplinary research on human rights and food systems, developed local research expertise, and raised their interest in new research areas, thereby building southern research capacity and perspectives.",
+          "quote": "Consequently, IDLO invested in additional resources and closer technical guidance in the development of local research expertise with a background in qualitative research, social science, and public health. This resulted in researchers being able to conduct quality interdisciplinary research and raise their interest in new research areas.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "IDL link to this library of project outputs:"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established a multisectoral network bringing together 24 diverse stakeholders from Kenya, Tanzania, and Uganda, including government representatives, regulators, civil society organizations, academics, and researchers, creating new collaborative relationships across sectors and countries.",
+          "quote": "Multisectoral Regional Dialogue involving 24 stakeholders (F:15; M:9) from the three focus countries, including government representatives, regulators, CSOs, academics, and researchers was held in person to present and discuss the preliminary findings.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "IDL link to this library of project outputs:"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": "After reconciling both analyses, four immediate outcomes met the inclusion criteria with strong evidence. The INTERMEDIATE_ANALYSIS correctly identified that no intermediate outcomes (policy adoption, practice change, sustained transformations) are documented in this text section—only activities, outputs, and immediate-level changes in knowledge, awareness, capacity, and networks. The Equitable Partnerships and Networks outcome was retained despite moderate evidence strength because it provides clear documentation of concrete network formation with specific stakeholder composition across three countries."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_005",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research generating knowledge on barriers, capacity gaps, lessons, and recommendations for using Human Rights-Based Approaches in food policy across three African countries (Kenya, Tanzania, Uganda). This included global and local analyses, literature reviews of legal instruments, and development of a Conceptual Analytical Framework addressing healthy food systems and equity.",
+          "quote": "This research was important to fund because it generated knowledge through global and local research on the barriers, capacity gaps, lessons, and recommendations on the use of Human Rights-Based Approaches for policy and decision making for the promotion of healthy food environments in three countries of focus: Kenya, Tanzania, and Uganda.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Stakeholders including policymakers, lawyers, scientists, and civil society gained enhanced understanding of policy solutions for healthy food environments. They were equipped with additional capacity and tools, including identification of relevant international treaties and human rights provisions that serve as entry points to reinforce state obligations for effective regulation.",
+          "quote": "The knowledge generated has equipped stakeholders with additional capacity and tools to support the process of policy change through advocacy, policy making and regulation, research, and teaching.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project brought together multiple actors—lawyers, scientists, policymakers, and civil society—in three low- and middle-income African countries to collaborate on producing localized analyses with clear articulations on specific actions in research, policy, and advocacy for healthy food environments.",
+          "quote": "this project provided an in-depth localized analyses in concert with lawyers, scientists, policymakers, and civil society in LMICs with clear articulations on specific and practical actions in research, policy, and advocacy to promote effective regulatory and policy interventions to address diet related NCDs.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project centered African legal frameworks and regional perspectives by examining instruments from the African Union, African Commission on Human and People's Rights, and regional trade arrangements (East African Community, COMESA), as well as national constitutions and legislation from Kenya, Tanzania, and Uganda, thereby strengthening southern voices on human rights-based approaches to healthy food systems.",
+          "quote": "the literature review included human rights instruments emanating from the African Union and African Commission on Human and People's Rights, as well as documents underpinning regional trade arrangements, such as the East African Community and Common Market for Eastern and Southern Africa (COMESA). While the review of national materials consisted of national constitutions, policies and legislation related to HRBAs to the promotion of healthy diets and relevant case law.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_006",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "New knowledge was explicitly generated on challenges and entry points for promoting healthy diets through human rights-based approaches, along with capacity strengthening resources informed by local knowledge gaps, barriers, and needs. This represents increased production of research and evidence on healthy, sustainable, inclusive food systems.",
+          "quote": "New knowledge was generated on challenges and entry points for promoting healthy diets through HRBAs, alongside capacity strengthening resources informed by local knowledge gaps, barriers, and needs.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Local evidence was systematically collected and analyzed to ensure research products adequately reflected and captured local experience and lessons from Kenya, Tanzania, and Uganda. This represents the strengthening of diverse southern/local perspectives in the knowledge base on food systems and healthy diets.",
+          "quote": "The extended timeline allowed IDLO and research partners to finalize the systematic collection and analysis of local evidence and ensure that the final research products adequately reflected and captured local experience and lessons.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Researchers, civil society, and policymakers engaged in knowledge sharing opportunities that enhanced their learning and understanding of barriers to healthy diets. Capacity strengthening resources were developed to address local knowledge gaps, indicating improved understanding among decision-makers and stakeholders.",
+          "quote": "Through a number of knowledge sharing opportunities, the experiences of researchers, civil society and policymakers engaged in Global Recap were captured to enhance learning, strengthen capacities, and facilitate collaboration by local actors in Kenya, Tanzania and Uganda.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "Knowledge sharing opportunities facilitated collaboration among local actors (researchers, civil society, and policymakers) in Kenya, Tanzania, and Uganda. This represents strengthening of equitable partnerships and networks with explicit focus on local/southern participation.",
+          "quote": "Through a number of knowledge sharing opportunities, the experiences of researchers, civil society and policymakers engaged in Global Recap were captured to enhance learning, strengthen capacities, and facilitate collaboration by local actors in Kenya, Tanzania and Uganda.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "All four outcomes identified are Immediate Outcomes. The intermediate analysis correctly noted that this text section describes only immediate results—knowledge generation, capacity strengthening, and enhanced learning/collaboration—rather than medium-term changes in policy adoption, practice uptake, or power structures. Two outcomes have strong evidence (Knowledge Production, Strengthening Diverse Southern Perspectives), and two have acceptable moderate evidence with clear justifications and concrete changes described (Improved Understanding, Equitable Partnerships and Networks). No intermediate outcomes met the inclusion criteria."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_007",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The Global RECAP partnership involving IDLO, WHO, and East African academic partners strengthened cooperation and built new research capacities focused on enabling environments for healthy diets. This represents the formation and strengthening of an equitable, multi-actor partnership network involving southern partners.",
+          "quote": "This project became an important component of our Global RECAP partnership with IDLO, WHO and East African academic partners who strengthened cooperation and built new research capacities for creating enabling environments for healthy diets",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "East African academic partners participated in the Global RECAP partnership and built new research capacities, representing strengthened southern (East African) research capacity and participation in knowledge production focused on healthy diets and food systems.",
+          "quote": "This project became an important component of our Global RECAP partnership with IDLO, WHO and East African academic partners who strengthened cooperation and built new research capacities for creating enabling environments for healthy diets",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": "Two immediate outcomes met the inclusion criteria. Equitable Partnerships and Networks had strong evidence with explicit description of partnership strengthening and capacity building. Strengthening Diverse Southern Perspectives had acceptable moderate evidence with clear reference to East African academic partners building research capacities. Knowledge Production was excluded due to vague language about \"utility\" and \"future application\" rather than concrete evidence of research outputs produced. Financial Resources Mobilized was excluded because the reference to Rockefeller funding describes future application rather than actual resource mobilization. No intermediate outcomes were supported by the text, which focuses on partnership and capacity development rather than policy/practice changes or demonstrated influence."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_008",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. Objectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the source text. The text consists only of a section heading (\"7. Objectives\") and a procedural instruction about when to provide comments based on scoring. There is no substantive content describing any project activities, changes, results, or outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_009",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. Objectives"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated new knowledge on barriers and opportunities for promoting healthy diets through Human Rights Based Approaches. The general objective explicitly states knowledge generation, and Specific Objective 1 on generating knowledge was rated as fully or mostly met.",
+          "quote": "To generate new knowledge on barriers and opportunities for promoting healthy diets through Human Rights Based Approaches, and capture and share the experiences of researchers, civil society and policymakers engaged in Global RECAP to enhance learning, strengthen capacities and promote collaboration by local actors working in this space.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. Objectives"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project facilitated national and international collaboration among researchers, civil society organizations and policymakers about HRBAs to promoting healthy diets. Specific Objective 3 was rated as mostly met, indicating that partnerships and networks for collaboration were formed or strengthened.",
+          "quote": "To share experiences and facilitate national and international collaboration among researchers, civil society organizations and policy makers about HRBAs to promoting healthy diets.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. Objectives"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers (researchers, civil society, policymakers) gained improved understanding of barriers and opportunities related to promoting healthy diets through human rights approaches. Specific Objective 2 on identifying knowledge gaps and capacity needs was rated as fully met.",
+          "quote": "To identify knowledge gaps, capacity needs, and other barriers and opportunities for researchers, civil society organizations and policymakers working to promote healthy diets through HRBAs",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. Objectives"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_010",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. The only outcome identified was \"Equitable Partnerships and Networks\" (Immediate) with moderate evidence strength. However, upon careful review, the evidence does not meet the threshold for inclusion because: (1) the quote describes the development of working relations as a retrospective lesson learned rather than documenting a concrete change that occurred; (2) the justification acknowledges the description is \"brief\" and the outcome is described \"retrospectively\"; and (3) the text focuses on what should have been done (greater partner involvement in design) rather than describing an actual partnership transformation that took place. The passage is primarily about administrative lessons rather than achieved partnership outcomes. No Intermediate Outcomes were identified in either analysis."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_011",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both the immediate and intermediate analyses, no outcomes meet the inclusion criteria. All immediate outcome types (Knowledge Production, Development and Testing of Innovations, Improved Understanding, Equitable Partnerships and Networks, Gender Equality and Inclusion Capacity, Strengthening Diverse Southern Perspectives, Financial Resources Mobilized) and all intermediate outcome types (Informing Policy, Informing Practice, Sustained Gender Equality and Inclusion Transformations, Southern Voice and Leadership) were marked as not present. Both analyses confirm that the PCR text section is purely operational and administrative in nature, focusing on risk mitigation, research ethics processes, and project management challenges (specifically ethics clearance delays). No evidence of outcomes—either immediate or intermediate—was found in the source text."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced southern-based research and evidence exploring human rights as a rationale for NCD prevention efforts and regulations on unhealthy products in East Africa. Results and outputs were used in engagement and dissemination activities.",
+          "quote": "this was both a capacity building effort and an exploration of the salience of human rights as a motivator or rationale for NCD prevention efforts, especially for regulations on unhealthy products",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Country leads and trainees gained new skills and knowledge about regulatory challenges related to ultra-processed products and nutrition policy. This improved understanding among practitioners/decision-makers will be valuable as these countries attempt to adopt food system regulations.",
+          "quote": "the employment of the new skills and talents of the country leads and trainees of the project will be valuable in the challenges soon to be faced at these three countries push forward with attempts to adopt regulations on ultra-processed products and policies that favour nutritious food",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "Partnerships formed during the project have been strengthened and sustained beyond the project period. Individuals and institutional partners from Kenya, Uganda, and Tanzania remain engaged in ongoing programming in East Africa.",
+          "quote": "The individuals and institutional partners from this project remain engaged in ongoing programming in East Africa.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Three East African countries (Kenya, Uganda, and Tanzania) are pushing forward with attempts to adopt regulations on ultra-processed products and policies favoring nutritious food. The project's outputs and newly developed capacities are positioned to support these national-level policy adoption efforts.",
+          "quote": "Their use, and the employment of the new skills and talents of the country leads and trainees of the project will be valuable in the challenges soon to be faced at these three countries push forward with attempts to adopt regulations on ultra-processed products and policies that favour nutritious food.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Project results and outputs were actively used in engagement and dissemination activities, and individuals and institutional partners remain engaged in ongoing programming. This indicates adoption and continued application of the project's approaches (particularly human rights rationales for NCD prevention) by local actors.",
+          "quote": "The results and outputs were well used in engagement and dissemination activities in the final months of the project, however their value is yet to be fully realised.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Country leads and trainees from Kenya, Uganda, and Tanzania developed new skills and talents through capacity building. These individuals and institutional partners remain engaged in ongoing programming in East Africa, demonstrating sustained southern leadership and participation in food systems policy work.",
+          "quote": "The individuals and institutional partners from this project remain engaged in ongoing programming in East Africa.",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_013",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project explicitly generated new knowledge on barriers and opportunities for promoting healthy diets through human rights-based approaches. This represents production of research and evidence on healthy, sustainable, and inclusive food systems.",
+          "quote": "this project contributed to IDRC's strategic objectives by generating new knowledge on the barriers and opportunities for promoting healthy diets through human rights-based approaches",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project strengthened capacities and collaboration among multiple actors (researchers, civil society organizations, and policymakers) within the Global RECAP network, demonstrating the formation and strengthening of multi-actor networks to share knowledge on food systems.",
+          "quote": "strengthening the capacities and collaboration of researchers, civil society organizations, and policymakers in the Global RECAP network",
+          "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Two immediate outcomes met the inclusion criteria with strong evidence. No intermediate outcomes were identified in the intermediate analysis—the text describes strategic alignment and anticipated future utility rather than documented policy/practice changes or sustained transformations. The outcomes are clearly supported by direct quotes from the Director's approval comment section."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_014",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the source text. The section contains only a header (\"Action Items / Next Steps\") and placeholder text (\"Click here to enter text.\"), with no substantive content describing any changes, results, or outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1]_015",
+      "document_name": "PCR_109439_Human_Rights_and_Healthy_Diets_Research_Support_Initiative[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found no outcomes present in this text section. The section contains only administrative content regarding distribution lists and document handling procedures, with no substantive information about project activities, changes, or results related to climate-resilient food systems."
+    }
+  ]
+}

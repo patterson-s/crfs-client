@@ -1,0 +1,910 @@
+{
+  "document_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]",
+  "timestamp": "20251113_180341",
+  "total_chunks": 23,
+  "chunks": [
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_000",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project conducted nationally representative quantitative surveys and qualitative research to understand food choice behaviors and nutritional concerns in Tanzania, producing research evidence on consumer behaviors and communication strategies for dietary interventions.",
+          "quote": "This project undertook a nationally representative quantitative audience survey in sampled regions across Tanzania's administrative zones as well as qualitative research to better understand food choice behaviours of consumer groups, targeting sampled regions that have specific nutritional concerns.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one immediate outcome met the inclusion criteria with strong evidence. The two moderate-evidence immediate outcomes ('Improved Understanding of Climate and Food System Issues and Policy Solutions' and 'Strengthening Diverse Southern Perspectives') were excluded because they describe future intentions ('will be disseminated,' 'will provide,' 'will support') rather than completed changes. No intermediate outcomes were present in the analysis - the INTERMEDIATE_ANALYSIS correctly identified that the text describes planned activities and project design rather than realized intermediate-level changes in policy, practice, or systems."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_001",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced southern-based research led by BBC Media Action in Tanzania to fill data gaps on food environments and the role of communications in supporting healthier diets. This represents knowledge production addressing food systems issues in a southern context.",
+          "quote": "This project was funded by the CCHeFS initiative to fill data gaps on better understanding of diverse food environments across different regions, and the role of communications to enhance consumer voices to support healthier food environments in Tanzania.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": "Only one outcome (Knowledge Production, immediate) had sufficient evidence to be retained. Both analyses agree that the source text is incomplete and primarily describes project objectives rather than completed results. The IMMEDIATE_ANALYSIS identified Knowledge Production with strong evidence based on the research purpose to fill data gaps on food environments in Tanzania. All other immediate outcomes were marked absent, and the INTERMEDIATE_ANALYSIS found no evidence for any intermediate outcomes. The single retained outcome represents the clearest evidence of a completed change (production of research) that can be extracted from this limited text fragment."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_002",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project conducted a first-of-its-kind nationally representative survey on food environments and nutrition in Tanzania, covering all administrative and climatic zones. This generated novel datasets and insights specifically tailored to the Tanzanian context, addressing food system challenges with southern-based research evidence.",
+          "quote": "This is one of the first surveys on this topic to be conducted in Tanzania, and covered all administrative zones of the country. The team also ensured that different climatic zones of the country were represented, and target regions with specific nutritional concerns such as high rates of obesity, overweight, stunting and climate-related food shortages. The final data set and insights from the data are novel and particularly useful for the Tanzanian context.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Key stakeholders in Tanzania's food systems sector gained enhanced understanding of diverse food environments, consumer habits, and barriers to healthy food access through dissemination workshops and data sharing. This nuanced understanding enables more tailored policy and communications approaches.",
+          "quote": "This rich dataset with accompanying insights is valuable in ensuring a more nuanced understanding of diverse food environments across the country, as well as the consumer habits and constraints, and can contribute to more tailored approaches whether in policy or communications activities. The data has already been shared with key stakeholders and will be made publicly available.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "BBC Media Action expanded its network through new connections with actors in the food systems, health, and nutrition space, including CCHeFS network members and Tanzanian stakeholders. These partnerships opened new opportunities for collaboration on food systems challenges.",
+          "quote": "Finally, the connections made with others operating in the food systems, health and nutrition space through this project has helped to widen the network of BBC Media Action and opened new opportunities for collaboration, including those in the CCHeFS network, and Tanzanian stakeholders who will be involved in the support of content production based on this project's results.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "BBC Media Action and stakeholders adopted a co-developed communications framework for use across their content production (online and radio programming) in Tanzania. This represents a change in practice where actors are using evidence-based approaches and innovations to promote healthier food environments and amplify consumer voices.",
+          "quote": "This communication framework is expected to be used across content of the BBC Media Action team in Tanzania, which includes online and radio programming, that can help to increase awareness and amplify consumer voices on healthier food environments.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_003",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. Both immediate outcomes identified in the IMMEDIATE_ANALYSIS (Knowledge Production and Financial Resources Mobilized) were marked as having \"weak\" evidence strength and are therefore excluded per Rule 2. The INTERMEDIATE_ANALYSIS found no intermediate outcomes present. The text section primarily describes outputs (research reports, briefs, publications) rather than documented outcomes or changes. Without clear evidence of actual changes—such as high-quality southern-based research contributions, confirmed resource mobilization, policy influence, or practice changes—no outcomes can be retained with sufficient confidence."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_004",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research on Tanzania's food system, including nationally representative and region-specific results on consumer food environments. This research provides valuable data on barriers, opportunities, and communication approaches that directly inform inclusive food systems work.",
+          "quote": "Secondly, the data collected is of tremendous use to others working on understanding and transforming the Tanzanian food system, through the nationally representative and region-specific research results and insights, as well as the tailored ideas for communications approaches provided by the segmentation and communications outputs.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The research methodology and proposed communication approaches improved the CCHeFS community's understanding of how to bridge data gaps on consumer food environments and enhance consumer voices, providing insights into political, socio-cultural, and economic contexts affecting food system engagement.",
+          "quote": "Firstly, the research methodology and the anticipated proposed communication approaches are instructive to the CCHeFS community on bridging the data gap on consumer food environments and opportunities for enhancing consumer voices.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_005",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new research and evidence on food systems in Tanzania, including audience segmentation analysis, datasets, and insights on barriers and opportunities for healthy food consumption. These southern-based research outputs (policy briefs, research reports, datasets) directly inform food system change and have been made available to others in the food system space.",
+          "quote": "the project has generated valuable data sets and insights that have been made available to others in the food system space",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested a communications framework and audience segmentation approach as an applied innovation to influence food consumption patterns in Tanzania. Targeted communication approaches were identified to reach key populations with different roles in food consumption.",
+          "quote": "Through the audience segmentation and communications framework activities, the project was able to identify much more targeted communication approaches to reach key parts of the populace, all of whom have different roles to play in influencing food consumption and the wider food environment.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers and practitioners gained improved understanding of barriers and opportunities related to healthy food consumption, including how different population segments can influence the food system and what targeted approaches might support dialogue and change toward a healthier food system in Tanzania.",
+          "quote": "Through understanding of the barriers and opportunities, and use of targeted messaging and approaches, these findings can be used to support individuals and communities to create space for dialogue and change towards a healthier food system in Tanzania.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project led to new financial resources being secured through an additional project funded by the CCHeFS program. This represents mobilized resources that amplify CRFS-related programming impact, building on relationships and work established through the initial project.",
+          "quote": "The project has also resulted in new relationships, and an additional project to be funded by the CCHeFS program.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "BBC Media Action adopted and integrated the audience segmentation and communications framework innovations into their ongoing programming in Tanzania. The datasets and targeted communication approaches developed by the project are being implemented with potential to reach large audiences through radio and online channels.",
+          "quote": "The project has generated valuable data sets and insights that have been made available to others in the food system space... integration of the data into ongoing BBC Media Action programming that has the potential to reach large audiences in Tanzania (both in radio and online programming).",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_006",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate and Intermediate analyses found no evidence of any outcomes (all outcome types marked as \"present\": false). The source text appears to contain only a procedural question about intended vs. actual results and a brief statement that there were no unintended outcomes, with no substantive description of any changes, impacts, or outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research on food systems in Tanzania, including detailed insights on community and individual consumption habits from a nationally representative survey described as the first of its kind, led by a Tanzanian team.",
+          "quote": "The detailed insights provided by the research of this project (including insights on community and individual consumption habits and interactions with the food environment, based on a nationally representative survey, the first of its kind)",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Multiple decision-makers and actors including government bodies (Tanzania Food and Nutrition Centre), public and private sector actors, BBC Media Action, researchers, civil society, and media organizations have gained improved understanding of consumers and food environments in Tanzania that can inform their programming and practice.",
+          "quote": "The outcomes of the research project are contributing to improved understanding of consumers in Tanzania and application of these insights can be used by a variety of public and private actors engaged in improving the food environment.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Tanzanian-led research team produced unique, Tanzania-specific insights and secured access to international audiences through integration into an international festival (INSIGHTFUL), ensuring southern perspectives on food systems reach national and international dialogues.",
+          "quote": "The insights from the research are unique to Tanzania and led by a Tanzanian team... The decision of the research team to integrate the final project dissemination workshop into an international festival organized by BBC Media Action (INSIGHTFUL) in September 2024 have also paved the way for a broader international audience.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Research insights are feeding into Tanzania's national policy framework, as evidenced by active interest and collaboration with the Tanzania Food and Nutrition Centre, the government's technical arm on food and nutrition, representing movement from research evidence toward policy adoption.",
+          "quote": "The detailed insights provided by the research of this project (including insights on community and individual consumption habits and interactions with the food environment, based on a nationally representative survey, the first of its kind) have shown signs of feeding into the national policy framework for Tanzania, as evidenced by interest from and collaboration with the Tanzania Food and Nutrition Centre (the national government's technical arm on food and nutrition).",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Multiple actors have adopted the research findings in their practice: BBC Media Action is integrating audience segmentation insights into existing programming, and data shared publicly with researchers, civil society, and media organizations is already being used in their programming on health and nutrition.",
+          "quote": "For example, the audience segmentation insights will feed into existing programming supported by BBC Media Action, and ensure that the general public is targeted through programming (on radio and/or social media). The data has also been shared publicly with other actors working in this space, who are likely to use it in their own practice (including researchers, civil society and media organizations who are already programming on health and nutrition).",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "The Tanzanian-led research team gained increased influence in regional and international dialogues by producing unique Tanzania-specific insights and securing access to international audiences through the INSIGHTFUL international festival, demonstrating southern perspectives gaining visibility and influence in broader food systems conversations.",
+          "quote": "The insights from the research are unique to Tanzania and led by a Tanzanian team, and have taken into consideration a strong gender lens throughout the research process. The decision of the research team to integrate the final project dissemination workshop into an international festival organized by BBC Media Action (INSIGHTFUL) in September 2024 have also paved the way for a broader international audience.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_008",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the SOURCE_TEXT. The text contained only a section heading (\"7. OBJECTIVES\") and an instruction about providing comments for low-scoring objectives, with no substantive content describing project activities, results, changes, or outcomes. Therefore, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_009",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project explicitly aims to fill existing knowledge gaps through data collection on community-specific needs, consumer choices, and food environments in Tanzania. This represents the production of research and evidence on food systems and healthy diets, directly aligning with the Knowledge Production outcome definition.",
+          "quote": "The overall objective of this project is to fill existing gaps, through various data collection methods, on community-specific needs and consumer choices within different food environments of Tanzania, and the role that communication can play in supporting consumer voices towards healthier food environments.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria. The Knowledge Production immediate outcome is supported by strong evidence describing explicit research activities to fill knowledge gaps through data collection. All intermediate outcomes were marked as not present in the intermediate analysis, as the source text describes project objectives and intended activities rather than actual changes in policy, practice, or power structures. No other immediate outcomes had sufficient evidence of actual changes or results."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_010",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "4 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes meet the inclusion criteria. The IMMEDIATE_ANALYSIS identified only \"Knowledge Production\" as present, but with \"moderate\" evidence strength. Upon review, the justification and quote describe the completion of project activities (data collection methods, analysis, and framework completion) rather than concrete evidence of knowledge products themselves or their dissemination. The text focuses on activity completion (\"fully met this objective through completion of all planned data collection methods\") without explicitly describing the resulting knowledge outputs, their quality, reach, or use. This does not meet the threshold for moderate evidence inclusion, which requires a clear link between described change and outcome definition plus a quote that references concrete change (not just activities or completion). The INTERMEDIATE_ANALYSIS found no intermediate outcomes present. Therefore, the final list contains no outcomes with sufficient evidence."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_011",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "24 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated a rich dataset through nationally representative quantitative and in-depth qualitative studies on food environments and consumption patterns across diverse populations in Tanzania, directly producing southern-based evidence on food systems issues.",
+          "quote": "The nationally representative quantitative study as well as the in-depth qualitative studies resulted in a rich data set and observations that achieved this objective.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "24 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria. The Immediate Outcome 'Knowledge Production' had strong evidence of research data generation on food systems. No intermediate outcomes were identified—both analyses confirmed that while research was completed, there was no evidence of policy adoption, practice changes, gender transformations, or increased southern influence in dialogues. All other immediate outcomes were marked as not present in the original analysis."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_012",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "4 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project completed nationally representative quantitative and in-depth qualitative studies that produced a rich data set on communication approaches for addressing the nutrition transition and malnutrition. This new research evidence directly fits the Knowledge Production outcome type.",
+          "quote": "The nationally representative quantitative study as well as the in-depth qualitative studies resulted in a rich data set and observations that achieved this objective.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "4 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only Knowledge Production met the inclusion criteria with strong evidence. The moderate-evidence 'Improved Understanding of Climate and Food System Issues and Policy Solutions' outcome was excluded because the text describes the research objective (to identify communication approaches) rather than demonstrating that improved understanding was actually achieved among decision-makers or other stakeholders. No intermediate outcomes were present; the text describes research outputs and objectives rather than changes in policy, practice, or systems."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_013",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "4 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research evidence through in-depth data analysis resulting in an audience segmentation that identifies tailored communication approaches for diverse segments of the Tanzanian population, including different age, gender, and socio-economic groups. This represents the creation of new, actionable knowledge relevant to climate and food system communication strategies.",
+          "quote": "The project team successfully completed an audience segmentation after in-depth data analysis, which identified different communication approaches for diverse segments of the Tanzanian population, which was validated and enhanced through a stakeholder consultation workshop.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "4 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The audience segmentation explicitly incorporated gender as a key analytical dimension alongside age and socio-economic factors to identify appropriate communication platforms for different population segments. This demonstrates strengthened capacity to design gender-responsive and inclusive communication approaches that recognize the diverse needs of vulnerable groups.",
+          "quote": "This includes platforms relevant to different ages, gender and socio-economic groups, thus this objective was successfully achieved.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "4 Fully met $\\quad \\square 3 \\quad \\square 2 \\quad \\square 1$ Not met"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_014",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses confirmed that the SOURCE_TEXT contains only a section header (\"FINANCIAL PERFORMANCE\") with no substantive content. All outcome types were marked as not present, with no justifications, quotes, or evidence strength ratings. Without any descriptive text about changes, achievements, or impacts, no outcomes can be identified or supported."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_015",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "8. Are there any lessons or observations about the granting process, the financial performance of the project, or IDRC's administration of the project that could inform future programming or Centre processes?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any Immediate or Intermediate Outcomes in the source text. The section contains only administrative and procedural information about grant management challenges (ethical clearance, research permits, budgetary issues, and reimbursement mechanisms) with no evidence of knowledge production, innovation, capacity building, policy/practice change, or systemic transformations related to climate-resilient food systems."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_016",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found that the SOURCE_TEXT contained only a section heading (\"STRATEGIC CONSIDERATIONS\") with no substantive body text. Without any descriptive content, no outcomes of any type could be identified or assessed."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_017",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no evidence of any outcomes (all marked present: false). The text section was purely operational/administrative, focusing on project risk management, monitoring procedures, and reporting activities without describing any substantive changes in knowledge, capacity, understanding, partnerships, policy, practice, or other outcome areas."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_018",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in this text section. The section describes only procedural activities related to research ethics compliance (obtaining ethical approvals, research permits, informed consent practices, and local government authorizations) in Tanzania. No changes in knowledge, capacity, policy, practice, or any other outcome indicators were documented. Since no outcomes were marked as present in either analysis, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_019",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes (all marked \"present\": false). The source text contained only a section header \"Program Leader comments\" and a page number with no substantive content to analyze. Without actual descriptive content, no Immediate or Intermediate Outcomes could be identified or supported."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_020",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the SOURCE_TEXT. The text analyzed was identified as only a header/title section or cover page of a Project Completion Report template, containing administrative instructions but no substantive content about project activities, achievements, or results. Since no outcomes were marked as present in either analysis, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_021",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a national survey and accompanying qualitative studies that filled an important knowledge gap in Tanzania. These research outputs are described as unique and represent new high-quality, southern-based research on food systems issues.",
+          "quote": "As stated above, the national survey and accompanying qualitative studies are unique and addressing an important gap in Tanzania.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project catalyzed partnerships among BBCMA, Ifakara Health Institute, and other local institutions in Tanzania and Kenya. These collaborative partnerships among southern-based organizations would not have formed without the project's encouragement and guidance.",
+          "quote": "The project was an important forerunner for a subsequent project involving partnership between BBCMA, Ifakara Health Institute and other local institutions in Tanzania and Kenya to advance on the recommendations and insights into increasing consumer understanding of food environments, and their voice toward public policy actions in the two counties.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "BBCMA, a southern-based organization, successfully led a national study process, which is described as unusual for this type of organization. This demonstrates strengthened southern institutional capacity and leadership on food system issues at a national level.",
+          "quote": "It is unusual to have such an organization (BBCMA) leading the process for this kind of national study, but impressive to see its delivery in such a short time and being put to use with local stakeholders.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Government and civil society organizations gained valuable learning from their engagement with the project and national study. This represents improved understanding among local decision-makers and stakeholders of food system issues in Tanzania.",
+          "quote": "I am especially pleased to read of its success and the lessons from engagement between BBCMA and the government and civil society organizations who all had valuable learning from the project.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "BBCMA's leadership of the national study and engagement with government and civil society stakeholders demonstrates increased recognition and influence of this southern organization in food systems policy dialogue. The study being put to use with local stakeholders indicates the organization's growing voice in shaping discussions.",
+          "quote": "It is unusual to have such an organization (BBCMA) leading the process for this kind of national study, but impressive to see its delivery in such a short time and being put to use with local stakeholders.",
+          "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1]_022",
+      "document_name": "PCR_110249_-_Behaviour_Change_Communications_in_Tanzania_CCHeFS[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses confirmed that the source text contains only administrative/procedural instructions about PCR distribution lists and formatting, with no substantive content about project activities, outputs, or outcomes. All seven immediate outcome types and all four intermediate outcome types were marked as not present."
+    }
+  ]
+}

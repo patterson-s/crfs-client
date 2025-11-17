@@ -1,0 +1,870 @@
+{
+  "document_id": "110096 PCR - Évaluation de l’impact socio-économique ",
+  "timestamp": "20251113_172558",
+  "total_chunks": 25,
+  "chunks": [
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _000",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Résumé du projet"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. Both immediate outcomes identified in the IMMEDIATE_ANALYSIS (Knowledge Production and Equitable Partnerships and Networks) were rated as 'moderate' evidence strength, but upon closer examination, they describe planned activities and intentions rather than concrete changes that have occurred. The text is prospective in nature (using phrases like 'se propose de mener' and 'permettra de'), describing what the project intends to do rather than what has been achieved. The quotes reference planned research and proposed partnerships, not completed research outputs or established collaborative relationships. Since the evidence does not demonstrate actual changes—only intentions and planned activities—these moderate-evidence outcomes do not meet the threshold for inclusion. No intermediate outcomes were identified as present in the INTERMEDIATE_ANALYSIS."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _001",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no present outcomes. The SOURCE_TEXT contains only a section header ('FAITS SAILLANTS DU PROJET') with no substantive content describing changes, results, or activities. Without descriptive content, no immediate or intermediate outcomes can be assessed or supported."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _002",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "1. Quels sont les cinq plus importants résultats (extrants ou incidences) de ce projet et en quoi se sont-ils avérés utiles ou novateurs?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality southern-based research evidence on livestock health in Senegal, including national-level estimates showing 357 billion FCFA in annual losses from animal diseases, characterization of 14 datasets on livestock production and health, and mapping of the data ecosystem for domestic ruminants—all directly contributing to climate resilience and food system knowledge.",
+          "quote": "Les estimations des charges liées aux maladies animales dans l'élevage agropastoral suggèrent que la santé animale engendre des pertes annuelles de l'ordre de 357 milliards de FCFA au niveau des exploitations, pour un cheptel actuel de 8,8 milliards de têtes (dans le seul secteur de l'élevage agropastoral).",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "1. Quels sont les cinq plus importants résultats (extrants ou incidences) de ce projet et en quoi se sont-ils avérés utiles ou novateurs?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Public and private decision-makers in Senegal gained improved understanding of barriers to food system resilience (specifically animal disease impacts on livestock) through capacity-building workshops that familiarized them with methodologies for estimating disease losses and relevant analytical tools, enabling them to better evaluate these losses.",
+          "quote": "Le projet a mis en œuvre des initiatives de renforcement des capacités visant à habiliter les acteurs publics et privés à mieux évaluer les pertes engendrées par les maladies animales au Sénégal. Ces initiatives comprenaient des ateliers de sensibilisation conçus pour familiariser les participants avec les méthodologies d'estimation des pertes et les outils analytiques pertinents.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "1. Quels sont les cinq plus importants résultats (extrants ou incidences) de ce projet et en quoi se sont-ils avérés utiles ou novateurs?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Two strong immediate outcomes were retained. \"Development and Testing of Innovations\" was excluded due to moderate evidence strength and lack of explicit documentation of vulnerable community involvement in the testing process. No intermediate outcomes were identified—the INTERMEDIATE_ANALYSIS correctly noted that the text describes activities, outputs, and early-stage capacity changes rather than adoption, implementation, or sustained transformations."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _003",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "EXTRANTS DE RECHERCHE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present. The source text contained only a section header in French (\"EXTRANTS DE RECHERCHE\" = \"Research Outputs\") with no substantive content describing changes, results, or activities. Without descriptive text or narrative evidence, no Immediate or Intermediate Outcomes could be identified."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _004",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "2. Énumérer jusqu'à dix des plus importants extrants de recherche découlant du projet. Fournir le lien si possible."
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a comprehensive mapping of the livestock data ecosystem in Senegal that provides a detailed overview of available datasets and sources, described as 'a valuable resource on which other studies using the GBADs approach can build.' This represents southern-based research output aimed at informing livestock health and food system resilience.",
+          "quote": "Une cartographie exhaustive de l'écosystème des données existantes sur l'élevage au Sénégal a été effectuée. Cette cartographie constitue une ressource précieuse sur laquelle d'autres études utilisant l'approche GBADs pourront s'appuyer.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "2. Énumérer jusqu'à dix des plus importants extrants de recherche découlant du projet. Fournir le lien si possible."
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Dashboard tools for estimating losses related to animal diseases were developed and tested with different actors in the livestock sector through practical, interactive workshops where participants worked directly with the tools and learned to use them effectively in their specific contexts.",
+          "quote": "Deux ateliers de formation ont été lancés à l'intention des différents acteurs du secteur de l'élevage, visant à les familiariser avec l'utilisation des tableaux de bord pour estimer les pertes liées aux maladies animales... Des sessions pratiques ont été organisées, permettant aux participants de travailler directement avec les tableaux de bord et d'apprendre à les utiliser efficacement dans leur contexte spécifique.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "2. Énumérer jusqu'à dix des plus importants extrants de recherche découlant du projet. Fournir le lien si possible."
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Livestock sector actors acquired practical skills to use dashboards for estimating animal disease losses through hands-on training sessions, enabling them to collect, analyze, and interpret relevant data and apply the tools effectively in their specific contexts. This represents early adoption of an innovation by practitioners.",
+          "quote": "Ces ateliers ont été conçus pour offrir une formation pratique et interactive, permettant aux participants d'acquérir les compétences nécessaires pour collecter, analyser et interpréter les données pertinentes en vue d'estimer les pertes. Des sessions pratiques ont été organisées, permettant aux participants de travailler directement avec les tableaux de bord et d'apprendre à les utiliser efficacement dans leur contexte spécifique.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "2. Énumérer jusqu'à dix des plus importants extrants de recherche découlant du projet. Fournir le lien si possible."
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": "Filtered out two moderate-evidence immediate outcomes: (1) 'Improved Understanding of Climate and Food System Issues and Policy Solutions' was excluded because the evidence overlaps significantly with 'Development and Testing of Innovations' and 'Informing Practice,' and the justification was weaker (training attendance rather than demonstrable understanding change); (2) 'Strengthening Diverse Southern Perspectives' was excluded because it relies on a planned future publication rather than a completed outcome. Retained three outcomes with strong or acceptable moderate evidence: Knowledge Production (strong evidence of concrete research output), Development and Testing of Innovations (strong evidence of tool testing with stakeholders), and Informing Practice (moderate evidence of skills acquisition and early adoption, with clear link to behavior change in practice)."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _005",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate analyses found no outcomes present in this text section. The section describes incomplete outputs (scientific articles and documents not finalized due to the short 8-month project timeframe) and future intentions rather than completed changes. There is no evidence of immediate outcomes (knowledge production, capacity building, partnerships, etc.) or intermediate outcomes (policy influence, practice change, etc.). Since no outcomes were marked as present in either analysis, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _006",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "RÉ́SULTATS DU PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS reported that the SOURCE_TEXT contained only a section header (\"RÉSULTATS DU PROJET\" / \"PROJECT RESULTS\") with no substantive content. All Immediate and Intermediate outcome types were marked as \"present: false\" with no justification, quotes, or evidence strength. Without actual descriptive text describing changes, activities, or results, no outcomes can be identified or coded."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _007",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research on livestock and animal health in Senegal, including development of a GBADs methodology approach, mapping of data ecosystems for agropastoral production, and quantified estimates of the economic impact of animal diseases. This research directly contributes to evidence on food systems in an African context.",
+          "quote": "Le projet GBADs au Sénégal a développé et démontré la faisabilité de l'approche GBADs pour estimer l'impact des maladies animales sur la production et les dépenses en utilisant des données existantes. Cela représente une contribution méthodologique importante pour évaluer l'impact des maladies animales dans des contextes similaires.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The quantified economic impact information raised awareness among decision-makers about animal health and agricultural productivity. The involvement of governmental stakeholders, scientists, and civil society in the research and presentation of results fostered significant engagement, demonstrating improved understanding among decision-makers.",
+          "quote": "Ces informations sont cruciales pour sensibiliser les décideurs et élaborer des politiques visant à améliorer la santé animale et la productivité agricole. L'implication des parties prenantes gouvernementales, scientifiques, et de la société civile dans le processus de recherche et de présentation des résultats a favorisé un engagement significatif et la possibilité d'informer les politiques publiques.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The engagement of governmental stakeholders in the research process and presentation of results fostered significant engagement and created the possibility of informing public policies. The project provided quantified estimates to decision-makers specifically to develop policies for improving animal health and agricultural productivity.",
+          "quote": "L'implication des parties prenantes gouvernementales, scientifiques, et de la société civile dans le processus de recherche et de présentation des résultats a favorisé un engagement significatif et la possibilité d'informer les politiques publiques.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The project developed and demonstrated a feasible GBADs approach that represents an important methodological contribution for assessing animal disease impacts in similar contexts. The approach can be applied to other animal species and production systems, opening pathways for future research and practice in various contexts.",
+          "quote": "Le projet GBADs au Sénégal a développé et démontré la faisabilité de l'approche GBADs pour estimer l'impact des maladies animales sur la production et les dépenses en utilisant des données existantes. Cela représente une contribution méthodologique importante pour évaluer l'impact des maladies animales dans des contextes similaires.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _008",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in this text section. The section contains only a brief meta-level statement in French indicating that \"results obtained are in line with those expected\" without describing any specific immediate or intermediate outcomes. No concrete changes, impacts, or evidence of any outcome type were identified. Therefore, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _009",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+        },
+        {
+          "level": 2,
+          "text": "6. En quoi ce projet a-t-il contribué à un ou à plusieurs objectifs stratégiques du CRDI ? <br> Veuillez référer au Plan stratégique 2015-2020 quand le projet a été développé et mis en œuvre au cours du cycle stratégique antérieur. <br> Veuillez référer à la Stratégie 2030 quand le projet a été développé et mis en œuvre au cours du nouveau cycle stratégique actuel. <br> Fournir des chiffres précis si possible."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses confirm that the source text contains only a section heading (Question 6) with an incomplete sentence about aligning with IDRC strategic objectives. No outcomes are marked as present in either analysis. The text describes intent or a template prompt rather than achieved results or observable changes. Therefore, no outcomes meet the inclusion criteria (present = true) for the final list."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _010",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+        },
+        {
+          "level": 2,
+          "text": "Investir dans la recherche et l'innovation de haute qualité"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new research and data on animal diseases and their economic impacts through collaboration between ISRA (a southern-based research institution in Senegal) and OMSA. The research involved systematic data collection to estimate impacts on livestock and socio-economic development, directly contributing to knowledge on food systems.",
+          "quote": "Il comportait une étape clé de collecte de données fiables sur les maladies animales et les dépenses qu'elles occasionnaient, afin d'estimer leurs impacts sur le secteur de l'élevage en particulier et sur le développement socio-économique en général.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Investir dans la recherche et l'innovation de haute qualité"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed computerized dashboards as digital tools for exploring and using animal disease data. These dashboards were demonstrated to local users, representing the development and feasibility testing of an innovation for estimating livestock disease losses.",
+          "quote": "Cette manifestation a ainsi offert l'opportunité d'initier les utilisateurs locaux à l'exploration et à l'utilisation de tableaux de bord informatiques qui ont été développés dans le cadre du projet.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Investir dans la recherche et l'innovation de haute qualité"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Through workshops and knowledge sharing, the project strengthened the capacities of various actors by providing them with tools and skills necessary for making relevant decisions about resource allocation in the livestock sector, representing improved understanding among decision-makers of food system issues.",
+          "quote": "Ce partage de connaissances a ainsi renforcé les capacités des différents acteurs, en leur offrant des outils et des compétences nécessaires pour des prises de décisions pertinentes visant à promouvoir une utilisation efficace des ressources dédiées au développement du secteur de l'élevage",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Investir dans la recherche et l'innovation de haute qualité"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established an equitable partnership between OMSA (representing the global GBADs Consortium) and ISRA (a southern-based research institution in Senegal) to collaboratively conduct research and develop tools for animal health, demonstrating meaningful southern institutional involvement.",
+          "quote": "Ce projet de recherche a été proposé et réalisé par les équipes de recherche du Consortium Global Burden of Animal Diseases (GBADs), représenté par l'Organisation Mondiale pour la Santé Animale (OMSA) en collaboration avec l'Institut Sénégalais de Recherches Agricoles (ISRA).",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Investir dans la recherche et l'innovation de haute qualité"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The project strengthened the capacities of various livestock sector actors by providing them with tools and skills for decision-making, suggesting adoption of the developed innovations (dashboards and databases) to inform their practice in promoting efficient resource use for livestock development.",
+          "quote": "Ce partage de connaissances a ainsi renforcé les capacités des différents acteurs, en leur offrant des outils et des compétences nécessaires pour des prises de décisions pertinentes visant à promouvoir une utilisation efficace des ressources dédiées au développement du secteur de l'élevage",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Investir dans la recherche et l'innovation de haute qualité"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _011",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes (all marked \"present\": false). The SOURCE_TEXT contains only a document header in French (\"RAPPORT DE FIN DE PROJET\" - Project Completion Report) and a single word fragment \"pertes\" (losses), with no substantive content describing activities, changes, or results. Without narrative content, it is impossible to identify any Immediate or Intermediate Outcomes."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _012",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "Mobiliser des alliances mondiales pour avoir un impact"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "Case studies were conducted in Ethiopia, Indonesia, and Senegal that produced research evidence on barriers to livestock development in developing countries, a key food systems issue. The research was Southern-based and addressed development challenges in low- and middle-income countries.",
+          "quote": "Dans l'ensemble, ces études de cas ont soutenu les efforts visant à mieux comprendre les obstacles au développement de l'élevage dans les pays en développement.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RAPPORT DE FIN DE PROJET"
+            },
+            {
+              "level": 2,
+              "text": "Mobiliser des alliances mondiales pour avoir un impact"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "A collaborative partnership was established between global research institutions (World Organisation for Animal Health, University of Liverpool, CIRAD) and local Senegalese organizations (Institut Sénégalais de Recherches Agricoles, Direction des Services Vétérinaires, and other Senegalese teaching and research institutions) to deliver research on livestock development with increased effectiveness.",
+          "quote": "Cette proposition de recherche impliquait la collaboration d'institutions de recherche faisant partie du Consortium Global Burden of Animal Diseases, telles que l'Organisation Mondiale pour la Santé Animale, I'Université de Liverpool et le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD), en partenariat avec des organismes locaux tels que l'Institut Sénégalais de Recherches Agricoles et la Direction des Services Vétérinaires, ainsi que des institutions sénégalaises d'enseignement et de recherche, pour une efficacité accrue.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RAPPORT DE FIN DE PROJET"
+            },
+            {
+              "level": 2,
+              "text": "Mobiliser des alliances mondiales pour avoir un impact"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _013",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "7. OBJECTIFS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the SOURCE_TEXT. The text consists solely of a section header and project objectives statement in French that describes the intended purpose and evaluation methodology of the project, but contains no evidence of actual changes, results, or outcomes achieved. Without any outcomes marked as present, none could be retained for the final synthesis."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _014",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "$\\boxtimes 4$ Pleinement atteint $\\square 3 \\quad \\square 2 \\quad \\square 1$ N'a pas été atteint"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS, no outcomes meet the inclusion criteria. All immediate outcomes (7 total) and all intermediate outcomes (4 total) are marked as \"present\": false. The source text is a French-language PCR fragment containing only structural/administrative elements: an achievement rating checkbox, placeholder text for observations, and a statement of project objective (estimating animal disease burden in agropastoral settings). Neither analysis found evidence of any actual changes, results, or outcomes—only a description of what was intended. Without any outcomes marked as present, there is nothing to filter by evidence strength or consolidate, and therefore the final outcomes list is empty."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _015",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "$\\boxtimes 4$ Pleinement atteint <br> $\\square 3$ <br> $\\square 2$ <br> $\\square 1$ N'a pas été atteint"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present (all marked \"present\": false). The source text describes only planned activities or objectives (organizing a workshop, training local partners, engaging with partners) without evidence of actual changes or results achieved. Without documented changes—such as knowledge produced, partnerships formed, improved understanding, or influence on policy or practice—no immediate or intermediate outcomes can be identified. The text is activity-focused rather than outcome-focused and lacks information about whether objectives were achieved and what changes resulted."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _016",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "$\\boxtimes 4$ Pleinement atteint <br> $\\square 3$ <br> $\\square 2$ <br> $\\square 1$ N'a pas été atteint"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no substantive content in the source text—only a checkbox form indicating achievement level and a placeholder for observations. Without descriptive narrative evidence of changes, activities, or outcomes, no Immediate or Intermediate Outcomes can be assessed or retained."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _017",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both the Immediate and Intermediate analyses, no outcomes meet the inclusion criteria. Both analyses found that all outcome types were marked as \"present\": false. The source text describes only a completed project activity (mapping the ecosystem of secondary data for agropastoral production in Senegal) without providing evidence of any actual changes, results, or outcomes—either immediate or intermediate. The observations field is empty, offering no additional detail about downstream effects. Without evidence of concrete changes (such as knowledge produced, partnerships formed, policy informed, or practice changed), no outcomes can be retained in the final list."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _018",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "RENDEMENT FINANCIER"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. The only outcome marked as present was \"Equitable Partnerships and Networks\" (Immediate) with moderate evidence strength. However, upon closer examination, this outcome does not meet the threshold for inclusion because: (1) the justification relies heavily on inference rather than explicit evidence of equitable partnership characteristics, (2) the quote describes only the fact that a collaboration occurred (\"première collaboration\") without demonstrating concrete changes in partnership capacity or equity, and (3) both analyses note that the text focuses on administrative/contractual aspects rather than substantive partnership outcomes. The moderate evidence is insufficient given that the text does not clearly describe partnership equity, balanced roles, or concrete collaborative delivery of innovations. No intermediate outcomes were identified as present in either analysis."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _019",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The text describes the establishment of the first collaboration between IDRC and the World Organisation for Animal Health (OIE), explicitly noting that it paves the way for future projects. This represents a new partnership network in the context of livestock innovation and food systems.",
+          "quote": "Ce projet représente la première collaboration entre le CRDI et l'Organisation Mondiale pour la Sante Animal. Permettant ainsi de tisser les voies pour d'autre projets futurs.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RAPPORT DE FIN DE PROJET"
+            },
+            {
+              "level": 2,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _020",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced southern-based research providing economic estimates of animal disease impacts on small ruminant livestock in Senegal. This research explicitly aimed to inform decision-making and policy development for animal health and agricultural productivity in a low- and middle-income country.",
+          "quote": "le projet a contribué à la recherche en fournissant des estimations économiques des impacts des maladies animales, aidant ainsi à la prise de décision et à l'élaboration de politiques pour améliorer la santé animale et la productivité agricole au Sénégal.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers gained improved understanding of policy solutions related to animal health and agricultural productivity barriers. The economic estimates produced by the project explicitly helped with decision-making and policy formulation for improving food production systems.",
+          "quote": "le projet a contribué à la recherche en fournissant des estimations économiques des impacts des maladies animales, aidant ainsi à la prise de décision et à l'élaboration de politiques pour améliorer la santé animale et la productivité agricole au Sénégal.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Southern perspectives on animal health and food systems were represented in a global dialogue when the project was presented at the Global Burden of Animal Diseases (GBADs) conference in Senegal in June 2022, giving voice to Senegal-based research in international debates on animal disease control.",
+          "quote": "Un exemple concret de ces effort est le présent projet avec l'Organisation mondiale de la santé animale (anciennement l'OIE) qui a été présenté à la conférence Global Burden des maladies animales (GBADs) au Sénégal en juin 2022.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project provided economic impact estimates of animal diseases that directly assisted with decision-making and policy development processes to improve animal health and agricultural productivity in Senegal, representing concrete evidence of research informing policy dialogue and formulation.",
+          "quote": "le projet a contribué à la recherche en fournissant des estimations économiques des impacts des maladies animales, aidant ainsi à la prise de décision et à l'élaboration de politiques pour améliorer la santé animale et la productivité agricole au Sénégal.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _021",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        },
+        {
+          "level": 2,
+          "text": "Observations du directeur"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced country-level evidence on disease prevention in food animals important to the Senegalese population, explicitly intended to inform policy and investment prioritization. This represents southern-based research output with clear relevance to climate-resilient food systems.",
+          "quote": "this project contributed to the country level evidence required for prioritization of policy and investment in disease prevention in the food animals of most importance to the Senegalese population",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            },
+            {
+              "level": 2,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "A new partnership was developed with OIE (World Organisation for Animal Health) and the project maintained continued engagement with the local partner ISRA (Institut Sénégalais de Recherches Agricoles), contributing to alliance mobilization and adding value to the portfolio.",
+          "quote": "The project added value to the LVIF portfolio and contributed to our experience in mobilizing alliances via the new partnership developed with OIE.",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            },
+            {
+              "level": 2,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project generated country-level evidence specifically required for prioritization of policy and investment decisions in disease prevention at the national level in Senegal, directly contributing to policy decision-making processes relevant to climate-resilient food systems.",
+          "quote": "this project contributed to the country level evidence required for prioritization of policy and investment in disease prevention in the food animals of most importance to the Senegalese population",
+          "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _021",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            },
+            {
+              "level": 2,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _022",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Mesures à prendre/Prochaines étapes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS confirm that the SOURCE_TEXT contains only a section heading in French ('Mesures à prendre/Prochaines étapes' = 'Measures to take/Next steps') with no substantive content. The heading indicates a forward-looking section about future actions rather than achieved results. Without any descriptive text documenting changes, impacts, or results, no immediate or intermediate outcomes can be identified. All outcome types in both analyses were marked as \"present: false\" with no evidence provided."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _023",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Mesures à prendre/Prochaines étapes"
+        },
+        {
+          "level": 2,
+          "text": "Liste de distribution"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate analyses found zero outcomes present in this text section. The source text is purely administrative—a distribution list specifying report recipients—with no substantive content describing changes, achievements, or outcomes. No outcomes met the inclusion criteria (all had present=false)."
+    },
+    {
+      "chunk_id": "110096 PCR - Évaluation de l’impact socio-économique _024",
+      "document_name": "110096 PCR - Évaluation de l’impact socio-économique .pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Mesures à prendre/Prochaines étapes"
+        },
+        {
+          "level": 2,
+          "text": "Observations"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present (all marked \"present\": false). The source text contains only administrative instructions in French about document attachments and confidentiality—purely procedural metadata with no substantive content about program activities, changes, or outcomes. No evidence of immediate or intermediate outcomes exists in this text section."
+    }
+  ]
+}

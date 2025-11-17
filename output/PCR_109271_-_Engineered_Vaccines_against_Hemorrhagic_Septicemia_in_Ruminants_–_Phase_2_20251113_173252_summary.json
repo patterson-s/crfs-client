@@ -1,0 +1,790 @@
+{
+  "document_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2",
+  "timestamp": "20251113_173252",
+  "total_chunks": 22,
+  "chunks": [
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_000",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS, no outcomes meet the inclusion criteria. Both analyses indicate that this text section is a project abstract describing only background, context, objectives, and planned activities. No immediate outcomes (such as Knowledge Production, Development and Testing of Innovations, etc.) are present, and no intermediate outcomes (such as Informing Policy, Informing Practice, etc.) are documented. The text represents project setup information and hypotheses rather than achieved results or changes. All outcome types were marked as \"present: false\" with no justification, quotes, or evidence strength provided. Therefore, no outcomes are retained in the final list."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_001",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no present outcomes because the SOURCE_TEXT contains only a section header (\"PROJECT HIGHLIGHTS\") and a page marker with no substantive content. There is no evidence of any immediate or intermediate outcomes in this text section."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_002",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research evidence on cattle hemorrhagic septicemia through phylogenetic analysis, gene sequencing of local African strains, and studies on immune response duration. This generated southern-based knowledge on climate-resilient livestock systems relevant to smallholder farmers.",
+          "quote": "The team conducted studies to determine dose response and duration of antibody responses of Bos taurus. The serum anti-PmSLP antibodies were present for up to three years after immunization.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested a vaccine innovation (HS-PmSLP antigen) for livestock protection, achieving proof-of-concept with high protection rates against hemorrhagic septicemia. This represents successful testing of a livestock health innovation for smallholder farming systems.",
+          "quote": "The team achieve proof-of-concept with up to 100% protection against P. multocida serotypes B and E with a homologous and heterologous challenge in Bos indicus.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_003",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+        },
+        {
+          "level": 2,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found no substantive content in the SOURCE_TEXT—only a section header \"RESEARCH OUTPUTS\" with no descriptive text, data, or evidence of any changes or outcomes. Without actual content, no Immediate or Intermediate Outcomes can be identified or coded."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_004",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+        },
+        {
+          "level": 2,
+          "text": "2. List up to 10 most important research outputs generated by the project. Where possible, provide the link."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality peer-reviewed research outputs on novel vaccine development for livestock diseases (Pasteurella multocida), generating new scientific evidence for animal health innovations that support climate-resilient food systems. Multiple open-access publications in reputable journals demonstrate strong evidence of knowledge generation.",
+          "quote": "Reverse vaccinology-based identification of a novel surface lipoprotein that is an effective vaccine antigen against bovine infections caused by Pasteurella multocida. PLOS Pathogens, 2023 (open access). Vaccination with PmSLP-3, a surface lipoprotein from Hemorrhagic Septicemia causing strains of Pasteurella multocida, elicits long-term, robust protection against serogroup B and E strains in cattle. Frontiers in Immunology, 2024 (open access).",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            },
+            {
+              "level": 2,
+              "text": "2. List up to 10 most important research outputs generated by the project. Where possible, provide the link."
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established and strengthened partnerships between the research team and diverse actors including global and local vaccine manufacturers, commercialization consultants, and government agencies. The engagement with an Indian manufacturer particularly demonstrates equitable north-south collaboration for advancing livestock health innovations.",
+          "quote": "The team conducted several meetings with both global and local vaccine manufacturers, commercialization consultants, as well as government agencies to develop strategies for vaccine commercialization. The team is in negotiations with a manufacturer from India, who is interested on taking the product towards commercialization.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            },
+            {
+              "level": 2,
+              "text": "2. List up to 10 most important research outputs generated by the project. Where possible, provide the link."
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "A vaccine manufacturer from India has expressed concrete interest in commercializing the developed vaccine product, representing adoption by a private sector actor who would implement and scale the innovation. While negotiations are ongoing, this demonstrates a clear pathway from research to practice uptake by industry actors.",
+          "quote": "The team is in negotiations with a manufacturer from India, who is interested on taking the product towards commercialization.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            },
+            {
+              "level": 2,
+              "text": "2. List up to 10 most important research outputs generated by the project. Where possible, provide the link."
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_005",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+        },
+        {
+          "level": 2,
+          "text": "3. If appropriate, explain why outputs were not completed or were of poor quality. Provide an explanation of why the project did not create quality outputs. It is not necessary to go through each output of the project."
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced scientific knowledge in bacteriology, immunology, vaccinology, and molecular genetics that was disseminated at conferences. While the evidence is moderate (lacking explicit connection to climate-resilient food systems), the text clearly describes completed research outputs and knowledge generation that was shared with students, PIs, and investors.",
+          "quote": "This project generated important information that contributes to scientific knowledge in the areas of bacteriology, immunology, and vaccinology, as well as molecular genetics.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            },
+            {
+              "level": 2,
+              "text": "3. If appropriate, explain why outputs were not completed or were of poor quality. Provide an explanation of why the project did not create quality outputs. It is not necessary to go through each output of the project."
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": "Only one outcome met inclusion criteria. Knowledge Production (immediate) was retained with moderate evidence strength because it describes a concrete change (generation of scientific knowledge) with clear dissemination activities. However, both analyses note this project appears to focus on basic science research without clear connections to the CRFS program's climate-resilient food systems focus. No intermediate outcomes were supported by the evidence; the text describes research outputs rather than policy influence, practice adoption, or transformative changes in gender equality or southern voice."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_006",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. The IMMEDIATE_ANALYSIS was empty, and all intermediate outcomes in INTERMEDIATE_ANALYSIS were marked as not present. The text fragment was noted as too brief and incomplete to assess any outcomes, appearing unrelated to CRFS programming."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_007",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found no present outcomes. The SOURCE_TEXT contained only a section header with no substantive content describing any changes, results, or evidence that would support the identification of any outcomes."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_008",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 3,
+          "text": "4. How does the project contribute to the field of study / research area?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The only outcome marked as present in the immediate analysis was \"Knowledge Production,\" but it was coded with \"weak\" evidence strength due to the lack of explicit connection to climate resilience, food systems, or CRFS framework priorities. Per Rule 2, outcomes with weak evidence strength are excluded. The intermediate analysis found no intermediate outcomes present. Therefore, no outcomes from this text section meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_009",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 3,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research evidence on vaccine efficacy under LMIC field conditions in Ethiopia, specifically demonstrating that the HS-PmSLP antigen maintained efficacy despite suboptimal transportation scenarios. This represents southern-based research contributing to livestock health innovation for climate-resilient food systems.",
+          "quote": "data from the protection studies at NVI prove that despite these suboptimal transportation conditions, the efficacy of the lyophilized protein was maintained. These are scenarios that are likely to occur during use of vaccines in the field in LMIC countries, so while this was not a formal study of stability, it provided a good indication that HS-PmSLP will maintain its efficacy under field use conditions.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 3,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The Ethiopian National Veterinary Institute (NVI) directly conducted protection studies and challenge experiments to test the HS-PmSLP vaccine innovation designed for LMIC contexts. This represents substantive southern institution engagement in developing and testing a livestock health innovation relevant to smallholder farmers.",
+          "quote": "data from the protection studies at NVI prove that despite these suboptimal transportation conditions, the efficacy of the lyophilized protein was maintained.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 3,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The collaboration between IDRC, the research team, and NVI demonstrated equitable partnership through shared decision-making on research protocols. IDRC's recommendation to modify experimental design shows meaningful engagement beyond funding, while NVI held substantive technical roles in vaccine testing, indicating balanced partnership roles.",
+          "quote": "IDRC recommended not to include NVI's commercial vaccine in the in vivo experiments and instead, to focus on increasing the number of animals per group by reducing the number of groups to obtain higher statistical power.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 3,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_010",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new research evidence addressing a knowledge gap regarding immune responses in younger cattle, demonstrating that antibody titers remain high for at least 18 months post-immunization. This represents increased production of research evidence on livestock health, a critical component of climate-resilient agriculture.",
+          "quote": "This was leaving a knowledge gap with younger animals, which are more susceptible to the disease. Therefore, it was decided to test immune responses of 3-month-old calves in Canada. The duration of immune response was also followed longer than planned, which provided important results, such as a high antibody titer for at least 18 months post-immunization.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested an improved immunization approach for livestock, specifically changing from homologous to heterologous challenge models to better predict protection in farm conditions. This represents refinement of an innovation relevant to smallholder livestock health in climate-vulnerable contexts.",
+          "quote": "Another important addition was changing the challenge model usually performed in Ethiopia with a homologous strain to a heterologous challenge. Protection against a heterologous challenge is important to prove efficacy and predict protection in farm conditions.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_011",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project successfully completed a proof-of-concept study on a novel recombinant protein vaccine technology for bovine hemorrhagic septicemia, producing new research evidence on an innovation relevant to climate-resilient food systems through improved animal health.",
+          "quote": "This was a discovery project, so it was not expected to have a finalized product at the end of the program. The expectation was to achieve a proof-of-concept study, and the team met this goal.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established equitable partnerships involving NVI (a southern-based government vaccine manufacturer with strong local farmer ties), LMIC companies including one in India interested in commercialization, and GALVmed, positioning southern actors in leadership and production roles for innovations supporting climate resilience.",
+          "quote": "This team involved NVI, which is a government funded vaccine manufacturing company. NVI's members have strong ties with local farmers. Additionally, this team has been in contact with LMIC's company, one of them, based in India, has shown great interest in producing and commercializing the vaccine.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "IDRC facilitated a connection with GALVmed, a UK-based funding agency, which is now actively interested in supporting future phases of vaccine development and is in negotiations with the team, representing additional financial resources mobilized to amplify the program's impact.",
+          "quote": "IDRC reached out to Global Alliance for Livestock Veterinary Medicines (GALVmed), a funding agency based in the UK that supports stakeholders to make livestock health products available, accessible, and affordable to people living in poverty. GALVmed is interested in continuing supporting the future phases of product development of this candidate vaccine and they are currently in negotiations with the team.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_012",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "7. OBJECTIVES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The SOURCE_TEXT contained only a section header (\"7. OBJECTIVES\") and a procedural instruction, with no substantive content describing any activities, changes, results, or outcomes. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes (all marked \"present\": false). Therefore, no outcomes meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_013",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 3,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found zero outcomes marked as present. The source text contains only self-assessment ratings for a veterinary vaccine development project with no descriptive evidence of changes, impacts, or outcomes aligned with the CRFS Outcome Pathway framework. No outcomes meet the inclusion criteria (present = true with acceptable evidence strength)."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_014",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no evidence of any outcomes (all marked present: false). The text section analyzed contains only administrative and financial management content—describing late report submissions, calculation errors, budget reconciliations, and procedural matters—without any evidence of development outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_015",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found that the source text contains only a section header (\"STRATEGIC CONSIDERATIONS\") with no substantive content describing any changes, results, or developments. Without descriptive text, no outcomes can be identified or supported."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_016",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "STRATEGIC CONSIDERATIONS"
+        },
+        {
+          "level": 2,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project successfully produced research findings on vaccine development against Hemorrhagic Septicemia affecting livestock in LMIC countries in Africa and Southeast Asia. The team developed a vaccine candidate using PmSLP antigen and investigated areas not originally planned, representing high-quality research addressing livestock health in vulnerable regions.",
+          "quote": "This allowed the team to succeed in their research, while investigating areas not originally planned but of great importance.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_016",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested a vaccine innovation (initially HSPmSLP/TpbA hybrid antigen, later adjusted to PmSLP antigen) for hemorrhagic septicemia. Challenge experiments were conducted at NVI to test the vaccine candidate designed for smallholder farmers' livestock in Africa and Southeast Asia.",
+          "quote": "NVI's contribution to the project was mainly challenge experiments. The technology was developed by the PIs from the University of Calgary and University of Toronto.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_016",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project successfully mobilized additional financial resources from GALVmed to continue vaccine development work. GALVmed expressed interest in continuing funding and potentially taking the vaccine to market, representing additional investment to amplify the program's impact beyond the original funding.",
+          "quote": "In an effort to continue funding this candidate vaccine, the PO reached out to diverse stakeholders, one of them being GALVmed. GALVmed has expressed interest on continuing funding this vaccine and hopefully, to take it to market.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_016",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        }
+      ],
+      "notes": "Three immediate outcomes met inclusion criteria with strong or acceptable moderate evidence. \"Equitable Partnerships and Networks\" was excluded because the evidence was moderate and raised concerns about limited NVI capacity rather than demonstrating clear equitable partnership formation. No intermediate outcomes were identified; the INTERMEDIATE_ANALYSIS correctly concluded that the text describes project implementation challenges and anticipated future outcomes rather than demonstrated intermediate changes in policy, practice, systems, or power."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_017",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no evidence of any outcome types being present in the source text. The text section addressed only research ethics management and approval processes for animal experiments—purely administrative/procedural content—with no evidence of changes in knowledge, capacity, understanding, partnerships, policy influence, practice change, or any other CRFS immediate or intermediate outcomes."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_018",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+        },
+        {
+          "level": 2,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality scientific research demonstrating proof-of-concept for a novel hemorrhagic septicemia vaccine with up to 100% protection against P. multocida serotypes. This represents new scientific knowledge that was subject to rigorous review and met regulatory standards.",
+          "quote": "The main key result was a proof-of-concept with up to $100 \\%$ protection against P. multocida serotypes B and E.1011; this is quite amazing results.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_018",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested an engineered vaccine innovation (HS-PmSLP/TpbA hybrid antigen) for hemorrhagic septicemia in ruminants, advancing it to proof-of-concept study acceptable to regulatory standards. This innovation directly supports climate-resilient livestock systems for smallholder farmers.",
+          "quote": "This specific LVIF project aimed to develop an engineered vaccines against hemorrhagic septicemia in ruminants and to advance the vaccine to a proof-of-concept study acceptable to regulatory standards.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_018",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "Following the successful proof-of-concept results, IDRC staff facilitated connections with BMGF and GALVmed, leading to additional funding secured from GALVmed to continue vaccine development and pursue commercialization. This represents new financial investment leveraged by the initial research.",
+          "quote": "Considering these results, IDRC staff worked to pursue this project through BMGF and GALVmed. The project was successful in securing funding with GALVmed to continue developing the vaccine and hopefully commercializing it.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_018",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_019",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers (program managers and director) gained improved understanding of systemic barriers in livestock vaccine systems, specifically challenges with marketability and weaknesses in African manufacturing that limit vaccine access for livestock farmers. This understanding led to a programmatic response (new project 110698 on vaccine technology transfer and manufacturing capacity).",
+          "quote": "several of the LVIF projects highlighted the challenges with marketability of vaccines and the weaknesses in African manufacturing of vaccines that limit the African countries' ability to ensure that the vaccines of most importance reach a majority of livestock farmers.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "Additional financial resources were mobilized from GALVmed to continue and potentially scale the work initiated by the LVIF project. This represents external funding that amplifies the impact of the original CRFS/LVIF programming.",
+          "quote": "Should further success be realised through the now GALVmed-funded work this could have large economic value for farmers and for food systems resilience.",
+          "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_020",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the SOURCE_TEXT. The text contained only a section header \"Action Items / Next Steps\" with a placeholder prompt (\"Click here to enter text.\") and no substantive content. Therefore, no outcomes met the inclusion criteria (present=true with adequate evidence strength), and no outcomes can be retained in the final analysis."
+    },
+    {
+      "chunk_id": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2_021",
+      "document_name": "PCR 109271 - Engineered Vaccines against Hemorrhagic Septicemia in Ruminants – Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the text section. The text contains only administrative information about document distribution and formatting notes, with no substantive content describing project activities, results, or outcomes at either the immediate or intermediate level."
+    }
+  ]
+}

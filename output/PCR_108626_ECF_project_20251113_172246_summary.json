@@ -1,0 +1,327 @@
+{
+  "document_id": "PCR 108626 ECF project",
+  "timestamp": "20251113_172246",
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "chunk_id": "PCR 108626 ECF project_000",
+      "document_name": "PCR 108626 ECF project.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Highlights"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project successfully optimized an artificial tick feeding system (continuous flow in vitro system) that mimics natural feeding conditions and can replace the use of rabbits and cattle in ECF vaccine production. This innovation was tested and made functional for use in East Coast fever vaccine production, directly addressing climate-resilient livestock systems.",
+          "quote": "In this project, it was optimised as a system that mimics the ears of rabbits or cattle when ticks are feeding on blood in nature. That way, these animals can be spared in experiments or vaccine production that needs to feed ticks such as ECF vaccine production. With an appropriate parasite quantification system, this system can now be used in East Coast fever vaccine production resulting in reduction of animals used.",
+          "chunk_id": "PCR 108626 ECF project_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established and strengthened equitable partnerships between USDA (northern institution) and southern-based laboratories in Morocco and Malawi through successful technology transfer, training, and capacity building. These partnerships built leaders in ECF biotechnology and empowered southern organizations with the capacity and know-how to manage the new technology.",
+          "quote": "The transfer of the technology from the USDA in Washington State University facility to two labs in Morocco and Malawi was successfully carried out. It included training as well as building of leaders in the field of ECF biotechnology. In Morocco, a PhD student used the data for her studies. The two organisations now have the capacity and know-how to manage and use the technology.",
+          "chunk_id": "PCR 108626 ECF project_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Two laboratories in Morocco and Malawi have adopted the artificial tick feeding technology in their vaccine production practices, representing a concrete shift from animal-based to in vitro systems. The organizations now possess the capacity and know-how to manage and use this technology, changing how vaccine production actors work.",
+          "quote": "The transfer of the technology from the USDA in Washington State University facility to two labs in Morocco and Malawi was successfully carried out. It included training as well as building of leaders in the field of ECF biotechnology. In Morocco, a PhD student used the data for her studies. The two organisations now have the capacity and know-how to manage and use the technology.",
+          "chunk_id": "PCR 108626 ECF project_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern organizations in Morocco and Malawi received capacity building and leadership development in ECF biotechnology, empowering them with new technology and knowledge. This positions these southern institutions as capable actors in vaccine production technology, though the evidence focuses more on technical capacity than on influence in policy or decision-making spaces.",
+          "quote": "The transfer of the technology from the USDA in Washington State University facility to two labs in Morocco and Malawi was successfully carried out. It included training as well as building of leaders in the field of ECF biotechnology.",
+          "chunk_id": "PCR 108626 ECF project_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108626 ECF project_001",
+      "document_name": "PCR 108626 ECF project.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Highlights"
+        },
+        {
+          "level": 2,
+          "text": "Research Outputs"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [],
+      "notes": "No immediate or intermediate analyses were provided. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS inputs are empty objects with no outcomes to evaluate."
+    },
+    {
+      "chunk_id": "PCR 108626 ECF project_002",
+      "document_name": "PCR 108626 ECF project.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Outcomes"
+        }
+      ],
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced southern-based research on an in vitro tick feeding system for ECF vaccine production, contributing knowledge on more humane vaccine development methods that could reduce animal use. While not all objectives were met, concrete research outputs on vaccine development methods were generated.",
+          "quote": "The in vitro tick feeding system refined in the project is a tool for artificially feeding tick vectors of T. parva for isolation and quantification of sporozoites. The field of ECF vaccine manufacturing is challenged with a most cumbersome production process involving significant use of rabbits and cattle both during production and dose titration. An artificial system as the one described here would greatly reduce the number of animals used to produce the vaccine.",
+          "chunk_id": "PCR 108626 ECF project_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested an innovative in vitro tick feeding system for ECF vaccine production, with experiments progressing to successfully demonstrating infectivity in calves. The innovation aimed to create a more affordable and easier-to-produce vaccine for smallholder farmers.",
+          "quote": "The goal of this project was to use an innovative technology to improve the vaccine, making it easier to produce, more affordable, and easier to use... The team set up the experiments which progressed up to successfully demonstrating infectivity in calves.",
+          "chunk_id": "PCR 108626 ECF project_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established equitable north-south partnerships linking Washington State University with southern organizations (AU-CTTBD in Malawi, Clinglobal in Morocco) and researchers from Kenya, demonstrating IDRC's capacity to connect researchers across contexts to develop context-specific solutions for low- and middle-income countries.",
+          "quote": "It also highlights IDRC capacity to link northern and southern researchers to develop and implement innovative solutions that are specific for the Low- and Middle-income context.",
+          "chunk_id": "PCR 108626 ECF project_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project strengthened southern perspectives by convening an international meeting of ECF experts and parasitologists that shaped the research approach, and by engaging southern scientists at AU-CTTBD in Malawi and PhD students from Morocco and Kenya in vaccine development research.",
+          "quote": "The virtual international meeting of parasitologists and ECF experts that was convened in February 2021 clearly preferred an in vitro titration assay for the project which would have facilitated proper quantification of parasites... He was supported by 2 scientists, one at AU-CTTBD in Malawi and the other at Clinglobal in Morocco. The project also supported four female researchers: a post-doctoral scientist and a Master's student at Washington State University, a PhD student in Morocco, as well as a PhD student from Kenya.",
+          "chunk_id": "PCR 108626 ECF project_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project mobilized financial resources through a donor partnership involving IDRC, Global Affairs Canada, and the Bill and Melinda Gates Foundation. Additionally, Clinvet committed its own funds to complete further work after project closure, representing sustained resource mobilization beyond the original programming.",
+          "quote": "The project was funded through a donor-partnership program comprising IDRC, Global Affairs Canada (GAC) and the Bill and Melinda Gates Foundation (BMGF)... Clinvet has agreed to use its own funds to complete this step.",
+          "chunk_id": "PCR 108626 ECF project_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108626 ECF project_003",
+      "document_name": "PCR 108626 ECF project.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project explicitly involved developing and testing vaccine innovations for livestock diseases (ECF), including work on innovative ways of producing vaccines and strategies for effective vaccine manufacturing processes. Although the innovation did not fully succeed, development and testing activities clearly occurred.",
+          "quote": "This call sought innovative projects that can improve current vaccines including those involving innovative ways of producing vaccines, and which would have capacity for large scale adoption in the LVIF target countries.",
+          "chunk_id": "PCR 108626 ECF project_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Program leadership demonstrated improved understanding of successful vaccine development requirements. They learned that strategies for effective vaccine or manufacturing processes must be more ambitious and extend beyond laboratory work, and recognized the need for stronger milestones, more frequent monitoring, and consideration of all aspects of product development.",
+          "quote": "For example, one additional lesson for LVIF from this project is that strategies for an effective vaccine or manufacturing process (against ECF or any disease) must be more ambitious and extend beyond laboratory work.",
+          "chunk_id": "PCR 108626 ECF project_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The research team strengthened its capacity to promote gender equality, successfully balancing the number of women in the research team with IDRC Program Officer support. Additionally, programmatic-level learning occurred about how to integrate gender in a more systematic way across the portfolio of projects.",
+          "quote": "With IDRC PO support and encouragement, the team successfully balanced the number of women in the research team (and had opportunity to do more).",
+          "chunk_id": "PCR 108626 ECF project_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The Animal Health team and IDRC changed their organizational practices for managing innovation and R&D projects, adopting risk mitigation practices from the private sector. The program immediately applied lessons to improve how they support product development projects, including developing stronger milestones, more frequent monitoring, and considering all aspects of product development.",
+          "quote": "The program approach of LVIF also allows the team to apply the lessons into the program immediately. For example, one additional lesson for LVIF from this project is that strategies for an effective vaccine or manufacturing process (against ECF or any disease) must be more ambitious and extend beyond laboratory work.",
+          "chunk_id": "PCR 108626 ECF project_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Sustained Gender Equality and Inclusion Transformations",
+          "justification": "The programmatic approach enabled a structural change in how gender is integrated across IDRC's portfolio. Rather than project-by-project integration, the program now systematically integrates gender across the entire portfolio of projects, representing an institutional shift toward embedding gender equality in climate-resilient food systems work.",
+          "quote": "At the programmatic level, the integration of upstream and downstream initiatives also provides the ability to integrate elements, such as gender, in a more systematic way across the portfolio of projects as opposed to project by project.",
+          "chunk_id": "PCR 108626 ECF project_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108626 ECF project_004",
+      "document_name": "PCR 108626 ECF project.docx",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found that the text section contains only administrative information (distribution lists and confidentiality notes) with no substantive content about project outcomes, results, or changes. No outcomes were marked as present in either analysis."
+    }
+  ]
+}

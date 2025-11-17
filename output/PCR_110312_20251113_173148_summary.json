@@ -1,0 +1,487 @@
+{
+  "document_id": "PCR 110312",
+  "timestamp": "20251113_173148",
+  "total_chunks": 14,
+  "chunks": [
+    {
+      "chunk_id": "PCR 110312_000",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The LVIF program supports the development of affordable livestock vaccines targeting diseases that impact smallholder farmers (both women and men), representing innovation development designed to benefit vulnerable communities. This outcome has strong evidence.",
+          "quote": "The Livestock Vaccine Innovation Fund (LVIF) supports the development of affordable livestock vaccines, targeting diseases that impact women and men livestock smallholders, and facilitates their access and use at scale.",
+          "chunk_id": "PCR 110312_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "After applying the resolution rules, only one outcome had sufficiently strong evidence to be retained. The 'Development and Testing of Innovations' outcome was supported by strong evidence showing explicit vaccine innovation development for smallholder farmers. Three moderate-evidence immediate outcomes were excluded: 'Knowledge Production' (described dissemination activities rather than the production of new research outputs), 'Improved Understanding' (described knowledge exchange activities but lacked evidence of concrete changes in understanding), and 'Equitable Partnerships and Networks' (described networking opportunities but lacked evidence of strengthened partnerships or networks). No intermediate outcomes were identified as present in either analysis."
+    },
+    {
+      "chunk_id": "PCR 110312_001",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        },
+        {
+          "level": 2,
+          "text": "Project Highlights"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The event facilitated production and sharing of research outputs and evidence from the LVIF program focused on livestock vaccine development in LMICs, including lessons on vaccine development for various diseases, women empowerment and gender in vaccine delivery, and regulatory matters—all relevant to climate-resilient livestock systems in food security contexts.",
+          "quote": "To share lessons from vaccine development of various livestock diseases in LMICs",
+          "chunk_id": "PCR 110312_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "IDRC decision-makers gained improved understanding of what works and what doesn't in livestock vaccine programming, including barriers and effective solutions. The feedback provided concrete considerations for future program design addressing livestock health challenges in food systems.",
+          "quote": "This engagement was useful as the participants shared information on what went well regarding the LVIF program, what could be improved, and the considerations that IDRC should pay attention to in the future when designing similar programs.",
+          "chunk_id": "PCR 110312_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The Final Learning Event brought together and strengthened a diverse network of over 30 participants from 14 countries spanning the Global South (Kenya, Ethiopia, Vietnam, Ghana, Sri Lanka, South Africa, Mauritius, Morocco, Zambia) and North, facilitating knowledge-sharing partnerships for livestock innovations relevant to climate-resilient food systems.",
+          "quote": "The LVIF Final Learning Event brought together over 30 participants drawn from the following countries: Kenya, Australia, Ethiopia, Vietnam, Ghana, Sri Lanka, Canada, South Africa, Mauritius, Morocco, Zambia, USA, Switzerland, and the U.K.",
+          "chunk_id": "PCR 110312_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The event provided a platform for southern-based researchers and practitioners from multiple LMICs to share their perspectives on vaccine development, regulatory matters, and program design considerations. They actively contributed views on what should be considered in future IDRC programming, demonstrating representation of diverse southern perspectives in dialogue about livestock health research.",
+          "quote": "The participants engaged in and contributed to knowledge sharing about the LVIF program. This engagement was useful as the participants shared information on what went well regarding the LVIF program, what could be improved, and the considerations that IDRC should pay attention to in the future",
+          "chunk_id": "PCR 110312_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern-led organizations and participants from LMICs across multiple countries actively shaped program feedback and future directions for IDRC, providing substantive input on program design considerations including product development, scaling, regulatory matters, and program flexibility, demonstrating their influence in shaping future programming decisions.",
+          "quote": "These considerations included the following: IDRC should include product process development and scaling up of successful research projects...There should be more involvement with the private laboratories and research organizations...Set realistic timelines for projects...There is needed flexibility in contract negotiations...Inter-lab exchange learning programs for research managers",
+          "chunk_id": "PCR 110312_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            },
+            {
+              "level": 2,
+              "text": "Project Highlights"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 110312_002",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The LVIF Final Learning Event brought together over 30 participants from 14 countries across Africa, Asia, North America, Europe, and Australia for knowledge sharing about the program. This multi-country, multi-stakeholder gathering represents the formation or strengthening of a network for knowledge exchange on livestock vaccine innovation relevant to climate-resilient food systems.",
+          "quote": "the LVIF Final Learning Event brought together over 30 participants drawn from the following countries: Kenya, Australia, Ethiopia, Vietnam, Ghana, Sri Lanka, Canada, South Africa, Mauritius, Morocco, Zambia, USA, Switzerland, and the U.K. These participants engaged in and contributed knowledge sharing about the LVIF program.",
+          "chunk_id": "PCR 110312_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "A panel discussion at the International Veterinary Immunological Symposium featured representatives from four LVIF projects, titled 'From the bench to the Market; Livestock Vaccine Development in and for Law and middle-income countries (LMIC).' This provided a platform for LMIC-focused livestock vaccine development perspectives to be represented in an international scientific dialogue space.",
+          "quote": "within the International veterinary immunological symposium (IVIS) (https://ivis2023.org/), a two hour and thirty minutes panel discussion was organized, featuring representatives from four chosen Livestock Vaccine Innovation Fund (LVIF) projects. The title of the panel was: From the bench to the Market; Livestock Vaccine Development in and for Law and middle-income countries (LMIC).",
+          "chunk_id": "PCR 110312_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 110312_003",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Outcomes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "LVIF grantees produced and synthesized research evidence on livestock vaccine interventions by sharing successes, lessons learned, gaps, and bottlenecks across Africa, South Asia, and Southeast Asia. This knowledge exchange represents concrete research output on climate-resilient food systems.",
+          "quote": "The LVIF grantees shared with each other successes, lessons, learnt, gaps, and bottlenecks with regards to Livestock Vaccine work in Africa, South Asia, and Southeast Asia where LVIF had been funding interventions.",
+          "chunk_id": "PCR 110312_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "IDRC program managers and decision-makers gained improved understanding of effective program solutions and lessons learned from livestock vaccine interventions, which will inform future programming decisions on climate-resilient food systems.",
+          "quote": "LVIF grantees also shared information that may be useful in improving IDRC programming and the design of similar programs in the future",
+          "chunk_id": "PCR 110312_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The cross-regional knowledge sharing among LVIF grantees working across Africa, South Asia, and Southeast Asia demonstrates the strengthening of partnerships and networks among southern-based actors focused on livestock vaccine innovations relevant to climate resilience.",
+          "quote": "The LVIF grantees shared with each other successes, lessons, learnt, gaps, and bottlenecks with regards to Livestock Vaccine work in Africa, South Asia, and Southeast Asia",
+          "chunk_id": "PCR 110312_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 110312_004",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Outcomes"
+        },
+        {
+          "level": 2,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The symposium dissemination activity brought together researchers and stakeholders from target countries and presented 'high potential for knowledge and experience sharing,' indicating that participants gained improved understanding of climate and food system issues through the sharing of LVIF project results.",
+          "quote": "Dissemination of results at the symposium, which included many researchers and stakeholders from the target countries of the LVIF projects, presented a high potential for knowledge and experience sharing.",
+          "chunk_id": "PCR 110312_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Outcomes"
+            },
+            {
+              "level": 2,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "After applying resolution rules, only one outcome met inclusion criteria. The two outcomes marked as weak evidence (Equitable Partnerships and Networks, Strengthening Diverse Southern Perspectives) were excluded per Rule 2. The moderate-strength outcome (Improved Understanding) was retained because it has clear justification linking the symposium's knowledge-sharing function to improved understanding among researchers and stakeholders, and the quote directly references concrete dissemination and sharing activities. No intermediate outcomes were present in the analysis, so none were included in the final list."
+    },
+    {
+      "chunk_id": "PCR 110312_005",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Outcomes"
+        },
+        {
+          "level": 2,
+          "text": "7. ObJectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS report that the source text contains only a section header (\"7. ObJectives\") and a procedural instruction, with no substantive content describing any outcomes, changes, activities, or results. All outcome types in both analyses are marked as \"present: false\" with null justifications, quotes, and evidence strength. Therefore, no outcomes meet the inclusion criteria of being actually present with acceptable evidence strength."
+    },
+    {
+      "chunk_id": "PCR 110312_006",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Outcomes"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. The Immediate Analysis identified one potential outcome (Equitable Partnerships and Networks) but rated it as \"weak\" evidence strength, which does not meet the threshold for inclusion. The Intermediate Analysis found no present intermediate outcomes. Both analyses noted that the document section is a brief, incomplete project rating form for a livestock veterinary immunology symposium (LVIF) that lacks substantive description of outcomes or changes achieved. The content does not demonstrate clear CRFS relevance, and there is insufficient evidence of any concrete changes that would qualify as either immediate or intermediate outcomes under the CRFS Outcome Pathway framework."
+    },
+    {
+      "chunk_id": "PCR 110312_007",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no outcomes present in the source text. The text consists only of a brief administrative question about financial performance lessons with a one-word answer (\"No\"), containing no evidence of any immediate or intermediate outcomes related to climate-resilient food systems."
+    },
+    {
+      "chunk_id": "PCR 110312_008",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [],
+      "notes": "After reviewing both the Immediate and Intermediate analyses, no outcomes met the inclusion criteria. All outcome types were marked as \"present: false\" in both analyses. The text section under review describes only internal project management procedures (risk mitigation strategies and research ethics processes) without evidence of any immediate or intermediate outcomes. Both prior analyses consistently concluded that the content is purely procedural and administrative, with no described changes in knowledge, capacity, policy, practice, partnerships, or other outcome areas."
+    },
+    {
+      "chunk_id": "PCR 110312_009",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The final event disseminated findings from LVIF projects to an international symposium, documenting key objectives, achievements, and lessons learned. This represents the production and sharing of research evidence on livestock vaccines relevant to climate-resilient food systems.",
+          "quote": "The report of the final event highlights the key objectives, achievements, and lessons learned from the event, which facilitated knowledge exchange, collaboration, and reflection among researchers, IDRC staff, and external participants.",
+          "chunk_id": "PCR 110312_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers and stakeholders, including the Gates Foundation agriculture program director and veterinary network members, participated in knowledge exchange and panel discussions at the event. This engagement indicates improved understanding of livestock vaccine development issues and solutions relevant to climate-resilient food systems.",
+          "quote": "The event, held in Kruger Park, South Africa, aimed to share the findings of the LVIF projects with an international community of scholars and stakeholders engaged in veterinary immunology.",
+          "chunk_id": "PCR 110312_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The event brought together diverse stakeholders from research institutions, governance bodies, foundations, and the International Veterinary Vaccine Network, facilitating collaboration and dialogue. This convening strengthened partnerships and networks among actors engaged in livestock vaccine innovation for food systems.",
+          "quote": "The report of the final event highlights the key objectives, achievements, and lessons learned from the event, which facilitated knowledge exchange, collaboration, and reflection among researchers, IDRC staff, and external participants.",
+          "chunk_id": "PCR 110312_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 110312_010",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS confirm that the SOURCE_TEXT is a procedural/structural template section with no substantive content about project outcomes. All outcome types were marked as \"present: false\" in both analyses. No outcomes had sufficient evidence to be retained."
+    },
+    {
+      "chunk_id": "PCR 110312_011",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate and Intermediate analyses found no outcomes present in the source text. The section contained only a heading (\"Action Items / Next Steps\") with no substantive content to evaluate. Without any text describing achieved changes or results, no outcomes could be identified or supported with evidence."
+    },
+    {
+      "chunk_id": "PCR 110312_012",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes were present in either the immediate or intermediate analyses. Both analyses confirmed that the text section is purely administrative and procedural, containing only instructions about the internal distribution of the PCR document itself. There is no evidence of any program outcomes, changes, or impacts at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR 110312_013",
+      "document_name": "PCR 110312.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Notes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both immediate and intermediate analyses concluded that the source text contains only administrative notes about document annexes and confidentiality, with no substantive content describing program activities, changes, or results. All outcome types were marked as not present."
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "document_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2",
+  "timestamp": "20251113_172217",
+  "total_chunks": 17,
+  "chunks": [
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_000",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced significant research evidence on vaccine development for livestock disease control, including four peer-reviewed papers, two invited reviews, and a patent filing. This represents concrete knowledge production outputs, though the connection to climate-resilient food systems is not explicit.",
+          "quote": "The research team published four papers and two invited reviews in peer-reviewed international journals describing our work in this project.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria with acceptable evidence strength. Knowledge Production was retained as moderate evidence with clear outputs (publications and patent). Development and Testing of Innovations was excluded due to weak evidence—while innovations were developed, there was no evidence of vulnerable communities, smallholder farmers, or consumers being involved in the development or testing process, which is required for this outcome type. Strengthening Diverse Southern Perspectives was excluded due to weak evidence—while conference presentations occurred, there was no explicit indication these represented southern perspectives or southern-led presentations. No intermediate outcomes were identified in either analysis; the project appears to be in the research and development phase without evidence of policy influence, practice adoption, or systemic transformations."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_001",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS correctly identified that the SOURCE_TEXT contains only a section header and instructions for a template form field requesting research outputs. No actual content describing project activities, changes, or outcomes is present. All immediate outcomes and intermediate outcomes were marked as \"present: false\" with no evidence. Therefore, no outcomes meet the inclusion criteria for the final reconciled list."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_002",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "Peer-reviewed articles"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "Multiple peer-reviewed research articles were produced on cattle disease vaccines and climate-resilient livestock innovations, published in reputable journals including CABI Reviews, Nature Vaccines, and Frontiers journals. Southern-based researchers contributed to high-quality research addressing bovine babesiosis, which directly affects livestock production and food security in climate-vulnerable regions.",
+          "quote": "Monica Florin-Christensen. Pursuing effective vaccines against cattle diseases caused by apicomplexan protozoa. CABI Reviews 2021.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "Peer-reviewed articles"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Novel transmission-blocking vaccines for babesiosis were developed and tested in cattle, including the HAP2 sexual-stage protein vaccine that demonstrated the ability to abrogate parasite transmission. These veterinary innovations directly support smallholder farmers who depend on livestock for climate-resilient livelihoods.",
+          "quote": "Marta Silva et al. Vaccination of cattle with the Babesia bovis sexual-stage protein HAP2 abrogates parasite transmission by Rhipicephalus microplus ticks. Nature Vaccines. 2023.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "Peer-reviewed articles"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": "Both immediate outcomes had strong evidence and clear connections to the CRFS program's focus on livestock innovations for climate resilience. No intermediate outcomes met the inclusion criteria—the text contains only publication citations without evidence of policy influence, practice changes, gender equality transformations, or southern leadership in decision-making spaces."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_003",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Presentation to conferences"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The text documents the production and dissemination of research outputs on bovine babesiosis, vaccine development, and immune biomarkers presented at international scientific conferences. This represents southern-based research evidence on innovations relevant to climate-resilient livestock systems, which are critical for smallholder farmers' livelihoods and food security.",
+          "quote": "Towards the identification of immune biomarkers of protection against bovine babesiosis caused by Babesia bovis, Reginaldo Bastos, International Babesiosis meeting (IBM-III), 24-25th April 2021.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Presentation to conferences"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The text provides evidence of next-generation and transmission-blocking vaccines for bovine babesiosis being developed and assessed. These vaccine candidates represent innovations in testing phases that directly support climate-resilient livestock management for vulnerable farming communities.",
+          "quote": "Next generation subunit vaccines to control bovine babesiosis, Vignesh Rathinasamy, International Babesiosis meeting (IBM-III), 24-25th April 2021.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Presentation to conferences"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Two immediate outcomes met inclusion criteria with moderate evidence strength supported by clear justifications and direct quotes. \"Equitable Partnerships and Networks\" was excluded due to weak evidence strength. No intermediate outcomes were present in the source text, which consists primarily of conference presentation listings representing outputs and dissemination activities rather than medium-term changes in policy, practice, or systems."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_004",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Presentation to conferences"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated significant technical knowledge on vaccine antigens for tick-borne diseases affecting livestock in sub-Saharan Africa, disseminated through peer-reviewed publications. This research directly informs climate resilience and food systems by addressing livestock health challenges faced by smallholder farmers.",
+          "quote": "Nevertheless, the project team has generated significant technical knowledge disseminated via peer-reviewed publications that could serve the research community and guide the development of a future effective vaccine.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Presentation to conferences"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The research team developed recombinant proteins as vaccine candidates against babesiosis and conducted characterization and testing experiments. This innovation directly targets livestock disease challenges affecting smallholder farmers in sub-Saharan Africa, though the ultimate vaccine trial was unsuccessful.",
+          "quote": "The research team, composed of experienced researchers from Australia and the USA, identified and produced recombinant proteins that have been tested for their potential as vaccine candidates. They characterized $B$. bovis blood-stage antigens (BbSA1, BbSA3, BbSA4, BbMAP1, and 11C5) and tick-stage antigens (HAP2) for their suitability to offer broad-range protection.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Presentation to conferences"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project secured additional funding for a second phase following promising results from the first phase. This represents successful mobilization of financial resources to continue developing the vaccine innovation for livestock protection and climate resilience in smallholder farming systems.",
+          "quote": "Following promising results obtained during the first phase of the project, the research team has secured funding to develop a vaccine against babesiosis that will not only protect against blood infection but also prevent the transmission of the parasites.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Presentation to conferences"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_005",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project team developed and tested a dual-acting sub-unit recombinant vaccine for cattle against babesiosis, conducting animal experiments to evaluate both blood-stage protection and transmission-blocking properties. This represents concrete innovation development and testing activity for livestock disease resilience, despite inconclusive results.",
+          "quote": "This second phase of the project aimed to generate a dual-acting and easily deployable sub-unit recombinant vaccine that can protect cattle against acute babesiosis (a blood-stage vaccine) while also blocking transmission of the parasite between its tick vector and its host (a transmissionblocking vaccine) in endemic areas, particularly in Africa.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "After applying the resolution rules, only one outcome met the inclusion criteria. The 'Knowledge Production' immediate outcome was excluded due to moderate evidence strength combined with inconclusive research results—the justification itself acknowledges that 'the ultimate proof of concept was not achieved' and 'the trial results were inconclusive,' which does not meet the standard for moderate evidence requiring concrete change. The 'Development and Testing of Innovations' outcome was retained with strong evidence, as the text clearly describes the development and testing phases of a veterinary vaccine innovation targeting endemic cattle disease in Africa. No intermediate outcomes were identified in either analysis."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_006",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project explicitly generated evidence regarding babesiosis and a potential commercial vaccine, producing research outputs on livestock health relevant to climate resilience and food systems. The knowledge is also applicable to designing disease control strategies for other tickborne diseases.",
+          "quote": "It also contributes to 'strengthened knowledge generation and use,' as this project generated evidence regarding the disease and the potential commercial vaccine. Additionally, knowledge generated in this project could be applicable to designing similar disease control strategies for other livestock tickborne diseases",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed a cutting-edge vaccine for babesiosis targeting small-holder farmers in tropical and subtropical regions of Africa, Asia, and Latin America. This technological innovation addresses livestock production challenges affecting vulnerable communities.",
+          "quote": "The project offered a strategic opportunity for LVIF to support the development of a cutting-edge vaccine for diseases that greatly affect livestock production systems in these regions.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_007",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. ObJectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS confirm that the SOURCE_TEXT contains only a section header (\"7. ObJectives\") and a procedural instruction about commenting on scores. There is no substantive content describing any program activities, results, changes, or outcomes. No outcomes (immediate or intermediate) were marked as present in either analysis. Therefore, no outcomes meet the inclusion criteria for the final outcomes list."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_008",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. ObJectives"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [],
+      "notes": "After reviewing both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS, no outcomes meet the inclusion criteria. All immediate outcomes (n=7) and all intermediate outcomes (n=4) were marked as \"present\": false. The text section describes a veterinary vaccine development project focused on babesiosis in livestock, reporting primarily on unmet technical objectives and implementation challenges. Neither analysis found evidence of any CRFS-defined outcomes—immediate or intermediate—in the source text. The project content does not appear aligned with climate-resilient food systems programming and contains no evidence of knowledge production outcomes, policy influence, practice adoption, capacity building, partnership development, or systems transformation as defined in the CRFS Outcome Pathway."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_009",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found that the source text contains only a section header (\"FINANCIAL PERFORMANCE\") with no substantive content. No outcomes were marked as present in either analysis. Without descriptive text, data, or evidence of changes, results, or program effects, no immediate or intermediate outcomes can be identified or assessed."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_010",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "8. Are there any lessons or observations about the granting process, the financial performance of the project, or IDRC's administration of the project that could inform future programming or Centre processes?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no evidence of any outcomes (all marked present: false). The text section discusses only administrative and financial management issues related to grant processing and institutional account closure, with no evidence of changes corresponding to any Immediate or Intermediate Outcome types in the CRFS Outcome Pathway."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_011",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the source text. The source text contains only a section header \"STRATEGIC CONSIDERATIONS\" with no substantive content describing any changes, results, or outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_012",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate analyses found no outcomes present in this text section. The source text discusses risk mitigation strategies and ethics management for a vaccine development project (parasites and ticks), which is outside the climate-resilient food systems (CRFS) domain. The section contains only procedural information about research challenges and ethics oversight, with no evidence of any immediate or intermediate outcomes as defined in the CRFS Outcome Pathway framework."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_013",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The LVIF program funded eight discovery-phase projects on novel vaccine development for livestock diseases, achieving significant research advancements and progress toward proof of concept for phase 2 projects. This represents production of southern-based research evidence on livestock health, which is critical to climate-resilient food systems and smallholder livelihoods.",
+          "quote": "The Fund supported eight projects through the initial discovery phase covering novel vaccine development for a range of livestock diseases (e.g. African Swine Fever, Avian Flu, and Foot and Mouth Disease), with several promising projects subsequently given Phase 2 funding to take the vaccines towards industry proof of concept.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "IDRC's involvement in the LVIF mobilized additional financial resources from the Bill and Melinda Gates Foundation and Global Affairs Canada, creating a significant 57 million CAD partnership over 8 years. This represents successful mobilization of co-funding that amplified the impact of CRFS-related programming in livestock health innovation.",
+          "quote": "This project was funded through the Livestock Vaccine Innovation Fund (LVIF), which was cofunded by the Bill and Melinda Gates Foundation (BMGF), Global Affairs Canada (GAC) and IDRC. The fund was a 57$ CAD partnership of 8 years.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_014",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader comments"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The text explicitly documents that valuable, published findings and new knowledge were generated that may contribute to a pathway to an effective vaccine. This represents concrete research outputs and evidence production on livestock health innovations relevant to food system resilience.",
+          "quote": "there have been valuable, published findings and new knowledge generated that may contribute to a pathway to an effective vaccine.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_014",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The LVIF projects generated improved understanding of critical barriers in the livestock vaccine system, specifically the challenges with vaccine marketability and weaknesses in African manufacturing capacity that limit farmers' access to important vaccines.",
+          "quote": "several of the LVIF projects highlighted the challenges with marketability of vaccines and the weaknesses in African manufacturing of vaccines that limit the African countries' ability to ensure that the vaccines of most importance reach a majority of livestock farmers.",
+          "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_014",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        }
+      ],
+      "notes": "Two immediate outcomes with strong evidence were retained. \"Development and Testing of Innovations\" was excluded because the evidence was moderate and the quote discusses innovations developed across \"several LVIF projects\" rather than clearly attributing innovation development to this specific project. \"Financial Resources Mobilized\" was excluded because the evidence was moderate and the reallocation of surplus funding to a new project (110698) represents future potential rather than a completed mobilization outcome from this project. No intermediate outcomes were present in the analysis, which aligns with the commentary nature of the text section that discusses potential future impact rather than documented changes in policy, practice, or leadership."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_015",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS indicate that the SOURCE_TEXT contains only a template header with a placeholder (\"Click here to enter text\") and no substantive content. Therefore, no Immediate or Intermediate Outcomes can be identified or supported with evidence from this section."
+    },
+    {
+      "chunk_id": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2_016",
+      "document_name": "109475 PCR - Development and deployment of a subunit vaccine against bovine babesiosis - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the Immediate and Intermediate analyses found no outcomes present in this text section. The section contains only administrative information about document distribution and formatting, with no substantive content describing project activities, outputs, or outcomes. Therefore, no outcomes meet the inclusion criteria."
+    }
+  ]
+}

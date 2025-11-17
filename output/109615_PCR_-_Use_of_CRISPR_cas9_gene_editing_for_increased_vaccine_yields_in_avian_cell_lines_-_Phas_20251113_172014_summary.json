@@ -1,0 +1,551 @@
+{
+  "document_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2",
+  "timestamp": "20251113_172014",
+  "total_chunks": 16,
+  "chunks": [
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_000",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS indicate that the SOURCE_TEXT contains only a section header (\"PROJECT HIGHLIGHTS\") with no substantive content. All immediate and intermediate outcomes are marked as not present, with no justifications, quotes, or evidence strength ratings. Therefore, no outcomes meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_001",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        },
+        {
+          "level": 2,
+          "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+        }
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "final_outcomes": [],
+      "notes": "No immediate or intermediate analyses were provided. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS inputs are empty objects. Therefore, there are no outcomes to evaluate, filter, or consolidate."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_002",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in this text section. The section is a template header/instruction requesting information about research outputs, but does not contain any actual content describing completed results, changes, or outcomes. No outcomes meet the inclusion criteria (present = true with sufficient evidence strength)."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_003",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "Peer-reviewed publications"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying resolution rules, no outcomes met the inclusion criteria. The only outcome identified in the immediate analysis (Knowledge Production) had \"moderate\" evidence strength. Upon review, the evidence describes publications that are \"in progress\" rather than completed knowledge products. The quote discusses future publications and proof-of-concept work rather than concrete changes or completed outputs. This does not meet the standard for moderate evidence requiring a clear link to a concrete change—it describes activities and intentions rather than achieved outcomes. The intermediate analysis found no intermediate outcomes present. Therefore, no outcomes have sufficient evidence to be retained."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_004",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "Presentation to conferences"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [],
+      "notes": "No immediate or intermediate analyses were provided. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS are empty objects with no outcome data to evaluate or reconcile."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_005",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no substantive content in the SOURCE_TEXT—only a section header \"PROJECT OUTCOMES\" with no descriptive text, data, or narrative. Without actual content describing changes, activities, or results, no outcomes could be identified as present for either immediate or intermediate outcome types."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_006",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 2,
+          "text": "4. How does the project contribute to the field of study/research area?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No immediate or intermediate analyses were provided. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS are empty objects, so there are no outcomes to evaluate, filter, or reconcile."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 2,
+          "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research on vaccine production systems for poultry diseases affecting smallholder farmers in LMICs, explicitly addressing climate resilience and food systems by focusing on chickens as critical livestock for vulnerable populations, particularly women smallholders.",
+          "quote": "Additionally, the project transferred its new viral vaccine production system to LMICs, including Deltamune (RSA), Fivevet Central Veterinary Medicine JSC (Vietnam), and Vaccine Valley (Egypt).",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and optimized a vaccine production technology that is being transferred to vaccine manufacturers in LMICs. The innovation directly targets backyard poultry production systems used by smallholder livestock farmers, particularly women, with deployment in regions where diseases are endemic.",
+          "quote": "It supports a team of public and private sector organizations in developing and optimizing a vaccine production technology that has the potential to be of extreme economic importance for poultry vaccine manufacturers in LMICs.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project formed and strengthened equitable partnerships involving public and private sector organizations, including southern-based vaccine manufacturers in South Africa, Vietnam, and Egypt. Technology transfer to LMIC-based manufacturers and capacity building in partnership management demonstrate collaborative relationships and knowledge sharing.",
+          "quote": "Phase 2 allowed Dr. Ahmed Ibrahim to continue strengthening his research skills while acquiring experience in project management and building working partnerships with international private research organizations.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project strengthened southern researchers through training and capacity building of Dr. Ahmed Ibrahim, who gained research skills and project management experience. Technology transfer to southern-based vaccine manufacturers in South Africa, Vietnam, and Egypt strengthened southern institutional capacity to address food system challenges in their regions.",
+          "quote": "In phase 1, the project provided strong training to two postdoctoral scientists, Dr. Andreas Alber and Dr. Ahmed Ibrahim. Phase 2 allowed Dr. Ahmed Ibrahim to continue strengthening his research skills while acquiring experience in project management and building working partnerships with international private research organizations.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project successfully mobilized additional financial resources through a funding partnership with the Bill and Melinda Gates Foundation and Global Affairs Canada, representing additional investment beyond core CRFS program funding that amplifies impact on livestock vaccine production for vulnerable smallholder farmers in LMICs.",
+          "quote": "This project was funded through a partnership with the Bill and Melinda Gates Foundation and Global Affairs Canada.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Vaccine manufacturers in LMICs (Deltamune in South Africa, Fivevet Central Veterinary Medicine JSC in Vietnam, and Vaccine Valley in Egypt) adopted the new viral vaccine production system. These food system actors changed their practice by adopting an innovation that promotes climate resilience and sustainable food systems by addressing poultry diseases affecting smallholder livestock farmers.",
+          "quote": "Additionally, the project transferred its new viral vaccine production system to LMICs, including Deltamune (RSA), Fivevet Central Veterinary Medicine JSC (Vietnam), and Vaccine Valley (Egypt). This transfer of technology to vaccine manufacturers in LMICs will have a more significant impact in regions where poultry diseases are endemic and affect smallholder livestock farmers.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "A) Invest in high-quality research and innovation in developing countries, enabling research organizations and their stakeholders in developing countries to address both their own and global challenges."
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_008",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present (all marked \"present\": false). The SOURCE_TEXT contains only a section header (\"7. OBJECTIVES\") and a procedural instruction (\"Provide a comment only if the objective scored 1 or 2\"), which is purely structural/instructional template content with no substantive information about project activities, changes, or outcomes. There is no evidence of any immediate or intermediate outcomes as defined in the CRFS framework."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_009",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [],
+      "notes": "No immediate or intermediate outcomes were provided in either analysis. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS are empty objects, so there are no outcomes to evaluate, filter, or reconcile."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_010",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no evidence of any outcomes (all marked present: false). The source text contained only administrative and financial management information with no substantive evidence of changes in knowledge, policy, practice, capacity, partnerships, or leadership as defined in the CRFS Outcome Pathway."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_011",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No immediate or intermediate analyses were provided. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS are empty objects, so there are no outcomes to evaluate, filter, or reconcile."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_012",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality research evidence on CRISPR/Cas9 gene editing technology for livestock vaccine production, demonstrating its effectiveness in increasing viral yields for poultry disease vaccines. This research addresses livestock disease challenges affecting vulnerable populations in low- and middle-income countries, directly relevant to climate resilience and food systems.",
+          "quote": "The project has advanced the understanding of gene editing technology for vaccine production, providing a more sustainable method for producing vaccines in low and middle-income countries.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested CRISPR/Cas9 gene editing technology for cell-based vaccine production under industrial conditions with vaccine producers in Vietnam, Egypt, and South Africa. Testing in these low- and middle-income countries demonstrated significantly higher viral yields in edited cells, validating the innovation in contexts serving vulnerable populations.",
+          "quote": "Phase 2 aimed to test the cell editing technology under industrial conditions and identify commercial cell lines. Collaborations with vaccine producers in Vietnam, Egypt, and South Africa showed significantly higher viral yields in edited cells compared to non-edited cells and embryonated chicken eggs.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established collaborative partnerships with vaccine producers in southern countries (Vietnam, Egypt, and South Africa) to test the vaccine production technology under industrial conditions. These partnerships represent strengthened networks to deliver livestock health innovations in low- and middle-income countries.",
+          "quote": "Collaborations with vaccine producers in Vietnam, Egypt, and South Africa showed significantly higher viral yields in edited cells compared to non-edited cells and embryonated chicken eggs.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project successfully mobilized significant additional financial resources through a co-funding partnership. The Livestock Vaccine Innovation Fund was cofunded by the Bill and Melinda Gates Foundation and Global Affairs Canada alongside IDRC, creating a 57 million CAD partnership over 8 years that amplified CRFS-related livestock programming.",
+          "quote": "This project was funded through the Livestock Vaccine Innovation Fund (LVIF), which was cofunded by the Bill and Melinda Gates Foundation (BMGF), Global Affairs Canada (GAC) and IDRC. The fund was a 57$ CAD partnership of 8 years.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Vaccine producers in Vietnam, Egypt, and South Africa adopted and tested the CRISPR/Cas9 gene editing innovation for vaccine production, demonstrating a shift in practice. The collaboration showed that these manufacturers are using the edited cells and achieving significantly higher viral yields compared to traditional methods, representing a change in how vaccines are produced.",
+          "quote": "Phase 2 aimed to test the cell editing technology under industrial conditions and identify commercial cell lines. Collaborations with vaccine producers in Vietnam, Egypt, and South Africa showed significantly higher viral yields in edited cells compared to non-edited cells and embryonated chicken eggs.",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_013",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new research and evidence on efficient, sustainable vaccine production for food animals in Africa. Combined with other LVIF investments, this contributed to valuable advances in vaccine production knowledge relevant to climate resilience and food security.",
+          "quote": "discoveries that can allow for efficient, sustainable production of vaccines, in Africa, for the prevention of diseases in the most accessible and commonly eaten food animals",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested new vaccine technologies, methodological capacities, and improved delivery systems in the African context for food animal health, directly affecting smallholder farmers and vulnerable communities dependent on livestock.",
+          "quote": "the advancement of methodological capacity, new vaccine technologies and improved delivery systems",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "LVIF projects improved decision-makers' understanding of critical barriers in food systems, specifically the challenges with vaccine marketability and weaknesses in African vaccine manufacturing. This enhanced understanding led to new programming decisions (project 110698).",
+          "quote": "several of the LVIF projects highlighted the challenges with marketability of vaccines and the weaknesses in African manufacturing of vaccines that limit the African countries' ability to ensure that the vaccines of most importance reach a majority of livestock farmers",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "Surplus LVIF funding was successfully mobilized and redirected to support a new project (110698) focused on strengthening vaccine technology transfer and manufacturing capacity, representing additional financial resources mobilized as a result of the program's work.",
+          "quote": "we have now been able to use surplus LVIF funding to support a project focused on strengthening vaccine technology transfer and manufacturing capacity (new project 110698)",
+          "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        }
+      ],
+      "notes": "Four immediate outcomes met the inclusion criteria with moderate evidence strength and clear justifications. The outcome \"Equitable Partnerships and Networks\" was excluded due to weak evidence strength (limited detail on equity dimensions despite mention of international collaborations). No intermediate outcomes were supported by the text—the INTERMEDIATE_ANALYSIS correctly identified that the section describes immediate outputs and outcomes rather than downstream policy/practice changes or transformational shifts. The text is a Director's approval statement providing high-level commentary rather than detailed evidence of intermediate-level changes."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_014",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the Immediate and Intermediate analyses confirm that the SOURCE_TEXT section contains no substantive content—only a heading \"Action Items / Next Steps\" with placeholder text \"Click here to enter text.\" No outcomes of any type were marked as present in either analysis. Therefore, no outcomes meet the inclusion criteria for the final reconciled list."
+    },
+    {
+      "chunk_id": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2_015",
+      "document_name": "109615 PCR - Use of CRISPR cas9 gene editing for increased vaccine yields in avian cell lines - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both immediate and intermediate analyses confirm that this document section contains only administrative information (distribution list and procedural notes) with no substantive content describing program activities, results, or outcomes. No immediate or intermediate outcomes are present in this text."
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "document_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan",
+  "timestamp": "20251113_173928",
+  "total_chunks": 16,
+  "chunks": [
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_000",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes meet the inclusion criteria. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS correctly identified that this text is a project abstract describing planned activities and intended outcomes using future tense (\"will generate,\" \"will provide,\" \"will map\"), not a completion report documenting achieved results. The immediate outcomes identified were rated as \"moderate\" evidence strength, but upon closer examination they describe intentions rather than concrete changes that have occurred. The text does not provide evidence of actual knowledge produced, actual improvements in understanding among decision-makers, or any intermediate-level changes in policy or practice. All evidence describes what the project plans to do, not what it has accomplished. Therefore, no outcomes had sufficient evidence of actual change to be retained in the final outcomes list."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The Food Security Dashboard represents a clear innovation—a tool providing stock information to government for decision-making on food commodity movement. SDPI advocated for it, presented it to the PM Economic Advisory Committee where it was accepted, and helped draft supporting legislation to ensure data availability.",
+          "quote": "The Dashboard provides much needed stock information to the government to make decisions for movement of food commodities from surplus districts to deficient districts to avoid any crisis.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "SDPI formed or strengthened multiple partnerships through membership in key national bodies including the Resource Mobilization Commission, Agriculture Transformation Plan (as Convenor), National Food Security Committee, and National Coordination Committee on Agriculture. Being 'the only private member' on the Agriculture Committee demonstrates strengthened multi-actor coalitions for food systems.",
+          "quote": "SDPI was the only private member requested to join National Coordination Committee on Agriculture, through which SDPI supported the government's roadmap for agriculture sector revival amid Covid 19.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "SDPI, as a southern-based organization, gained representation in multiple high-level national policy dialogues and committees. The SDPI ED was nominated to the Board of Governors of Pakistan's largest Social Protection Programme (BISP), and SDPI serves in various national committees on food security and agriculture, demonstrating southern perspectives being represented in national policy dialogues.",
+          "quote": "The SDPI ED has been nominated as Member Board of Governors of Pakistan's largest Social Protection Programme namely, Benazir Income Support Programme (BISP).",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Multiple concrete policy adoptions occurred: the Food Security Dashboard was adopted by government for food commodity movement decisions, supported by the Food Security Information Flow Bill that SDPI helped draft. Additionally, the SME policy was launched in 2021 with SDPI input and appreciation from both the President and Prime Minister.",
+          "quote": "The Dashboard provides much needed stock information to the government to make decisions for movement of food commodities from surplus districts to deficient districts to avoid any crisis. SDPI, CSOs and development partners has been advocating for this, and COVID-19 provided an opportune moment. The SDPI ED presented the idea in the PM Economic Advisory Committee, where it was accepted.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The Food Security Dashboard demonstrates clear innovation adoption and operational use by government food system actors. The tool is being used regularly with data entered daily as guaranteed through legislation, representing concrete uptake and regular use by government actors to change their practice in managing food security and distribution decisions.",
+          "quote": "The Dashboard was of no avail unless data was entered on a daily basis, and availability of data was guaranteed through Food Security Information Flow Bill, which SDPI helped draft.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "SDPI, a southern-led organization, has gained substantial influence in national policy dialogues on food security, agriculture, and climate resilience. The organization serves in multiple high-level decision-making bodies including as Convenor of Agriculture Transformation Plan, member of National Food Security Committee, and was the only private member on the National Coordination Committee on Agriculture.",
+          "quote": "Moreover, owing to its research and outreach, SDPI has been invited to serve at the Resource Mobilization Commission, Convenor of Agriculture Transformation Plan, and member of National Food Security Committee. SDPI was the only private member requested to join National Coordination Committee on Agriculture, through which SDPI supported the government's roadmap for agriculture sector revival amid Covid 19.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_002",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        },
+        {
+          "level": 2,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced multiple high-quality research outputs on climate resilience and food systems, including research on floods in Pakistan, food security during COVID-19, agriculture stimulus packages, and social protection. These outputs represent southern-based research by SDPI addressing critical climate and food security issues.",
+          "quote": "On the flood: 'Floods in Pakistan Rethinking the humanitarian role, Research Paper, SDPI', https://sdpi.org/floods-in-pakistan-rethinking-the-humanitarian-roleenglish/publication detail\n\nOn food security:\n'Impact of Agriculture Stimulus Package on Agriculture', MNFSR, MoF & SDPI, Report",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The research outputs directly led to a policy change: the extension of the Kissan Card Scheme. This represents a concrete government policy decision related to food security and climate adaptation that was informed by the project's research.",
+          "quote": "Kissan Card Scheme to be extended, Express Tribune, Jan. 2022.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "SDPI, a southern-led organization in Pakistan, established itself as a credible voice in national policy dialogues on food security and climate adaptation through the production and dissemination of multiple research outputs and extensive media engagement, demonstrating southern leadership on these critical issues.",
+          "quote": "The extensive set of outreach activities (25+) and media coverage is detailed in the technical report.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_003",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "SDPI CORE Final Tech Report 17Aug.docx"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate analyses found no outcomes present in the source text. The text contains only a question prompt followed by \"n/a\" (not applicable), with no substantive content describing any activities, changes, or outcomes. No outcomes met the inclusion criteria of being marked present with sufficient evidence strength."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_004",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "SDPI CORE Final Tech Report 17Aug.docx"
+        },
+        {
+          "level": 2,
+          "text": "Project OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research and evidence outputs in three focus areas (food security dashboard, SME support analysis, and social protection contributions) by SDPI, a southern-based research organization, that explicitly aimed to inform food systems and related policy issues.",
+          "quote": "In each of the three areas of focus, based on SDPIs reputation and existing relationships, the project directly informed policy making: through the promotion of the dashboard for food security, analysis of support to SMEs, and contribution to debates on social protection.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "SDPI CORE Final Tech Report 17Aug.docx"
+            },
+            {
+              "level": 2,
+              "text": "Project OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Government partners (decision-makers) improved their understanding of food security issues and policy solutions, as evidenced by the recognition of contributions and the dashboard's role in contributing to improvements in the country's food security policies.",
+          "quote": "The contribution in each area was recognised by government partners, and the dashboard in particular - the earliest and strongest strand of work - had contributed to the improvement of the country's food security policies.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "SDPI CORE Final Tech Report 17Aug.docx"
+            },
+            {
+              "level": 2,
+              "text": "Project OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project achieved explicit policy influence in three areas (food security, SME support, and social protection), with government partners recognizing these contributions and the dashboard specifically contributing to the improvement of the country's food security policies, representing a clear change in policy.",
+          "quote": "the dashboard in particular - the earliest and strongest strand of work - had contributed to the improvement of the country's food security policies.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "SDPI CORE Final Tech Report 17Aug.docx"
+            },
+            {
+              "level": 2,
+              "text": "Project OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "SDPI, a southern-led organization, leveraged its reputation and relationships to directly inform policy making in multiple areas (food security, SME support, social protection). Government partners recognized these contributions, demonstrating SDPI's increased influence in national policy dialogues.",
+          "quote": "In each of the three areas of focus, based on SDPIs reputation and existing relationships, the project directly informed policy making: through the promotion of the dashboard for food security, analysis of support to SMEs, and contribution to debates on social protection.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "SDPI CORE Final Tech Report 17Aug.docx"
+            },
+            {
+              "level": 2,
+              "text": "Project OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": "Four outcomes were retained after filtering. Strong evidence supported Knowledge Production (immediate), Improved Understanding (immediate), Informing Policy (intermediate), and Southern Voice and Leadership (intermediate). Development and Testing of Innovations (moderate), Strengthening Diverse Southern Perspectives (moderate), Equitable Partnerships and Networks (weak), and Informing Practice (moderate) were excluded because they either had weak evidence or lacked sufficiently concrete quotes demonstrating actual change beyond activities or intentions. The final list represents the most clearly supported outcomes from both analyses."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_005",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. Both intermediate outcomes identified in the INTERMEDIATE_ANALYSIS (\"Informing Policy\" and \"Southern Voice and Leadership\") had only moderate evidence strength. Upon review, neither meets the threshold for inclusion because: (1) For \"Informing Policy\" - the quote refers to \"existing links\" (pre-existing conditions) rather than concrete policy changes resulting from the project, and the text does not explicitly describe policies that were informed or adopted; (2) For \"Southern Voice and Leadership\" - while SDPI's reputation is mentioned, the quote again references pre-existing conditions (\"existing links\") rather than demonstrating how the project strengthened southern voice or leadership. The text provides only high-level reflective commentary about results exceeding expectations without describing specific, concrete changes that clearly fit either outcome type. All immediate outcomes were already marked as not present in the IMMEDIATE_ANALYSIS."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_006",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute to one or more of IDRC's strategic/core objectives?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "SDPI, a southern-based national think tank in Pakistan, produced research work on food security aligned with CRFS objectives. The quality of this work was recognized, demonstrating that southern-based research and evidence on food systems was successfully produced.",
+          "quote": "The work by SDPI clearly contributed to this objective: the choice of themes (and the work on food security of course very much in line with continued CRFS objectives), quality of work and outreach",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic/core objectives?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Senior officials (decision-makers) validated the contributions from SDPI's work on food security and other themes, indicating that these officials engaged with and improved their understanding of the food security issues presented by the think tank.",
+          "quote": "the validation of contributions by senior officials all show the alignment of the project with IDRC objectives",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic/core objectives?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project enabled SDPI, a national think tank (southern organization), to address key emerging issues including food security. The validation of their work by senior officials demonstrates that southern perspectives were represented and recognized in policy discussions.",
+          "quote": "This had the strategic objective to enable national think tanks to address key emerging issues. The work by SDPI clearly contributed to this objective",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute to one or more of IDRC's strategic/core objectives?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Three immediate outcomes met the inclusion criteria. \"Equitable Partnerships and Networks\" was excluded due to weak evidence strength—while SDPI participated in CORE-wide activities, the text does not provide sufficient detail about the nature or quality of these partnerships. \"Southern Voice and Leadership\" (intermediate) was excluded because the evidence was weak and did not clearly demonstrate increased influence, agenda-setting, or leadership roles beyond basic recognition. No intermediate outcomes had sufficient evidence to be retained."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_007",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "7. ObJectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes could be identified. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes in the SOURCE_TEXT. The text consists only of a section header (\"7. Objectives\") and a procedural instruction (\"Provide a comment only if the objective scored 1 or 2\"), which contains no substantive content describing changes, results, or outcomes of any kind. All outcome types in both analyses were marked as not present."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_008",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated research-based evidence including policy recommendations, a food security dashboard, assessment of government COVID response measures, and analysis of the social protection system—all aimed at informing policy on food security and support for vulnerable populations during the pandemic.",
+          "quote": "To generate research-based evidence to support the Government of Pakistan in its efforts to minimize the impact of the COVID pandemic on small and medium enterprises, food security and the livelihoods of the most vulnerable, while strengthening the national social protection programs",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The project produced policy recommendations and assessments that improved government decision-makers' understanding of food security challenges, barriers to supporting vulnerable populations, and pathways toward evidence-based universal social protection systems.",
+          "quote": "Identify key challenges faced by the current social protection system in reaching to the most vulnerable and recommend a feasible pathway towards an evidence based universal protection system.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_009",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate outcome analyses found no outcomes present in this text section. The section contains only administrative and financial management information (exchange rate accounting, granting processes, activity changes) with no evidence of knowledge production, capacity building, partnerships, policy influence, practice changes, or any other immediate or intermediate outcomes. No outcomes met the inclusion criteria of being marked present."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_010",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. The IMMEDIATE_ANALYSIS found no immediate outcomes present. The INTERMEDIATE_ANALYSIS identified one potential intermediate outcome (Informing Policy), but it was marked with \"evidence_strength\": \"weak\" and must be excluded per Rule 2. The quote \"Political receptivity for project results: this continued to be high\" describes a favorable enabling environment or context rather than a concrete policy change, adoption, or implementation. Both analyses agree that the text focuses on risk management processes and strategic considerations rather than actual outcomes achieved. Therefore, no outcomes have sufficient evidence to be retained in the final list."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_011",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses confirmed that the SOURCE_TEXT contains only a section header and instructions for completion, with no substantive content describing any project achievements, changes, or impacts. This appears to be a blank template section of the PCR without actual outcome data."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_012",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a food security dashboard—a research output and data/monitoring tool—that provided evidence-based research to inform policymaking on climate resilience and food security issues in Pakistan. This high-quality research output directly contributed to policy improvement.",
+          "quote": "the food security dashboard, in particular, had contributed to the improvement of the country's food security policies",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Government decision-makers in Pakistan gained improved understanding of policy solutions for food security, social protection, and SMEs, as evidenced by their formal recognition of the project's contribution and the initiation of debate on universal social protection.",
+          "quote": "it directly informed policymaking in Pakistan in the areas of food security, small and medium enterprises, and social protection. The project's contribution in each area was recognized by government partners",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "A collaborative partnership was established between the project and Pakistan's government, enabling the provision of evidence-based advice to respond to the COVID-19 crisis and develop resilience measures for the post-COVID period.",
+          "quote": "the project's success resided in its ability to involve and provide evidence-based advice to Pakistan's government to respond to the COVID-19 crisis and develop measures to build resilience for the postCOVID period",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project achieved concrete policy influence in Pakistan, with the food security dashboard contributing to improvement of national food security policies and the project directly informing government policymaking in food security, SMEs, and social protection—all formally recognized by government partners.",
+          "quote": "One key idea about the importance and success of this project is that it directly informed policymaking in Pakistan in the areas of food security, small and medium enterprises, and social protection. The project's contribution in each area was recognized by government partners, and the food security dashboard, in particular, had contributed to the improvement of the country's food security policies.",
+          "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader / Manager comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_013",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no present outcomes. The SOURCE_TEXT contains only a section header \"Action Items / Next Steps\" with no substantive content describing any changes, results, or outcomes that have occurred. Without descriptive text or evidence, no immediate or intermediate outcomes can be identified."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_014",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate analyses confirm that the source text is purely administrative (a \"Distribution list\" section with internal report sharing procedures). No outcomes—immediate or intermediate—are present in this text section. All outcome types were marked as \"present\": false with null evidence. The text contains no substantive information about program results, changes, or achievements related to climate-resilient food systems."
+    },
+    {
+      "chunk_id": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan_015",
+      "document_name": "PCR109499 Supporting small and medium enterprises, food security, and evolving social protection mechanisms to deal with COVID-19 in Pakistan.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader / Manager comments"
+        },
+        {
+          "level": 2,
+          "text": "Notes"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses confirm that the source text contains only administrative notes about document formatting and confidentiality, with no substantive content describing program activities, changes, or outcomes of any kind."
+    }
+  ]
+}

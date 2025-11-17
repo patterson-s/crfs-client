@@ -1,0 +1,812 @@
+{
+  "document_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2",
+  "timestamp": "20251113_172233",
+  "total_chunks": 16,
+  "chunks": [
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_000",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested a new recombinant Newcastle Disease vaccine using cell culture technology, with proof-of-concept studies showing positive results. This innovation addresses a critical threat to smallholder poultry farmers in Sub-Saharan Africa, supporting food security and economic resilience.",
+          "quote": "The main objective was to develop a vaccine using a non-replicative human adenovirus vector expressing the F and HN antigens from NDV. Preliminary proof of concept studies showed positive results.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research evidence through proof-of-concept studies for a new Newcastle Disease vaccine, generating high-quality research output on an innovation relevant to climate-resilient livestock/poultry production in Sub-Saharan Africa.",
+          "quote": "Preliminary proof of concept studies showed positive results. The aim of the second phase was to establish the optimum dose and finalize the proof-of-concept study.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "Technology transfer to the National Veterinary Institute (NVI) in Ethiopia strengthened a southern institution's capacity for vaccine production. This partnership involved sharing cell culture and adenovector platform technologies, building southern institutional capabilities for responding to disease threats.",
+          "quote": "The technology transfer of the cell culture and the adenovector platforms to NVI are expected to deliver cost-effective candidate veterinary vaccines against currently circulating ND viral strains.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": "Three immediate outcomes met the inclusion criteria with strong or acceptable moderate evidence. Development and Testing of Innovations had the strongest evidence (strong) with clear demonstration of vaccine development and testing. Knowledge Production and Equitable Partnerships both had moderate evidence but with clear justifications linking to concrete changes (proof-of-concept studies completed; technology transfer to southern institution). Financial Resources Mobilized was excluded due to weak evidence—the text mentions LVIF funding but does not clearly demonstrate this was mobilized as a result of CRFS activities. No intermediate outcomes were present; the text describes project plans and expected outcomes rather than actual changes in policy, practice, or systems."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_001",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced peer-reviewed research on adenovirus-based vaccines for Newcastle disease, presented at an international conference and published in the journal Vaccines. This represents southern-based research evidence (Ethiopia-Canada collaboration) on livestock health innovations relevant to climate-resilient food systems.",
+          "quote": "The main results obtained during the project were presented as an oral presentation at the Vaccine Conference VIII, Spain, in June 2022 and published in the Proceedings of the Conference International (ECI) Digital Archives. These results were published at their full extent in the Journal Vaccines as part of the Special Issue \"Bioengineering in Vaccine Design and Delivery\"",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested an innovative adenovirus-based vaccine for Newcastle disease through chicken experiments at NVI Ethiopia, achieving 80-100% protection rates. Multiple formulations were developed and tested for stability, representing direct testing of innovations for livestock health relevant to smallholder farmers.",
+          "quote": "Chicken experiments conducted at NVI in Ethiopia using the production lots showed protection from NDV challenge (lethal dose of $0.5 \\times 106.5$ ELD50 homologous Debre zeit/2018 [MN909678] strain) can be achieved in $80-100 \\%$ of the animals receiving mucosal vaccination doses (intranasal delivery) of purified or clarified adenoviral vector formulated at $1 \\times 108,5 \\times 108$, and $1 \\times 109$ TCID50 per dose.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established an equitable partnership between McGill University and Ethiopia's NVI involving technology transfer, hands-on training at both institutions, and collaborative research. The partnership was designed to strengthen southern capacity and ownership, with materials prepared specifically for NVI to register the vaccine in Ethiopia.",
+          "quote": "Practical hands-on training at McGill University (June-July 2023) and at NVI (Nov-Dec 2023) were also organized. One of the project's NVI lead scientists participated in an intensive training period from June 5th to July 30th, 2023, to build capacity and master all the steps of the vaccine manufacturing process and quality control assessments. The objective of the training is to pave the way to an effective tech transfer.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "NVI Ethiopia adopted new vaccine manufacturing processes and quality control procedures through intensive technology transfer. NVI scientists mastered vaccine manufacturing steps and received Standard Operating Procedures and regulatory guidance, representing a concrete change in how this research institution and service provider operates.",
+          "quote": "One of the project's NVI lead scientists participated in an intensive training period from June 5th to July 30th, 2023, to build capacity and master all the steps of the vaccine manufacturing process and quality control assessments. The objective of the training is to pave the way to an effective tech transfer.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_002",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a peer-reviewed journal article published in Vaccines (2024) on vaccine technology for Newcastle Disease Virus, representing high-quality research output with southern-based evidence from researchers in Tunisia and Ethiopia.",
+          "quote": "Omar Farnós, Barbara Cristina Martins Fernandes Paes, Belayneh Getachew, Samia Rourou, Ameni Chaabene, Esayas Gelaye, Takele A. Tefera, Amine A. Kamen. (2024). Intranasally Delivered Adenoviral Vector Protects Chickens against Newcastle Disease Virus: Vaccine Manufacturing and Stability Assessments for Liquid and Lyophilized Formulations. Vaccines. 2024, 12, 41.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested an adenoviral vector vaccine for Newcastle Disease with manufacturing and stability assessments for liquid and lyophilized formulations, targeting smallholder livestock systems in Ethiopia and Tunisia.",
+          "quote": "Intranasally Delivered Adenoviral Vector Protects Chickens against Newcastle Disease Virus: Vaccine Manufacturing and Stability Assessments for Liquid and Lyophilized Formulations.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project involved equitable knowledge exchange between institutions from Tunisia, Ethiopia, and international partners, with Ethiopian scientists receiving onsite training and technology transfer in bioreactor operation and cell culture technologies.",
+          "quote": "8 scientists from NVI in Ethiopia, received onsite training on bioreactor operation and cell culture technologies for serum-free suspension cells at NVI in Ethiopia. The training was followed by technology transfer sessions.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Scientists from Tunisia and Ethiopia contributed as authors to scientific knowledge on livestock vaccine technology, with a postdoctoral scientist from Tunisia trained in the developed technology, strengthening southern capacity to contribute to this field.",
+          "quote": "One postdoctoral-level scientist from Tunisia was trained in the technology developed during the project.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Ethiopian NVI scientists received training followed by technology transfer sessions on bioreactor operation and cell culture technologies, indicating the adoption of new practices for vaccine production that affect how practitioners work.",
+          "quote": "8 scientists from NVI in Ethiopia, received onsite training on bioreactor operation and cell culture technologies for serum-free suspension cells at NVI in Ethiopia. The training was followed by technology transfer sessions.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        3,
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new scientific knowledge on Newcastle Disease vaccine development using a non-replicating human adenovirus vector expressing antigens, addressing a critical need for cost-effective vaccine solutions for livestock health in low- and middle-income countries. This research directly contributes to climate-resilient food systems for vulnerable farmers.",
+          "quote": "This highly innovative project focused on developing a cost-effective Newcastle Disease (ND) vaccine for poultry farming in Africa makes a significant contribution to this sector by addressing a critical need for a cost-effective and safe Newcastle Disease (ND) vaccine for poultry farming in Africa. Through the innovative use of a non-replicating human adenovirus vector expressing the Fusion (F) and Hemagglutinin-Neuraminidase (HN) antigens of the ND virus, the project overcomes some limitations of current vaccines",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed a cost-effective Newcastle Disease vaccine innovation using cell culture technologies that directly benefits vulnerable communities, particularly women smallholders and small-holder farmers in LMICs who are most impacted by Newcastle disease in poultry.",
+          "quote": "Newcastle disease is devastating for the chicken farming industry, particularly impacting small-holder farmers. Chickens are found in almost every household among livestock smallholders and are particularly economically important for women smallholders in LMICs.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established technology transfer from research institutions to the National Veterinary Institute (NVI) in Ethiopia, strengthening equitable partnerships and building local capacity for vaccine development and manufacturing rather than relying on external sources.",
+          "quote": "By leveraging cell culture technologies for vaccine production and facilitating technology transfer to the National Veterinary Institute (NVI) in Ethiopia, the project not only improves vaccine accessibility and scalability but also strengthens local vaccine development and manufacturing capabilities.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Scientists from LMICs participated in training sessions and technology transfer activities, gaining capacity in vaccine development research and enabling southern institutions like NVI Ethiopia to develop technical capabilities in this field.",
+          "quote": "For example, scientists working of the project have designed training for students, future scientists, technicians and stablished scientists including those from LMICs. One important objective of this proposal was the technology transfer from research institutions to a manufacturer. The technology transfer and training session in which LMICs research took part will allow the production of the vaccine at commercial levels to fulfill the market demands.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Technology transfer to the National Veterinary Institute (NVI) in Ethiopia enabled actual implementation of the vaccine innovation, shifting practice from reliance on expensive imported vaccines to local manufacturing capability at commercial levels, directly improving vaccine accessibility for smallholder farmers.",
+          "quote": "By leveraging cell culture technologies for vaccine production and facilitating technology transfer to the National Veterinary Institute (NVI) in Ethiopia, the project not only improves vaccine accessibility and scalability but also strengthens local vaccine development and manufacturing capabilities.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "LMIC researchers and institutions gained capacity through technology transfer and training to produce vaccines at commercial levels independently, strengthening southern organizations' capabilities to lead in vaccine development and manufacturing for their contexts.",
+          "quote": "The technology transfer and training session in which LMICs research took part will allow the production of the vaccine at commercial levels to fulfill the market demands.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_004",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "C) Mobilize alliances for impact, growing international funding partnerships to expand available resources for research for development and developing enhanced relationships with the private sector to expand the reach of research."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The project explicitly mobilized additional financial resources through partnerships with the Bill and Melinda Gates Foundation and Global Affairs Canada, enabling IDRC to expand available resources for research development and amplify CRFS-related programming impact.",
+          "quote": "This project will enable IDRC to grow international funding partnerships to expand available resources for research development and develop enhanced relationships with the private sector to expand the reach of research. This project was supported through a partnership with the Bill and Melinda Gates Foundation and Global Affairs Canada.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "C) Mobilize alliances for impact, growing international funding partnerships to expand available resources for research for development and developing enhanced relationships with the private sector to expand the reach of research."
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "Researchers from Ethiopia and Tunisia, alongside Canadian partners, developed a new vaccine technology for African manufacturers. This represents southern-based knowledge production that addresses food security and sustainable agriculture challenges in Africa.",
+          "quote": "The project supported researchers from Canada, Ethiopia and Tunisia to develop a new technology that has the potential to be of extreme importance for African vaccine manufacturers.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "C) Mobilize alliances for impact, growing international funding partnerships to expand available resources for research for development and developing enhanced relationships with the private sector to expand the reach of research."
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project established equitable partnerships between Canadian, Ethiopian, and Tunisian researchers, alongside institutional partnerships with the Gates Foundation and Global Affairs Canada, fostering more equitable southern participation in knowledge production and innovation delivery.",
+          "quote": "This project was supported through a partnership with the Bill and Melinda Gates Foundation and Global Affairs Canada. The project supported researchers from Canada, Ethiopia and Tunisia to develop a new technology that has the potential to be of extreme importance for African vaccine manufacturers.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "C) Mobilize alliances for impact, growing international funding partnerships to expand available resources for research for development and developing enhanced relationships with the private sector to expand the reach of research."
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_005",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "C) Mobilize alliances for impact, growing international funding partnerships to expand available resources for research for development and developing enhanced relationships with the private sector to expand the reach of research."
+        },
+        {
+          "level": 2,
+          "text": "7. ObJectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate and Intermediate analyses found no substantive content in the source text—it contains only a section header (\"7. Objectives\") and procedural instructions. There is no evidence of any changes, results, or outcomes (immediate or intermediate) to evaluate."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_006",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "C) Mobilize alliances for impact, growing international funding partnerships to expand available resources for research for development and developing enhanced relationships with the private sector to expand the reach of research."
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any Immediate or Intermediate Outcomes (all outcomes marked as \"present\": false). The source text describes technical achievements in veterinary vaccine development with no demonstrated changes related to knowledge production, capacity building, partnerships, policy influence, practice adoption, gender equality, or southern voice and leadership as defined in the CRFS Outcome Pathway framework."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_007",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the Immediate and Intermediate Outcomes analyses found no outcomes present in this text section. The section focuses exclusively on administrative and financial management processes (two-phase funding approach, evaluation procedures, financial reporting) rather than programmatic outcomes. No evidence of knowledge production, innovation, capacity building, policy influence, practice change, or other defined outcomes was identified in either analysis. Therefore, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_008",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The SOURCE_TEXT contains only a section header \"STRATEGIC CONSIDERATIONS\" and a page number (Page 6) with no substantive content. Both the Immediate and Intermediate analyses found no evidence of any outcomes. This appears to be a title page or section divider rather than a content-bearing section of the PCR."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_009",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both immediate and intermediate analyses reported no outcomes present in the text."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_010",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        },
+        {
+          "level": 2,
+          "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found zero outcomes present in the SOURCE_TEXT. All immediate outcome types (Knowledge Production, Development and Testing of Innovations, Improved Understanding, Equitable Partnerships and Networks, Gender Equality and Inclusion Capacity, Strengthening Diverse Southern Perspectives, Financial Resources Mobilized) and all intermediate outcome types (Informing Policy, Informing Practice, Sustained Gender Equality and Inclusion Transformations, Southern Voice and Leadership) were marked as \"present: false\". The text appears to contain only administrative/procedural information about research ethics review processes with no evidence of any outcomes or changes resulting from program activities. No outcomes met the inclusion criteria of being marked present with sufficient evidence strength."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_011",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The Fund supported eight vaccine research projects through the initial discovery phase covering novel livestock diseases (African Swine Fever, Avian Flu, Foot and Mouth Disease). This represents new research outputs and evidence produced on climate-resilient food systems through livestock health innovations.",
+          "quote": "The Fund supported eight projects through the initial discovery phase covering novel vaccine development for a range of livestock diseases (e.g. African Swine Fever, Avian Flu, and Foot and Mouth Disease), with several promising projects subsequently",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The program explicitly required projects to demonstrate proof of concept in the first phase before advancing to a second phase, indicating active development and testing of vaccine innovations for livestock diseases integral to food systems.",
+          "quote": "It was decided to fund a second phase of these successful projects, if they could demonstrate that they had reached proof of concept in the first phase.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The Livestock Vaccine Innovation Fund successfully mobilized $57 CAD over 8 years through co-funding from multiple partners (BMGF, GAC, and IDRC), representing additional financial resources invested to amplify CRFS-related programming impact.",
+          "quote": "This project was funded through the Livestock Vaccine Innovation Fund (LVIF), which was cofunded by the Bill and Melinda Gates Foundation (BMGF), Global Affairs Canada (GAC) and IDRC. The fund was a 57$ CAD partnership of 8 years.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": "Three immediate outcomes met the inclusion criteria with strong evidence. The 'Equitable Partnerships and Networks' outcome was excluded because, while the text describes a multi-funder partnership structure, it does not provide evidence of the quality, equity, or operational characteristics of the partnership that would demonstrate a meaningful change in collaboration patterns. The description is structural rather than demonstrating enhanced trust, shared decision-making, or other partnership qualities. No intermediate outcomes were identified in either analysis, as the text focuses on program structure and research activities rather than documented changes in policy, practice, or systems."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_012",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research outputs including successful vaccine trials, liquid and solid formulations, and regulatory documents for a Newcastle Disease vaccine targeting food security and livestock health in Sub-Saharan Africa. This represents southern-based research evidence on innovations supporting climate-resilient food systems.",
+          "quote": "its key outcomes include successful vaccine trials, development of liquid and solid formulations, regulatory documents, and training sessions for local scientists.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested a non-replicative human adenovirus vector vaccine for Newcastle Disease, progressing through Phase I (development) and Phase II (dose optimization and proof-of-concept), representing active testing and refinement of an innovation targeting economic burden reduction for farmers in Sub-Saharan Africa.",
+          "quote": "Phase I focused on developing the vaccine, while Phase II aimed to optimize the dose, finalize proof-of-concept, and develop manufacturing processes for a recombinant vaccine.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project provided training sessions for local scientists and explicitly aimed to improve local vaccine development capabilities, strengthening southern-based expertise and capacity to contribute to food systems solutions through livestock health innovation.",
+          "quote": "The project contributed to the field by addressing the need for a safe and cost-effective Newcastle Disease vaccine, improving local vaccine development capabilities, and supporting food security and economic stability in Africa.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_013",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new knowledge through achieving proof of concept and advancing methodological capacity in vaccine technologies and delivery systems. This represents research outputs and evidence on livestock vaccine innovations relevant to climate-resilient food systems.",
+          "quote": "Despite the advancement of methodological capacity, new vaccine technologies and improved delivery systems, several of the LVIF projects highlighted the challenges with marketability of vaccines and the weaknesses in African manufacturing of vaccines that limit the African countries' ability to ensure that the vaccines of most importance reach a majority of livestock farmers.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested innovations in the form of new vaccine technologies and improved delivery systems, achieving proof of concept. Proof of concept directly indicates that innovations were tested and validated in the livestock vaccine space.",
+          "quote": "While acknowledging the challenges noted above in relation to LVIF achievements toward manufacturing and marketability of livestock vaccines, this project was impressive in its achievement of its objectives including proof of concept and the building of capacities within Ethiopia and Tunisia.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The program surfaced and clarified important barriers to livestock vaccine access, specifically challenges with marketability and weaknesses in African manufacturing. This improved understanding among decision-makers informed subsequent programming decisions, including the new project 110698.",
+          "quote": "Despite the advancement of methodological capacity, new vaccine technologies and improved delivery systems, several of the LVIF projects highlighted the challenges with marketability of vaccines and the weaknesses in African manufacturing of vaccines that limit the African countries' ability to ensure that the vaccines of most importance reach a majority of livestock farmers.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project built capacities within Ethiopia and Tunisia, strengthening southern-based actors' capacity to engage with and contribute to livestock vaccine research and innovation. This capacity building enables these African countries to develop their own perspectives and approaches to livestock vaccine challenges.",
+          "quote": "While acknowledging the challenges noted above in relation to LVIF achievements toward manufacturing and marketability of livestock vaccines, this project was impressive in its achievement of its objectives including proof of concept and the building of capacities within Ethiopia and Tunisia.",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "Surplus LVIF funding was mobilized and redirected to support a new project (110698) focused on strengthening vaccine technology transfer and manufacturing capacity. This represents additional financial resources being allocated to amplify CRFS-related programming based on lessons learned.",
+          "quote": "It is therefore all the more apt that we have now been able to use surplus LVIF funding to support a project focused on strengthening vaccine technology transfer and manufacturing capacity (new project 110698).",
+          "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_014",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The source text contains only a section header, date stamp, page number, and a placeholder (\"Click here to enter text.\") with no substantive content describing any activities, changes, or outcomes. Both the immediate and intermediate analyses correctly identified that no outcomes of any type are present in this text section."
+    },
+    {
+      "chunk_id": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2_015",
+      "document_name": "109618 PCR - A non-replicative adenovirus vaccine platform for poultry diseases - Phase 2.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes were identified in either the immediate or intermediate analyses. Both analyses confirm that the source text contains only administrative/procedural content (document distribution instructions and confidentiality notes) with no substantive information about project activities, results, or outcomes. This appears to be a template header or footer section of a PCR document rather than content describing actual project changes or impacts."
+    }
+  ]
+}

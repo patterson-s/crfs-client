@@ -1,0 +1,599 @@
+{
+  "document_id": "Rapport de fin de projet 108517",
+  "timestamp": "20251113_173616",
+  "total_chunks": 24,
+  "chunks": [
+    {
+      "chunk_id": "Rapport de fin de projet 108517_000",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Résumé du projet"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found zero outcomes marked as present. The text section is a project summary describing only the context, problem statement, research objectives, technical approach, and partnership structure for an avian influenza vaccine development project. It contains no evidence of actual outcomes—neither immediate changes (such as knowledge produced, innovations tested, or capacity strengthened) nor intermediate changes (such as policy or practice informed). The section is purely descriptive of project design and intent, not of achieved results or changes."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_001",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes (all marked as \"present\": false). The SOURCE_TEXT contains only a section header in French (\"FAITS SAILLANTS DU PROJET\" / \"PROJECT HIGHLIGHTS\") with no substantive content to analyze for either immediate or intermediate outcomes."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_002",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "1. Quels sont les cinq plus importants résultats (extrants ou incidences) de ce projet et en quoi se sont-ils avérés utiles ou novateurs?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The research team successfully produced high-quality scientific knowledge about vaccine platforms (nanorings and nanofilaments) for influenza prevention in livestock. This includes detailed evidence on immune responses, antibody production, and protection efficacy across multiple experimental settings.",
+          "quote": "L'équipe de recherche a pu produire, développer et caractériser avec succès des nanorings et les nanofilaments, des plateformes vaccinales permettant de présenter efficacement les épitopes d'intérêt, décorés avec le peptide M2e (une ou trois répétitions) qui sert d'épitope.",
+          "chunk_id": "Rapport de fin de projet 108517_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "1. Quels sont les cinq plus importants résultats (extrants ou incidences) de ce projet et en quoi se sont-ils avérés utiles ou novateurs?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and experimentally tested new livestock health innovations—vaccine platforms using nanorings and nanofilaments. A novel vaccination strategy combining these platforms with HA protein was tested in chickens, achieving 100% protection against highly pathogenic avian influenza.",
+          "quote": "Le développement d'une nouvelle stratégie couplant les nanorings ou les nanofilaments (synthétiques et recombinants) décorés avec le M2e de concert avec la protéine HA dans la préparation vaccinale a résulté en la production d'Acs spécifiques anti-M2e et anti-HA.",
+          "chunk_id": "Rapport de fin de projet 108517_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "1. Quels sont les cinq plus importants résultats (extrants ou incidences) de ce projet et en quoi se sont-ils avérés utiles ou novateurs?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Both immediate outcomes (Knowledge Production and Development and Testing of Innovations) have strong evidence and clear justification tied to vaccine research and livestock health innovations. No intermediate outcomes were identified in either analysis, as the text describes purely scientific/technical research outputs without evidence of policy influence, practice adoption, gender transformations, or southern leadership. Both outcomes are retained as they meet all inclusion criteria."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_003",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "EXTRANTS DE RECHERCHE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The source text contains only a section header (\"EXTRANTS DE RECHERCHE\") with no substantive content. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS confirm that no outcomes are present, as there is no descriptive text, data, or evidence of any changes, results, or impacts in the PCR section."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_004",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "2. Énumérer jusqu'à dix des plus importants extrants de recherche découlant du projet. Fournir le lien si possible."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The research team produced a patent and published several articles as direct outputs of the project, representing the production of research and evidence. While the text is brief and does not detail the content or quality of these outputs, they clearly constitute knowledge products resulting from research activities.",
+          "quote": "L'équipe de recherche enregistré un brevet et publié plusieurs articles dans le cadre de ce projet.",
+          "chunk_id": "Rapport de fin de projet 108517_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "2. Énumérer jusqu'à dix des plus importants extrants de recherche découlant du projet. Fournir le lien si possible."
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria. The Knowledge Production immediate outcome had moderate evidence strength but was retained because: (1) it is marked present with a clear justification linking research outputs (patent and articles) to knowledge production, and (2) the quote directly references concrete outputs rather than just activities or intentions. No intermediate outcomes were identified in either analysis; the source text describes research products/deliverables rather than medium-term changes in policy, practice, or systems. While the evidence is moderate rather than strong (due to lack of detail about content, southern-based nature, or explicit connection to climate resilience and food systems), it provides sufficient concrete evidence of knowledge production to be included."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_005",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "Brevet"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found zero outcomes present (all marked \"present\": false). The source text is a patent filing citation for peptide nanorods, which is unrelated to climate-resilient food systems and contains no evidence of any CRFS program outcomes—neither immediate nor intermediate. Without any outcomes marked as present, there is nothing to retain or synthesize."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_006",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FAITS SAILLANTS DU PROJET"
+        },
+        {
+          "level": 2,
+          "text": "Articles scientifiques"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "Multiple peer-reviewed scientific articles have been published in reputable journals on topics related to vaccine formulations, nanoparticle technologies, and innovations against respiratory pathogens. These publications represent clear evidence of increased production of high-quality research outputs.",
+          "quote": "Calzas C., Mao M., Turpaud M., Viboud Q., Mettier J., Figueroa T., Bessière P., Mangin A., Sedano L., Hervé P.L., Volmer R., Ducatez M.F., Bourgault S., Archambault D., Le Goffic R., Chevalier C. (2021) Immunogenicity and Protective Potential of Mucosal Vaccine Formulations Based on Conserved Epitopes of Influenza A Viruses Fused to an Innovative Ring Nanoplatform in Mice and Chickens. Frontiers in Immunology",
+          "chunk_id": "Rapport de fin de projet 108517_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FAITS SAILLANTS DU PROJET"
+            },
+            {
+              "level": 2,
+              "text": "Articles scientifiques"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": "Only one immediate outcome (Knowledge Production) met the inclusion criteria with strong evidence. The Development and Testing of Innovations outcome had only moderate evidence strength and relied on interpretation of vaccine research relevance to CRFS contexts without explicit connection to climate-resilient food systems. Equitable Partnerships and Networks was rated weak due to limited evidence of equity or southern leadership from author lists alone. No intermediate outcomes were identified in either analysis, as the text consists solely of research publication citations without narrative describing policy or practice changes."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_007",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate outcome analyses found no outcomes present in the source text. The text consists only of a French-language section header asking about reasons for outputs not being produced or being of poor quality, with the response \"Sans objet\" (Not applicable). This is a procedural response indicating the question does not apply to the project, but provides no substantive evidence of any outcomes—immediate or intermediate. No outcomes meet the inclusion criteria for presence and evidence strength."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_008",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "RÉSULTATS DU PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the Immediate and Intermediate analyses found no outcomes present in the source text. The text contains only a section heading \"RÉSULTATS DU PROJET\" (Project Results) with no substantive content describing any changes, results, or outcomes. Without descriptive text, no outcomes can be identified or supported with evidence. All outcome types were marked as \"present: false\" in both analyses."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_009",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [],
+      "notes": "After reviewing both the immediate and intermediate analyses, no outcomes met the inclusion criteria. Both analyses found zero outcomes marked as present (all were \"present\": false). The source text appears to be an introductory/contextual section from a PCR that describes the scientific rationale and background for research on avian influenza (the problem being addressed) rather than reporting on outcomes achieved by the project. Without any outcomes marked as present in either analysis, there is no evidence to support any immediate or intermediate outcomes from this text section."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_010",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both analyses, no outcomes met the inclusion criteria. The only outcome marked as present was \"Knowledge Production\" with moderate evidence strength. However, this outcome does not meet the threshold for inclusion because: (1) the text does not explicitly confirm this is southern-based research (only inferred from French language); (2) the connection to climate-resilient food systems is implicit rather than explicit; (3) most critically, the text explicitly states that despite the importance and potential of the DIVA approach, the research team \"did NOT conduct investigations on the DIVA aspect,\" indicating incomplete research outcomes. The moderate evidence strength combined with these significant limitations means this outcome cannot be confidently retained. No intermediate outcomes were identified as present in either analysis."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_011",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RAPPORT DE FIN DE PROJET"
+        },
+        {
+          "level": 2,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi ?"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project systematically tested multiple vaccine constructions (nanorings and nanofilaments) and three different adjuvants, generating evidence and knowledge about avian flu vaccine development approaches. Although the research did not produce a protective vaccine, it produced a broad range of experimental results from systematic testing.",
+          "quote": "L'équipe du projet a réalisé un certain nombre de constructions de nanorings et nanofilaments et testé trois adjuvants différents, ce qui a permis d'obtenir un large éventail de résultats.",
+          "chunk_id": "Rapport de fin de projet 108517_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RAPPORT DE FIN DE PROJET"
+            },
+            {
+              "level": 2,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés ? Pour quels motifs les choses se sont-elles passées ainsi ?"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": "After applying the resolution rules, only one outcome had sufficient evidence to be retained. \"Knowledge Production\" (immediate) had moderate evidence strength with clear justification linking research activities to knowledge generation. \"Development and Testing of Innovations\" was excluded due to weak evidence strength and lack of evidence for vulnerable community involvement as required by the outcome definition. \"Financial Resources Mobilized\" was excluded due to weak evidence strength—the additional funding appears to be an internal project extension rather than mobilization from external sources. No intermediate outcomes were identified in the intermediate analysis. The project appears to be a biomedical vaccine research effort that ultimately failed to meet its objectives, with limited alignment to climate-resilient food systems outcomes."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_012",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "- Un changement positif à grande échelle"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project supported research that uses innovative technologies to develop new livestock vaccines for smallholder farmers in vulnerable regions. This represents southern-based research and evidence production aimed at addressing livestock health and productivity challenges in climate-affected food systems.",
+          "quote": "Le premier appel à propositions au titre du LVIF vise à soutenir les travaux de recherche qui recourent à des technologies novatrices pour mettre au point, de manière accélérée, de nouveaux vaccins pour le bétail qui sont plus efficaces, accessibles et abordables pour les petits éleveurs.",
+          "chunk_id": "Rapport de fin de projet 108517_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "- Un changement positif à grande échelle"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria. Knowledge Production (immediate) had strong evidence showing research work supported through the LVIF call. Development and Testing of Innovations had moderate evidence but was excluded because the text emphasizes only potential ('a le potentiel de développer') rather than actual development or testing of innovations with beneficiary involvement. No intermediate outcomes were documented; the text describes project intentions and potential rather than realized changes in policy, practice, or systems."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_013",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "- Un changement positif à grande échelle"
+        },
+        {
+          "level": 2,
+          "text": "- Soutenir les chefs de file de demain"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project provided training and supervision for a scholarship holder from a developing country at UQAM, which represents concrete capacity building for a southern researcher who can contribute diverse perspectives to climate and food systems debates.",
+          "quote": "Le projet a aussi permis l'encadrement d'un boursier à l'Université du Québec à Montréal (UQAM) qui vient d'un pays en développement.",
+          "chunk_id": "Rapport de fin de projet 108517_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "- Un changement positif à grande échelle"
+            },
+            {
+              "level": 2,
+              "text": "- Soutenir les chefs de file de demain"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_014",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "- Un changement positif à grande échelle"
+        },
+        {
+          "level": 2,
+          "text": "- Partenaire de choix"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The only outcome marked as present was \"Financial Resources Mobilized\" (Immediate), but it had \"weak\" evidence strength and was described as a factual statement about project structure rather than a clear demonstration of resources mobilized as a direct result of program activities. All other outcome types were marked as not present in both analyses. The source text appears to be primarily descriptive of project inputs and funding arrangements rather than documenting achieved outcomes."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_015",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIFS"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "Research was conducted producing experimental evidence on nanovaccine development, with production and purification of nanovaccines and validation in mouse models both partially achieved. This represents generation of research outputs and evidence in the domain of veterinary vaccine development.",
+          "quote": "Objectif spécifique 1 : Production et purification des nanovaccins par des approches génétiques, chimiques et/ou biochimiques. Pleinement atteint ☐✓3",
+          "chunk_id": "Rapport de fin de projet 108517_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIFS"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Innovative nanoparticulate vaccine preparations were developed using two cutting-edge nanotechnologies (nanorings and nanofilaments) and tested in animal models to evaluate immunogenicity and protective capacity. The innovation was developed and experimentally tested despite not fully achieving all objectives.",
+          "quote": "La mise au point de préparations vaccinales nanoparticulaires contre les virus de l'influenza aviaire de type A (VIA) basées sur l'utilisation de deux nanotechnologies de pointe et innovantes développées au sein de nos laboratoires, les nanorings et les nanofilaments.",
+          "chunk_id": "Rapport de fin de projet 108517_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIFS"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        }
+      ],
+      "notes": "Both immediate outcomes have moderate evidence strength but are included because they have clear justifications linking research activities to specific outcome types with direct supporting quotes. No intermediate outcomes were identified in either analysis—the text describes research activities and outputs but does not document changes in policy, practice, or systems that would constitute intermediate-level outcomes. Note that this project appears focused on veterinary vaccine research rather than climate-resilient food systems, which explains the absence of outcomes related to CRFS themes such as equity, gender, southern perspectives, or food systems practice and policy."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_016",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RENDEMENT FINANCIER"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS, no outcomes meet the inclusion criteria. Both analyses independently concluded that the SOURCE_TEXT is a financial performance section containing only administrative and budget information (initial budget of CAD $1,260,321, supplemental funding of CAD $511,000, and total funding of CAD $1,771,321.00). No immediate outcomes (0 of 7 types marked as present) and no intermediate outcomes (0 of 4 types marked as present) were identified. The text describes financial allocations and a planned proof-of-concept study but does not document any actual changes in knowledge, capacity, policy, practice, partnerships, or other CRFS outcomes. Therefore, no outcomes had sufficient evidence to be retained."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_017",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RENDEMENT FINANCIER"
+        },
+        {
+          "level": 2,
+          "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no substantive content in the SOURCE_TEXT—only a section header in French (\"CONSIDÉRATIONS D'ORDRE STRATÉGIQUE\" / \"Strategic Considerations\"). Without actual text describing changes, results, or impacts, no Immediate or Intermediate Outcomes could be identified or assessed. All outcome types were marked as not present."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_018",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RENDEMENT FINANCIER"
+        },
+        {
+          "level": 2,
+          "text": "9. Les stratégies d'atténuation des risques décrites dans le document d'approbation de projet ont-elles été efficaces ? Des risques imprévus ont-ils modifié le projet?"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate and Intermediate analyses found no evidence of any CRFS-related outcomes (all outcome types marked as \"present\": false). The text section describes a vaccine development project focused on technical performance and risk mitigation, with no connection to climate-resilient food systems, climate adaptation, food security, or any of the predefined CRFS Immediate or Intermediate Outcome types. Without any outcomes marked as present, there are no candidates to filter by evidence strength or consolidate into the final list."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_019",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate and Intermediate analyses confirm that the source text is merely a blank template section header in French with instructions for completion. It contains no actual substantive content describing project outcomes, changes, results, or achievements. Therefore, no outcomes (immediate or intermediate) can be identified or supported from this text."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_020",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        },
+        {
+          "level": 2,
+          "text": "Observations du directeur"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and experimentally tested multiple nanoparticle constructions for a new generation avian flu vaccine targeting conserved viral antigens. Although the innovation was not successful, the testing phase clearly occurred, demonstrating this immediate outcome.",
+          "quote": "Le projet visait à cibler deux antigènes viraux conservés du virus de la grippe aviaire en utilisant des nanoparticules et un nouvel adjuvant. Cependant, les différentes constructions de nanoparticules testées n'ont pas montré de protection dans les expériences",
+          "chunk_id": "Rapport de fin de projet 108517_020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            },
+            {
+              "level": 2,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated research learning about obstacles and opportunities in vaccine development, which contributes to expanding understanding and guides future research investments. This knowledge was produced even though the vaccine did not achieve its intended technical results.",
+          "quote": "Ces expériences permettent de mieux comprendre les obstacles et les opportunités, ce qui guide les futurs investissements et efforts de recherche.",
+          "chunk_id": "Rapport de fin de projet 108517_020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            },
+            {
+              "level": 2,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_021",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        },
+        {
+          "level": 2,
+          "text": "Mesures à prendre/Prochaines étapes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The SOURCE_TEXT contained only a section header in French (\"Mesures à prendre/Prochaines étapes\" / \"Measures to take/Next steps\") with no substantive content. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS confirmed that all outcome types were marked as not present due to the absence of any text describing changes, results, or outcomes. Without actual content describing completed actions or achieved results, there is no evidence for any Immediate or Intermediate Outcomes."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_022",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        },
+        {
+          "level": 2,
+          "text": "Liste de distribution"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both immediate and intermediate analyses confirm that the source text is purely administrative/procedural content (a distribution list in French specifying report recipients). There is no evidence of any changes, results, or outcomes related to the CRFS program."
+    },
+    {
+      "chunk_id": "Rapport de fin de projet 108517_023",
+      "document_name": "Rapport de fin de projet 108517.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        },
+        {
+          "level": 2,
+          "text": "Observations"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in the source text. The text contains only administrative instructions in French regarding document attachments and confidentiality of project completion reports, with no substantive content about program activities, changes, or outcomes. No outcomes met the inclusion criteria (present=true with sufficient evidence strength)."
+    }
+  ]
+}

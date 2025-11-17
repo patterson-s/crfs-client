@@ -1,0 +1,678 @@
+{
+  "document_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]",
+  "timestamp": "20251113_175921",
+  "total_chunks": 16,
+  "chunks": [
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_000",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 4,
+          "text": "Abstract"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both the immediate and intermediate analyses, no outcomes met the inclusion criteria. Both analyses identified that the source text is a forward-looking project abstract describing intended activities and objectives rather than a completion report documenting achieved results. All immediate and intermediate outcome types were marked as \"present: false\" because the text uses future tense language (\"will generate,\" \"will promote,\" \"will contribute\") and contains no evidence of actual changes or results that have occurred. Therefore, no outcomes have sufficient evidence to be retained in the final list."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        1,
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated extensive southern-based research evidence on COVID-19 impacts and food system resilience across five Latin American countries, producing 3 peer-reviewed papers, 23 conjuncture analyses, 3 policy briefs, and 3 working papers that document climate and food system issues, gender-differentiated impacts, and resilience solutions.",
+          "quote": "The scientific production of this project is outstanding in quantity and quality. It has generated three peer reviewed papers (including one not yet published but accepted), 23 conjuncture analyses, 3 policy briefs and 3 working papers. They cover five countries of Latin America, with analysis extending to the entire region, that became one of the most comprehensive set of documentation of the impacts of the COVID-19 in Latin American Food Systems and possible solutions to address recovery.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Policymakers across Colombia, Guatemala, Mexico, Ecuador, and Chile gained improved understanding of food system vulnerabilities, determinants of food insecurity, and effective policy interventions through participatory processes and engagement with research evidence, leading to discussions to create or reorient public policies affecting territorial stakeholders.",
+          "quote": "The project conducted participatory processes of prioritization and generation of public policy proposals based on research evidence, involving actors at different levels active in territorial development. Based on this, different policy incidence strategies were promoted, at the national and local levels, which has resulted in discussion processes with decision-makers to create or reorient public policies with an impact on territorial stakeholders.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Diverse Latin American perspectives on food systems—including evidence from peasant and indigenous organizations in Guatemala—were positioned in electoral discussions and regional policy dialogues, while Rimisp established its reputation as a high-quality Latin American research network with comprehensive documentation across five countries.",
+          "quote": "In Guatemala, evidence generated through the participatory process with peasant and indigenous organizations in Alta Verapaz were positioned in the electoral discussion, including the access to local market, healthy food in public schools, economic and commercialization programs for women, coordination between organizations, ancestral authorities and municipal authorities and protection of water and forest resources.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project informed concrete policy changes across multiple countries: in Chile, the FIES food insecurity scale was formally incorporated into the national multidimensional poverty measurement framework to guide public policy decisions; in Colombia, the Government of Nariño adopted a departmental agroecology strategy with pilot implementation.",
+          "quote": "In Chile, through the participation of the director of the Rimisp-Chile office in the Presidential Expert Advisory Commission for updating poverty measurement, and based on the findings of the food insecurity study conducted within the framework of the project, the FIES scale of food insecurity experience was incorporated into the health dimension of multidimensional poverty measurement. This incorporation underscores the importance of poverty measurement as a key tool to inform and guide public policy decisions in the country.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Local actors and organizations adopted climate-resilient and agroecological practices, including implementing demonstration plots for sustainable production of maize, rice, and cocoa in Ecuador through collaboration with AGROCALIDAD and Rural Dialogue Groups, and implementing native seed protection initiatives in Colombia with local organizations.",
+          "quote": "In Ecuador, the project developed a political incidence strategy to strengthen Family Farming in the provinces of Guayas and Los Ríos. This strategy included implementing demonstration plots for sustainable production of maize, rice, and cocoa in collaboration with local actors and promoting agroecological practices through agreements with AGROCALIDAD",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Rimisp, as a southern-led Latin American research network, gained increased influence in regional and national policy dialogues, with the director of Rimisp-Chile participating in the Presidential Expert Advisory Commission and directly influencing national poverty measurement policy, while peasant and indigenous organizations engaged in positioning evidence in electoral discussions in Guatemala.",
+          "quote": "In Chile, through the participation of the director of the Rimisp-Chile office in the Presidential Expert Advisory Commission for updating poverty measurement, and based on the findings of the food insecurity study conducted within the framework of the project, the FIES scale of food insecurity experience was incorporated into the health dimension of multidimensional poverty measurement.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_002",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced substantial peer-reviewed research outputs on climate resilience and food systems, including papers on COVID-19 shocks affecting food security, impacts on family farming, multidimensional poverty, pandemic economic and social impacts, food systems governance, and food crisis indicators in Latin America. These represent high-quality, southern-based research addressing climate and food system challenges with equity dimensions.",
+          "quote": "Julio A. Berdegué, María. Castillo b, Ileana Gómez, Gustavo Gordillo, José Navea, Irvin Rojas, Rodrigo Yáñez. 2024. The importance of assets for coping with COVID-19 and other shocks. Global Food Security.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Southern-based researchers produced research outputs addressing regional food system challenges across Latin America (Guatemala, Mexico, Ecuador, Chile, Colombia). Extensive media dissemination (125 publications in mostly local digital and printed journals, plus radio interviews) demonstrates that southern perspectives on food systems and COVID-19 impacts are being actively represented and disseminated in regional dialogues.",
+          "quote": "the project has been very prolific in terms of written publication, but also in terms of media appearance, with a total of 125 publications in journal (mostly locals, digital and printed) and radio interviews.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_003",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a comprehensive southern-based research study documenting COVID-19's impact on food systems in Latin America and the Caribbean, which became one of the most comprehensive studies used in IDRC's landmark Synthesis of COVID and Food Systems Initiative.",
+          "quote": "This project has been one of the main source of documentation of the impact of the COVID 19 on food systems in LAC. For IDRC, it is one of the most comprehensive study used in our landmark Synthesis of IDRC's COVID and Food Systems Initiative.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The research findings were publicized and disseminated through multiple media outlets and forums across the LAC region, enabling decision-makers and stakeholders to gain improved understanding of food system vulnerabilities, pandemic impacts, and barriers to food security in the region.",
+          "quote": "Also is was publicized and used in the LAC region through several medias and forums.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The Latin American and Caribbean research study was recognized and incorporated into IDRC's landmark synthesis document, giving visibility to southern perspectives on food systems and climate-related shocks at an institutional and global level.",
+          "quote": "For IDRC, it is one of the most comprehensive study used in our landmark Synthesis of IDRC's COVID and Food Systems Initiative.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The project's research evidence was integrated into IDRC's landmark Synthesis of COVID and Food Systems Initiative and was disseminated through various media and forums in the LAC region, demonstrating uptake of findings into major institutional syntheses that can inform policy dialogues on food systems and pandemic impacts.",
+          "quote": "For IDRC, it is one of the most comprehensive study used in our landmark Synthesis of IDRC's COVID and Food Systems Initiative. Also is was publicized and used in the LAC region through several medias and forums.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_004",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The research team adapted their methodology to include both women's and men's voices, resulting in more complete and enriching knowledge about gender dynamics in rural contexts. This methodological refinement produced higher-quality evidence that better captures the heterogeneity of rural realities and women's specific contributions.",
+          "quote": "During interviews, it became clear that to better understand the heterogeneity of rural realities and the specific contributions of women, it was necessary to broaden the perspective and include men's voices. Therefore, interviews were conducted with both women and men, allowing a more complete and enriching vision of gender dynamics in the rural context.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The research team demonstrated strengthened capacity to integrate gender equality in their research practice by recognizing limitations in their initial gender-specific instruments and adaptively improving their methodology during implementation. This represents enhanced skills and approaches to better capture women's contributions and gender dynamics.",
+          "quote": "Specific research instruments from the methodology were conceived to exclusively target women, such as life stories and focus groups. During interviews, it became clear that to better understand the heterogeneity of rural realities and the specific contributions of women, it was necessary to broaden the perspective and include men's voices.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Both immediate outcomes have moderate evidence strength but meet inclusion criteria: each has clear justification linking the described methodological adaptation to concrete changes (improved knowledge quality and enhanced gender research capacity), and the quotes directly reference these changes rather than just activities or intentions. No intermediate outcomes were supported by the text, which describes project implementation processes rather than external system or actor behavior changes."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_005",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "14. How did this project contribute to one or more of IDRC's strategic objectives?"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project documented differentiated impacts of COVID-19 on women in multiple roles within food systems (producers, food suppliers, workers, mothers), producing southern-based research evidence on gender equality issues relevant to climate-resilient food systems.",
+          "quote": "It had also a strong focus on gender integration, aiming at documenting differentiated impacts the COVID 19 on women as producers, food suppliers, workers in non-agricultural activities and as mothers and promoting strategies for gender empowerment based on these evidence.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "14. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers gained improved understanding of food system challenges and policy solutions through evidence-based policy options that addressed women's economic autonomy, access to productive assets, and associative capacity in agri-food systems.",
+          "quote": "This was reflected in the policy options promoted and supported, that aimed at promoting women's economic autonomy through empowerment, access to productive assets, and associative capacity in relation to agri-food systems.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "14. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Policy options were promoted and supported that aimed at promoting women's economic autonomy through empowerment, access to productive assets, and associative capacity in agri-food systems, representing concrete policy action informed by project evidence on differentiated COVID-19 impacts.",
+          "quote": "This was reflected in the policy options promoted and supported, that aimed at promoting women's economic autonomy through empowerment, access to productive assets, and associative capacity in relation to agri-food systems.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "13. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            },
+            {
+              "level": 2,
+              "text": "14. How did this project contribute to one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": "Three outcomes retained after filtering: two immediate (Knowledge Production, Improved Understanding) and one intermediate (Informing Policy). All had moderate evidence strength but clear justifications linking described changes to outcome definitions with direct supporting quotes. The intermediate outcome 'Sustained Gender Equality and Inclusion Transformations' was excluded due to weak evidence strength - while the text mentions promoting empowerment strategies, it does not clearly describe sustained institutional changes or transformation of root causes of inequity."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_006",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the SOURCE_TEXT. The text contained only a document header (\"PROJECT COMPLETION REPORT\") with no substantive content about project activities, results, or outcomes. Without any descriptive content, no Immediate or Intermediate Outcomes can be identified or assessed. All outcome types were marked as \"present\": false with null evidence."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_007",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "15. OBJECTIVES"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. The IMMEDIATE_ANALYSIS identified two potential outcomes (Knowledge Production and Improved Understanding of Climate and Food System Issues and Policy Solutions), both with moderate evidence strength. However, both analyses note that the source text describes project objectives and intentions rather than actual achievements or completed changes. The text uses future-oriented language ('generate evidence,' 'promote political and institutional changes') that describes what the project aims to do, not what has occurred. Per Rule 2, moderate-evidence outcomes should only be included if the quote directly references a concrete change, not just activities, intentions, or vague claims. Since these quotes describe planned activities rather than realized outcomes, they do not meet the threshold for inclusion. The INTERMEDIATE_ANALYSIS found no intermediate outcomes present. Therefore, the final list contains no outcomes with sufficient evidence of actual change."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_008",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "15. OBJECTIVES"
+        },
+        {
+          "level": 3,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated evidence on COVID-19 impacts in agri-food systems and family farming through secondary and primary research with a gender lens across five countries (Mexico, Guatemala, Colombia, Ecuador, and Chile). This directly represents the production of southern-based research evidence on food systems with gender integration.",
+          "quote": "Generate evidence on the impacts of COVID-19 in the agri-food systems and small and medium-scale FF in two territories in Mexico, Guatemala, Colombia, Ecuador and Chile, through secondary and primary research, that include a gender lens.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "15. OBJECTIVES"
+            },
+            {
+              "level": 3,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "After applying resolution rules, only one outcome met the inclusion criteria. Knowledge Production (immediate) had strong evidence and a clear quote demonstrating evidence generation across five countries. The \"Improved Understanding of Climate and Food System Issues and Policy Solutions\" outcome from IMMEDIATE_ANALYSIS was excluded because it had moderate evidence strength and the quote only described project objectives (evidence-based policy dialogue and technical assistance) rather than actual changes or improvements in understanding among decision-makers. No intermediate outcomes were supported by the text, which appears to be an incomplete template section describing objectives rather than achieved outcomes."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_010",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes were identified in either the Immediate or Intermediate analyses. The SOURCE_TEXT contained only a section heading \"STRATEGIC CONSIDERATIONS\" with no substantive content to evaluate. Without any descriptive text about changes, results, or impacts, no outcomes could be assessed or retained."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_011",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "STRATEGIC CONSIDERATIONS"
+        },
+        {
+          "level": 2,
+          "text": "17. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no outcomes present in this PCR text section. The section focuses exclusively on risk mitigation strategies (COVID-19 pandemic, political instability) and research ethics processes—all operational/management topics rather than outcome-level changes. Without any outcomes marked as present in either analysis, there are no candidates to evaluate for evidence strength or to include in the final outcomes list."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_012",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "STRATEGIC CONSIDERATIONS"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "RIMISP, a Latin American organization, produced robust research on COVID impacts and food security, generating 23 conjuncture analyses, policy briefs, working papers, and three peer-reviewed publications. This represents high-quality, southern-based research outputs on food systems and vulnerability.",
+          "quote": "Not only did it generate robust and extensive results on the impacts of COVID and COVID measures on the food security and vulnerability status of households in multiple countries of Latin America, but it successfully extended its assessment to other types of shocks (subsequent to COVID).",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "RIMISP successfully published three peer-reviewed publications to engage with the scientific community and contribute to global debates, representing diverse southern perspectives from Latin America in global scientific dialogues on food security and vulnerability.",
+          "quote": "Finally, I am particularly pleased to see the three peer review publications as IDRC repeatedly encouraged RIMISP to move beyond its traditional knowledge sharing strategy and to complement its internal publications (such as the 23 conjuncture analysis, policy briefs and working papers) by peer reviewed scientific publications to engage with the scientific community and contribute to global debates.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Research evidence from the project was used to inform policy incidence strategy and processes in Colombia and Guatemala, with extensive stakeholder engagement. This represents a change in how policy is being developed and influenced by the project's evidence.",
+          "quote": "The magnitude of engagement with multiple stakeholders and the use of research evidence to inform policy incidence strategy and processes (such as in Colombia and Guatemala) are also very impressive.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "RIMISP, a southern-led organization, increased its influence in global knowledge dialogues by publishing in peer-reviewed journals and contributing to global scientific debates on food security and COVID impacts, moving beyond its traditional regional knowledge-sharing approach.",
+          "quote": "Finally, I am particularly pleased to see the three peer review publications as IDRC repeatedly encouraged RIMISP to move beyond its traditional knowledge sharing strategy and to complement its internal publications (such as the 23 conjuncture analysis, policy briefs and working papers) by peer reviewed scientific publications to engage with the scientific community and contribute to global debates.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "STRATEGIC CONSIDERATIONS"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader comments"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": "Four outcomes met the inclusion criteria after filtering by evidence strength and presence. Two moderate-evidence outcomes were excluded: \"Improved Understanding\" (immediate) was dropped because it largely overlaps with \"Informing Policy\" (intermediate), which more precisely captures the change in policy processes described. \"Gender Equality and Inclusion Capacity\" (immediate) was excluded because while gender integration is mentioned, the evidence is too brief to confirm meaningful capacity development beyond existing organizational maturity. Two weak-evidence outcomes were excluded: \"Informing Practice\" focused on organizational diversification rather than widespread practice change, and \"Sustained Gender Equality and Inclusion Transformations\" lacked evidence of transformational power dynamics changes. The final list represents well-supported outcomes spanning both immediate (knowledge and perspectives) and intermediate (policy influence and global voice) levels."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_013",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found that no outcomes were present in the source text. The text consists only of an introductory cover page or administrative note with positive feedback on the project and PCR quality, containing no substantive evidence of any immediate or intermediate outcomes."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_014",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced southern-based research evidence on indigenous community food systems and their resilience to COVID shocks, including a comparative analysis across 5 Latin American countries. This represents new knowledge generation on food system resilience and protective factors in indigenous communities.",
+          "quote": "It was intriguing to note the reference to differing impacts of the COVID shocks to indigenous community food systems, and suggesting that in some cases they were more resilient and less vulnerable. Indeed, such was the case across all communities however it might be valuable to extend knowledge on the protective factors.",
+          "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_014",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Resolution rationale: Only one immediate outcome (Knowledge Production) met inclusion criteria with moderate evidence that was sufficiently clear and concrete. The second immediate outcome from IMMEDIATE_ANALYSIS (\"Improved Understanding of Climate and Food System Issues and Policy Solutions\") was excluded because the evidence is speculative—the Director expresses hope to \"learn more about\" policy responses and whether they \"were considered or implemented,\" indicating uncertainty rather than documented evidence of improved understanding among decision-makers. The language suggests inquiry about future potential rather than achieved change. No intermediate outcomes were identified in INTERMEDIATE_ANALYSIS, and this determination is correct given the exploratory, prospective nature of the text (asking what \"may be considered in future\"). The retained Knowledge Production outcome is supported by concrete reference to research findings on indigenous food system resilience across multiple countries."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_015",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS confirm that the SOURCE_TEXT contains only a section header with placeholder text and no substantive content. No outcomes (immediate or intermediate) are present in this empty section. All outcome types were marked as \"present\": false. Therefore, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1]_016",
+      "document_name": "PCR_109494_Impact_of_COVID-19_on_family_farming_and_food_security_in_Latin_America[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes were present in either the immediate or intermediate analyses. Both analyses confirmed that the text section contains only administrative information about the PCR document itself (distribution lists, formatting notes, confidentiality statements) with no substantive content about project activities, outputs, or outcomes. No outcomes met the inclusion criteria."
+    }
+  ]
+}

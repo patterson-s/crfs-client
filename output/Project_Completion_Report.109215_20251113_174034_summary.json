@@ -1,0 +1,828 @@
+{
+  "document_id": "Project Completion Report.109215",
+  "timestamp": "20251113_174034",
+  "total_chunks": 14,
+  "chunks": [
+    {
+      "chunk_id": "Project Completion Report.109215_000",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project fostered empowerment of local coalitions and generated dynamics linking public, private, and civil society actors with special attention to young women and men and persistently excluded groups. This represents the formation and strengthening of multi-stakeholder partnerships focused on inclusive development.",
+          "quote": "the project contributes towards the generation of dynamics for inclusive territorial development, which links strengthened public, private and civil society actors, with special attention placed on young women and men",
+          "chunk_id": "Project Completion Report.109215_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": "Applied resolution rules strictly. Three immediate outcomes were identified as present in IMMEDIATE_ANALYSIS (Knowledge Production, Development and Testing of Innovations, and Strengthening Diverse Southern Perspectives), all with moderate evidence strength. However, upon review, only Equitable Partnerships and Networks had strong evidence with a clear quote describing concrete multi-actor partnership formation. The other moderate-strength outcomes relied on methodological descriptions and aspirational language rather than demonstrable changes. The text appears to be from a Project Abstract section describing intended approaches rather than reporting achieved results, explaining why INTERMEDIATE_ANALYSIS found no intermediate outcomes present. The single retained outcome (Equitable Partnerships and Networks) has the clearest evidence of actual change through coalition empowerment and actor linkages, though even this may be describing intended contributions rather than fully realized outcomes."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_001",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced rigorous evidence on well-being perceptions among youth and women in relation to territorial development, using multiple research methods (photovoice, workshops, interviews, Territorial Quality of Life and Subjective Well-being Survey) to document specific dimensions including food production, biocultural heritage, education access, youth leadership, and gender roles.",
+          "quote": "The process of coalition building was supported by a reflection on well-being, where activities such as photovoice, workshops, interviews and surveys (including an overall Territorial Quality of Life and Subjective Well-being Survey) were conducted.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "Multi-actor coalitions (municipalities, social leaders, young people, environmental organizations) were formed and strengthened in four territories despite COVID-19, functioning with regular meetings, Territorial Development Agendas, and Advocacy Strategies. Women's participation was significant in Peru and Colombia, indicating equity in partnership formation.",
+          "quote": "Socially inclusive coalitions were conformed or strengthened and engaged in territorial development processes. In spite of the Covid-19 pandemic, which allowed just a few months of work before the outbreak, the coalitions could be conformed in the four territories, they are functioning, and they have achieved several activities, such as the creation of Territorial Development Agenda, regular meetings, and devised Advocacy Strategies and developed Cooperation Agreements with public or private actors.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "Twenty women in Peru received empowerment training covering self-knowledge, communication and negotiation skills, women's rights, gender approach, gender inequalities, legal framework, political advocacy, and gender equity in plans. This strengthened capacity resulted in a Women's Agenda that was integrated into the Territorial Development Agenda.",
+          "quote": "In Peru, the local partner Cedepas organised empowerment trainings for 20 women, addressing self-knowledge, self-esteem, communication and negotiation skills; women's rights, gender approach, gender inequalities; legal framework, behavioural patterns, political advocacy, and gender equity in the agenda and implementation of plans.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Youth and women co-created and tested innovative participatory methodologies (photovoice, systematization of experiences) for territorial development. A total of 130 young people were trained and became part of functioning coalitions, with trainings addressing youth political participation, participatory methodologies, socio-territorial conflicts, perception of well-being, agriculture and innovation, and social coalitions.",
+          "quote": "Young men and women were trained and are part of the coalitions. Over the three years of the project, a total of 130 young people enrolled in trainings addressing common conjunctures and challenges in Latin America and the subregions; youth political participation in Latin America; participatory methodologies (such as photovoice and systematisation of experiences); socio-territorial conflicts and territorial defence; perception of well-being; agriculture and innovation; and social coalitions and dialogue.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Youth and women participants developed improved understanding of territorial challenges and solutions, with evolved awareness of well-being dimensions including food production, biocultural heritage, youth leadership, and gender roles. In Mexico, participants shifted from opposition to 'death projects' to proactive 'life projects,' demonstrating solution-oriented thinking.",
+          "quote": "The project shows that as a result of their participation in the process of territorial development the awareness of youth and women regarding what is considered wellbeing has evolved and they developed a common narrative about what aspects of daily life make up living well.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Coalitions developed Territorial Development Agendas and reached Cooperation Agreements with public actors (municipalities, Mesa Agropecuaria Municipal, CONAMYPE). In Peru, a Women's Agenda was integrated into the Territorial Development Agenda, representing policy instruments at the territorial level that embed CRFS-relevant approaches including youth participation, gender equality, food production, and biocultural heritage.",
+          "quote": "The coalitions developed Territorial Development Agendas, giving particular attention to youth and gender. Mexico and El Salvador were the first territories that reached their territorial development agenda after a little more than two years of work.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Youth and women adopted new practices in territorial development, with 130 trained young people now part of functioning coalitions conducting regular meetings and advocacy. In Mexico, participants shifted from reactive opposition to 'death projects' to proactively promoting 'life projects,' representing a behavioral change in how actors engage with territorial development and climate-resilient food systems.",
+          "quote": "For example, in Mexico this allowed participants to move from an opposition to 'death projects' (mainly represented by mining projects) to a proactive narrative of 'life projects'. These life projects, expressed in the narrative, projection and agency (in the work of the coalitions), actively promote living well (well-being) rather than merely resisting to exogenous factors.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Sustained Gender Equality and Inclusion Transformations",
+          "justification": "Structural changes addressed root causes of gender inequity through empowerment training for 20 women in Peru covering women's rights, gender approach, gender inequalities, and behavioral patterns, leading to a Women's Agenda integrated into the Territorial Development Agenda. The project shows shifts in awareness about gender roles as a key component of well-being, suggesting changes in norms and institutional practices.",
+          "quote": "In Peru, the local partner Cedepas organised empowerment trainings for 20 women, addressing self-knowledge, self-esteem, communication and negotiation skills; women's rights, gender approach, gender inequalities; legal framework, behavioural patterns, political advocacy, and gender equity in the agenda and implementation of plans. Through these trainings, they developed a Women's Agenda, which they used as input for the Territorial Development Agenda and its management.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern-led organizations (Cedepas in Peru, community coalitions in Mexico) took leadership roles in territorial policy dialogues and decision-making. Local coalitions composed of municipalities, social leaders, young people, and community organizations are driving territorial development agendas and engaging public and private actors through advocacy strategies, demonstrating southern actors leading subnational policy processes.",
+          "quote": "Mexico (Sierra Norte de Puebla) was an example of the later, where the community is the basis of the coalition and includes the municipality authorities of Ixtacamaxtitlán, social leaders and young people who have participated in the project's training... The project allowed including other actors to the existing coalition such as the 'Probosque de Mexcaltepec' and 'Protección ecológica y medio ambiente de Tepexoxuca'.",
+          "chunk_id": "Project Completion Report.109215_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_002",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses confirm that the SOURCE_TEXT is a blank template/form header with instructions for reporting, not actual project content. No outcomes (immediate or intermediate) are present, as the text contains no evidence of changes, results, or completed activities—only prompts for information to be filled in. Therefore, no outcomes meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_003",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        },
+        {
+          "level": 2,
+          "text": "Working Papers (see www.rimisp.org/biblioteca for more publications on this theme)"
+        }
+      ],
+      "source_pages": [
+        3,
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced substantial southern-based research outputs on rural food systems, well-being, and territorial development. Multiple working papers, methodological reports, and open-access databases were created by Rimisp addressing quality of life, subjective well-being, youth perspectives, and territorial inclusion in Latin America.",
+          "quote": "Rimisp, 2022. Diseño metodológico de la Encuesta de Medición de Calidad de Vida y Bienestar Subjetivo... The project participated to IDRC pilot project on open data. The team completed the process to submit the data from the Territorial Quality of Life and Subjective Well-being Survey (condensed into six databases corresponding to the territories in which it was applied). These databases are open access and hosted in the Harvard Dataverse directory",
+          "chunk_id": "Project Completion Report.109215_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "Working Papers (see www.rimisp.org/biblioteca for more publications on this theme)"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "Southern (Latin American) perspectives on rural development, well-being, and territorial inclusion from Peru, El Salvador, and Colombia were documented, disseminated, and made globally accessible through open-access databases in Harvard Dataverse, a social learning platform, and multiple communication channels. Rural youth photovoice narratives particularly amplified marginalized perspectives within southern contexts.",
+          "quote": "The project participated to IDRC pilot project on open data. The team completed the process to submit the data from the Territorial Quality of Life and Subjective Well-being Survey (condensed into six databases corresponding to the territories in which it was applied). These databases are open access and hosted in the Harvard Dataverse directory",
+          "chunk_id": "Project Completion Report.109215_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            },
+            {
+              "level": 2,
+              "text": "Working Papers (see www.rimisp.org/biblioteca for more publications on this theme)"
+            }
+          ],
+          "source_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "notes": "After applying resolution rules, only two Immediate Outcomes with strong evidence are retained. Three moderate-evidence Immediate Outcomes from the immediate analysis (Development and Testing of Innovations, Equitable Partnerships and Networks, Gender Equality and Inclusion Capacity) were excluded because the text primarily documents outputs (publications, platforms, training) rather than clearly demonstrating the resulting changes in stakeholders or systems. The intermediate analysis correctly identified that this bibliography section provides no evidence of Intermediate Outcomes (changes in policy, practice, institutional transformation, or leadership influence). The final list includes only the two strongest, most clearly supported Immediate Outcomes that describe concrete knowledge products created and disseminated."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_004",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS indicate that the SOURCE_TEXT contains only a section heading (\"PROJECT OUTCOMES\") with no substantive content. Without any text describing changes, results, or evidence, no Immediate or Intermediate Outcomes can be identified or assessed."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_005",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 2,
+          "text": "2. How does the project contribute to the field of study / research area?"
+        }
+      ],
+      "source_pages": [
+        5,
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research evidence documenting pathways for building coalitions, developing territorial development agendas, advocacy strategies, capacity building approaches, and measuring impacts through wellbeing indicators—directly informing climate resilience and food systems work through the territorial development approach.",
+          "quote": "It documents pathways for building and strengthening coalitions, as well as for developing and adopting territorial development agenda and cooperation agreements among public and private actors in different contexts and countries. It explores, analyses and documents advocacy strategies and capacity building related to advocacy work, and it measures how this whole process impacts on the life of people through indicator of well being that measure the perception of actors.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Vulnerable communities, women, and youth participated in developing and testing innovations across multiple territories, including co-creating a Technical Agricultural and Livestock Unit with agro-ecological vision in El Salvador, developing women's productive projects in Colombia, and creating business plans for young farmers in Peru.",
+          "quote": "In Peru, the strategy consisted in building the capacities of young farmers in the creation of their business plans associated with family farming. Then strategy involved to accompany them in the presentation of these plans in the context of calls for tenders and open competition for public funds and to seek support from the private sector.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers, including municipal candidates and government officials, gained improved understanding of territorial development issues and policy solutions, as evidenced by government engagement with coalition agendas on environmental protection and land-use planning in Mexico.",
+          "quote": "In Mexico, the coalition took advantage of the municipal election context to present their Agenda on environmental, soil and native forest protection to the municipal candidates and later got involved in the development of a land-use plan, given common grounds between their Agenda and the government programme.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project formed and strengthened equitable coalitions of around 30 key actors within each territory—including social organizations, grassroot organizations, women, youth, and authorities—that successfully brought together diverse public and private actors to promote territorial development change.",
+          "quote": "It built leaders through the strengthening of coalitions, composed of around 30 key actors within the territories such as social organizations, grassroot organisations and authorities, and that promote change.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "Multiple actors strengthened their capacity to promote gender equality and inclusion, with particular focus on youth and women; 130 young people were trained on advocacy, policy, and agriculture innovation, and in Colombia, women strengthened their organizational processes and institutional articulation for territorial development and policy engagement.",
+          "quote": "It also capacitated these actors with advocacy skills to develop territorial agreements. These trainings focussed on youth and women, with 130 young people trained in the course of the project on advocacy, policy and agriculture innovation.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project strengthened diverse southern perspectives through Rimisp's (a southern-based organization) territorial development approach, consolidating and expanding knowledge from their methodology and positioning southern actors—including grassroot organizations and communities across four Latin American countries—in territorial development dialogues and policy processes.",
+          "quote": "It supported and consolidated the knowledge and lessons from Rimisp territorial development approach, expanding the knowledge generated through methodological innovation and evidence-based governance models that will stay with communities and expand as they continue their action.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Multiple policies and institutional practices were adopted and implemented across countries: in El Salvador, a Technical Agricultural and Livestock Unit is being formalized through municipal ordinance using public funds; in Mexico, the coalition influenced land-use planning; and in Colombia and Peru, public cooperation agreements were signed with government entities.",
+          "quote": "In El Salvador, the support of different territorial actors and organisations was used to propose a Technical Agricultural and Livestock Unit with an agro-ecological vision at the municipal level. The innovation of this strategy is that it seeks to formalise the Unit through a municipal ordinance and using public funds available to the municipalities",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Actors adopted and implemented innovations in practice: in Colombia, women developed productive projects that led to cooperation agreements delivering inputs and materials for vegetable gardens and community nurseries; in Peru, young farmers created business plans and competed for public funds, representing changes in how actors work and make decisions.",
+          "quote": "In the municipality of Pradera, for example, cooperation with the Secretariat of Rural Development, led to the signature of a public cooperation agreement, to deliver inputs and materials for the strengthening of vegetable gardens and community nurseries (which corresponded to the proposal made by women).",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Sustained Gender Equality and Inclusion Transformations",
+          "justification": "Women and youth experienced changes addressing root causes of inequity: in Colombia, women strengthened their organizational processes and institutional articulation, developing detailed proposals focused on their needs that led to cooperation agreements; coalitions opened spaces for youth and women to participate in decision-making and territorial development, with 130 young people trained in advocacy and policy.",
+          "quote": "In Colombia, the coalitions' strategy was to prioritise one action per municipality, which allowed women to strengthen their organisational processes and institutional articulation. This exercise was done by developing a plan including women's productive projects to present detailed proposals focused on the needs of each municipality.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Southern-led organizations and grassroots actors increased their influence in territorial policy dialogues, with coalitions of around 30 key actors successfully engaging and influencing public sector actors in policy development and decision-making across multiple municipalities and territories; the project strengthened the agency of social actors and consolidated Rimisp's territorial development approach.",
+          "quote": "It built leaders through the strengthening of coalitions, composed of around 30 key actors within the territories such as social organizations, grassroot organisations and authorities, and that promote change. It also capacitated these actors with advocacy skills to develop territorial agreements.",
+          "chunk_id": "Project Completion Report.109215_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "2. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_006",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. ObJectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The source text consists only of a section header (\"5. Objectives\") and a template instruction (\"Provide a comment only if the objective scored 1 or 2\"), with no substantive content describing any project outcomes, changes, or impacts. Both the Immediate and Intermediate analyses correctly identified that no outcomes were present in this administrative/structural text."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_007",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. ObJectives"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project strengthened transformative territorial coalitions linking public, private, and civil society actors across four Latin American territories, with explicit attention to inclusion of young women and men. This represents the formation and strengthening of multi-actor partnerships with attention to equity and inclusion.",
+          "quote": "To contribute towards the generation of dynamics for inclusive territorial development in four rural territories in four Latin American countries, which links strengthened public, private and civil society actors, with special attention placed on young women and men.",
+          "chunk_id": "Project Completion Report.109215_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. ObJectives"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": "After applying resolution rules, only one outcome had sufficiently strong evidence to be retained. The 'Equitable Partnerships and Networks' outcome was the only one rated as 'strong' evidence in the immediate analysis. All other immediate outcomes were rated 'moderate' or 'weak', and upon closer examination, they describe project objectives that were 'fully met' rather than providing concrete evidence of specific changes that occurred. The moderate-rated outcomes lacked clear descriptions of actual changes (who was affected, how they changed, what concrete results emerged) and relied primarily on restatements of project objectives. The intermediate analysis correctly identified that this text section (a rating form with empty comment fields) provides no substantive evidence for any intermediate outcomes. The single retained outcome (Equitable Partnerships and Networks) is supported by explicit language about strengthening coalitions that link multiple actor types with attention to youth inclusion."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_008",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in this text section. The SOURCE_TEXT is purely administrative/procedural, containing only a question about financial performance and granting processes with an \"N/A\" response. No evidence of any immediate or intermediate outcomes was identified by either analysis. No outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_009",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced locally-relevant research evidence through participatory action research embedded in coalition work, including development of territorial well-being indicators and collection of territorial voices. This knowledge has been appropriated by territorial actors for advocacy purposes.",
+          "quote": "In addition, the participatory action research embedded within the framework of the coalitions allowed the appropriation of the research process and information generated. The indicators generated in the territories are felt as their own and make sense as a tool to account for the territorial reality.",
+          "chunk_id": "Project Completion Report.109215_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "STRATEGIC CONSIDERATIONS"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project successfully formed and strengthened territorial coalitions across five Latin American countries through partnerships with grassroots organizations and local actors, generating positive results in terms of local presence, trust, and agility despite challenges like COVID-19.",
+          "quote": "They also worked directly with grassroot organisations (CesderProdes in Mexico and Aproba-Sank in Guatemala) and with alliances of teams that links with grassroot actors (Cedepas Norte in Peru, Fundación Prisma in El Salvador), which generated positive results in terms of local presence, trust, and agility in the face of the COVID pandemic.",
+          "chunk_id": "Project Completion Report.109215_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "STRATEGIC CONSIDERATIONS"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Grassroots organizations and territorial actors adopted and appropriated participatory action research processes and territorial indicators as tools in their ongoing work, representing a concrete change in how they understand and account for territorial reality.",
+          "quote": "The participatory action research embedded within the framework of the coalitions allowed the appropriation of the research process and information generated. The indicators generated in the territories are felt as their own and make sense as a tool to account for the territorial reality.",
+          "chunk_id": "Project Completion Report.109215_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "STRATEGIC CONSIDERATIONS"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "Territorial coalitions in Colombia appropriated locally-generated research evidence and are using it for advocacy and dialogue at the territorial level, demonstrating increased influence of southern actors in shaping policy conversations using their own evidence.",
+          "quote": "For example, in Colombia, the information generated has been returned to the territories, and results have been appropriated as evidence for advocacy and dialogue.",
+          "chunk_id": "Project Completion Report.109215_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "STRATEGIC CONSIDERATIONS"
+            }
+          ],
+          "source_pages": [
+            8
+          ]
+        }
+      ],
+      "notes": "Four outcomes with sufficient evidence were retained after filtering. Two immediate outcomes with strong evidence (Knowledge Production and Equitable Partnerships and Networks) and two intermediate outcomes with moderate but well-justified evidence (Informing Practice and Southern Voice and Leadership) were included. Other moderate-strength immediate outcomes (Development and Testing of Innovations, Improved Understanding, Strengthening Diverse Southern Perspectives) were excluded because they either overlapped substantially with the stronger outcomes or lacked sufficient concrete detail about the specific change achieved. The final list represents the most distinct and well-supported outcomes from the text section."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_010",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both the Immediate and Intermediate Outcome analyses confirmed that the source text is an empty template section containing only a heading and placeholder text (\"Click here to enter text.\"). No outcomes of any kind—immediate or intermediate—were present in the text. There is no substantive content to evaluate, and therefore no outcomes meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_011",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Program Leader comments"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [
+        9
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project formed socially inclusive coalitions across multiple territories involving youth, women, and diverse public and private actors. These coalitions achieved concrete milestones including Territorial Development Agendas, regular meetings, and cooperation agreements, demonstrating active partnership formation and effective knowledge sharing.",
+          "quote": "These coalitions have not only functioned effectively but have also achieved significant milestones, including the creation of Territorial Development Agendas, regular meetings, and the development of cooperation agreements with public and private actors.",
+          "chunk_id": "Project Completion Report.109215_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            9
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The project strengthened capacity among 130 young people and coalition members to promote gender equality and inclusion. Dedicated empowerment trainings for women enabled their significant participation in shaping Territorial Development Agendas, demonstrating improved capacity to integrate gender equality into territorial development processes.",
+          "quote": "The participation of women in shaping these agendas has been significant, thanks to dedicated empowerment trainings and their active involvement.",
+          "chunk_id": "Project Completion Report.109215_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            9
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The coalitions moved beyond initial formation to functioning effectively in territorial development practice. They adopted and actively used innovations, creating concrete outputs (Territorial Development Agendas and cooperation agreements) and sustaining regular operations, representing a shift in how territorial development actors work.",
+          "quote": "These coalitions have not only functioned effectively but have also achieved significant milestones, including the creation of Territorial Development Agendas, regular meetings, and the development of cooperation agreements with public and private actors.",
+          "chunk_id": "Project Completion Report.109215_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            9
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Sustained Gender Equality and Inclusion Transformations",
+          "justification": "Women's participation in shaping Territorial Development Agendas became significant and sustained through empowerment trainings and active involvement. The emphasis on empowering the younger generation, especially women, and embedding youth and gender considerations in agendas suggests institutional transformation addressing structural participation barriers.",
+          "quote": "I want to highlight the participation of women in shaping these agendas has been significant, thanks to dedicated empowerment trainings and their active involvement.",
+          "chunk_id": "Project Completion Report.109215_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Program Leader comments"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            9
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_012",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses confirmed that the SOURCE_TEXT contains only a section header with placeholder text and no substantive content describing any changes, results, or outcomes."
+    },
+    {
+      "chunk_id": "Project Completion Report.109215_013",
+      "document_name": "Project Completion Report.109215.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in the source text. The section contains only administrative/template information about PCR distribution lists and documentation formatting, with no substantive content about project activities, results, or outcomes. No outcomes met the inclusion criteria for presence or evidence strength."
+    }
+  ]
+}

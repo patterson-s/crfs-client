@@ -1,0 +1,809 @@
+{
+  "document_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa",
+  "timestamp": "20251113_172719",
+  "total_chunks": 19,
+  "chunks": [
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_000",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested a digital nutrition data collection platform with diverse communities in Kenya, including vulnerable populations such as illiterate individuals and women. The innovation was piloted and validated through comparison with traditional methods and stakeholder engagement.",
+          "quote": "The mobile application was tested with several diverse communities in Kenya and results were closely monitored and validated through comparison of collected data with traditional methods and through engagement with other stakeholders in the nutrition sector.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The project strengthened capacity to address gender equality and inclusion by explicitly considering and addressing gender dynamics, including women's capacity to access and use the nutrition data collection tools.",
+          "quote": "Gender dynamics, including the capacity of women to access and use the data collection tools were carefully considered and addressed.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_000",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Project Abstract"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_001",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The SOURCE_TEXT contained only a section header (\"PROJECT HIGHLIGHTS\") with no substantive content describing any activities, changes, or outcomes. Both the immediate and intermediate analyses confirmed that no outcomes could be identified from this text section."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_002",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        },
+        {
+          "level": 2,
+          "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and successfully tested a mobile application (Mbiotisho) with 189 vulnerable participants—illiterate caregivers in remote Kenyan regions—over a 54-week period, achieving an 83% submission rate. This demonstrates meaningful involvement of vulnerable communities in testing a health and food system innovation.",
+          "quote": "The project successfully developed a smartphone accessible health information tool for caregivers of young children in remote regions. This smartphone application (app) called Mbiotisho, which roughly translates as 'our health' in the Samburu, one of the local languages in Kenya. The tool uses a simple audio and icon-based interface to help participants, many of whom are illiterate and have no experience of smartphones, report their own and their children's food consumption and health status.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "1. What are the five most important results (outputs or outcomes) of this project and how have they been useful or innovative?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_003",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        },
+        {
+          "level": 2,
+          "text": "2) Gender dynamics:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The study produced southern-based research evidence on gender dynamics of smartphone use by women caregivers in Marsabit District, Kenya, revealing specific findings about women's access versus control of smartphones, literacy levels, and household gender dynamics. This research directly informs climate-resilient food systems work by addressing gender equality and inclusion in innovation deployment.",
+          "quote": "A cross cutting activity to understand gender dynamics of smartphone use by caregivers to collect smartphone-based high-frequency, high-resolution food consumption and young child health data directly from and to households revealed interesting insights which were used to inform deployment of the application.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "2) Gender dynamics:"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Vulnerable women caregivers from Marsabit District, Kenya, with high illiteracy levels, were directly involved in testing and piloting a smartphone-based data collection innovation. Their feedback on usability in local languages (Samburu and Rendille) was used to inform deployment, representing co-testing of a food system innovation with the target vulnerable population.",
+          "quote": "Almost all the respondents were able to collect and enter data using the smart phones using either of the local language in the study site (Samburu and Rendille). The data collecction method was rated as simple to understand (88%), faster (75%), time saving and easy to submit (63%).",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "2) Gender dynamics:"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The study generated actionable insights that strengthen the capacity of program implementers to promote gender equality and inclusion in future deployments. Critical gender dynamics were identified—such as the distinction between access and control of phones, the need to involve men to avoid household conflict, and the importance of extended training—providing implementers with knowledge to integrate gender considerations into implementation approaches.",
+          "quote": "Although women had access to the smartphones, the study showed that men still had control over their use, implying the need to involve both men and women in the project to avoid household conflict.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "2) Gender dynamics:"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The insights from the gender dynamics study were actively used to inform and shape the deployment of the smartphone-based application. Findings regarding illiteracy, phone control, training needs, and household dynamics led to changes in implementation practice, including extended training periods and involvement of both men and women, representing adoption and modification of practice based on evidence generated.",
+          "quote": "A cross cutting activity to understand gender dynamics of smartphone use by caregivers to collect smartphone-based high-frequency, high-resolution food consumption and young child health data directly from and to households revealed interesting insights which were used to inform deployment of the application.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_003",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "2) Gender dynamics:"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_004",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT HIGHLIGHTS"
+        },
+        {
+          "level": 2,
+          "text": "3) Accuracy and reliability testing"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research evidence on data collection methodologies for nutrition monitoring, including validation of MUAC measurements using photos and strategies for screening faulty measurements. The findings also provided evidence for potential use of the app in behavioral change communications and nutrition education.",
+          "quote": "These findings provided evidence for potential use of the app in behavioral change communications and nutrition education messages.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "3) Accuracy and reliability testing"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project extensively developed and tested a mobile nutrition monitoring app with caregivers from vulnerable communities experiencing malnutrition. The innovation was tested in multiple contexts including nutrition monitoring, drought surveillance, HIV monitoring, and child development, demonstrating meaningful involvement of vulnerable groups in co-creating and piloting the technology.",
+          "quote": "One advantage to ask caregivers themselves to collect data is the possiblity to collect the data more frequently which further reduces errors with minimal additional cost.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "3) Accuracy and reliability testing"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Multiple climate adaptation and food system actors adopted the mobile app innovation developed by the project. Concrete adoption occurred through the FCDO-funded DIRISHA drought surveillance project managed by ILRI, the World Food Programme and health departments for HIV monitoring, and Aga Khan University for child development monitoring, demonstrating uptake beyond the original project scope.",
+          "quote": "at the invitation of an FCDO funded DIRISHA project ((Drought Index-insurance for Resilience in the Sahel and Horn of Africa)) being managed by ILRI, the app was tested for use in a drought surveillance project to learn about the dynamic relationships between rangeland health, animal production, human consumption, and individual health.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_004",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT HIGHLIGHTS"
+            },
+            {
+              "level": 2,
+              "text": "3) Accuracy and reliability testing"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": "Three outcomes met inclusion criteria: two immediate (Knowledge Production and Development and Testing of Innovations, both with strong evidence) and one intermediate (Informing Practice, with strong evidence). Equitable Partnerships and Networks was excluded due to moderate evidence strength and insufficient explicit detail on the equitable nature of the partnerships beyond organizational involvement. The final outcomes reflect clear knowledge generation, innovation testing with vulnerable communities, and concrete adoption of the innovation by multiple external organizations."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_005",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced multiple southern-based research outputs including peer-reviewed publications, research briefs, and policy briefs focused on nutrition and health data collection for vulnerable populations in Africa. These outputs directly address food systems, nutrition, and decision-making in agriculture.",
+          "quote": "Publication: A smartphone application used to collect high-frequency health and nutrition data from difficult-to-reach populations",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "A smartphone application for nutrition data collection using pictography was developed and pilot-tested in the Samburu region with rural communities in difficult-to-reach populations, demonstrating active field testing and involvement of vulnerable communities.",
+          "quote": "Research brief: Innovation for capturing and tracking temporal changes in health and nutrition indicators of households: Samburu pilot",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": "Applied filtering rules: Only strong-evidence outcomes were retained. Three moderate-evidence immediate outcomes were excluded because they describe outputs/activities rather than verified changes: 'Improved Understanding' is based on production of materials not evidence of actual understanding change; 'Equitable Partnerships' describes a collaboration mentioned in a blog post title without concrete evidence of partnership characteristics; 'Strengthening Diverse Southern Perspectives' is a presentation (dissemination activity) not evidence of perspectives being strengthened in global dialogue. No intermediate outcomes were present in the analysis. The final list includes only the two immediate outcomes with strong, direct evidence of completed changes: knowledge production (research outputs generated) and innovation development/testing (tool developed and piloted with target communities)."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_006",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found that the SOURCE_TEXT contains only a section header with no substantive content describing any changes, outcomes, or impacts. Without descriptive text or evidence, no outcomes can be identified at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_007",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 2,
+          "text": "4. How does the project contribute to the field of study / research area?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new research output by developing a smartphone-based application to improve collection of high-resolution dietary, nutrition, and health data, contributing to evidence on nutrition-sensitive food and agriculture systems in Sub-Saharan Africa.",
+          "quote": "The project contributed to this important research area through developing and testing a costeffective smartphone-based application, in different contexts, to improve the collection of highresolution (individual-level) and near-time dietary, nutrition and health data.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "4. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The smartphone application innovation was tested with vulnerable communities including mothers of infants in informal settlements in Nairobi and people living with HIV/AIDS, demonstrating meaningful involvement of marginalized populations in piloting the tool.",
+          "quote": "In collaboration with a Child Development in Marginalized Communities parenting study, the project's PhD student attached to the Aga Khan University Institute for Human Development tested the app among mothers of infants that were residents of informal settlements in the Eastleigh neighborhood of Nairobi.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "4. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Multiple partner organizations (World Food Programme, Aga Khan University, and child development organizations) adopted and customized the smartphone-based data collection tool for their own monitoring practices, representing a shift from traditional field enumerator approaches to digital methods.",
+          "quote": "During the testing phase, the versatility of the app opened opportunities to attract different partner organizations to identify ways in which the app can be useful for data collection. Accordingly, researchers were able to customize the app.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "4. How does the project contribute to the field of study / research area?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Three outcomes met inclusion criteria with sufficient evidence. \"Knowledge Production\" and \"Development and Testing of Innovations\" had strong evidence and are retained as immediate outcomes. \"Informing Practice\" had moderate evidence but demonstrates concrete adoption and customization by multiple organizations, meeting the threshold for inclusion as an intermediate outcome. \"Improved Understanding of Climate and Food System Issues\" and \"Equitable Partnerships and Networks\" were excluded despite moderate ratings because they described potential/future benefits or partnership formation without clear evidence of realized changes in understanding or demonstrated equitable partnership characteristics. \"Strengthening Diverse Southern Perspectives\" was excluded due to weak evidence strength."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_008",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 2,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project tested a climate and food system app with diverse community groups in Kenya across different field conditions. This testing phase collected validation data across various scenarios, representing the development and testing of an innovation with community involvement.",
+          "quote": "Careful selection of communities with diverse population groups within Kenya helped to test the app in a range of scenarios to collect data needed to validate the app.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_009",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT OUTCOMES"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute one or more of IDRC's strategic objectives?"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Researchers developed and tested an innovative methodology and app for collecting real-time household diet and health-related data. This innovation addresses data collection challenges and has been piloted within the project timeframe, representing a completed development and testing phase.",
+          "quote": "This is mainly because the researchers developed and tested an innovative methodology and an app to collect real-time household diet and health related data.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The innovative tool developed in the project is anticipated for adoption in national surveys such as Demographic and Health Surveys conducted across 90 countries globally, representing a change in how data collection actors will conduct their work in the field.",
+          "quote": "use of the tool developed in this project is anticipated in national surveys such as the routine Demographic and Health Surveys (conducted in 90 countries globally including 44 countries in Sub-Saharan Africa) where the protocols require sample sizes of about 15,000 households per country.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT OUTCOMES"
+            },
+            {
+              "level": 2,
+              "text": "6. How did this project contribute one or more of IDRC's strategic objectives?"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_010",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found that the source text contains only a section header (\"7. OBJECTIVES\") and a procedural instruction about commenting on objectives. There is no substantive content describing any changes, results, or outcomes. All outcome types were marked as not present in both analyses."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_011",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "7. OBJECTIVES"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project fully achieved its objective to develop and test cost-effective, scalable technologies for improving dietary, nutrition, and health data collection. This represents the successful development and testing of innovations (data collection technologies) that support vulnerable communities and food system actors.",
+          "quote": "Specific Objective 1: Develop and test cost-effective, scalable technologies to improve the collection of high-resolution (individual-level) dietary, nutrition and health data; x 4 Fully met",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The project largely achieved its objective to create awareness among policymakers and stakeholders about insights in technology and methodology. This indicates that decision-makers gained improved understanding of nutrition and health measurement solutions relevant to food system policy and practice.",
+          "quote": "Specific Objective 3: Create awareness through communication and policy advocacy of the resulting insights in technology and methodology to policy makers and related stakeholders. x 3",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_011",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "7. OBJECTIVES"
+            },
+            {
+              "level": 2,
+              "text": "Meeting Project Objectives"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_012",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found no outcomes present in this text section. The section contains only administrative and financial project management content (budget adjustments, time extensions, reporting compliance) without describing any substantive changes in knowledge, capacity, policy, practice, partnerships, or other outcome areas."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_013",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The text describes the development and testing of an app innovation with pastoral communities (vulnerable populations). Researchers from ILRI contributed technical expertise for the design and testing of the app, and formal ethics approval was granted for testing the tool, confirming that the innovation was piloted with communities.",
+          "quote": "The recipient was a low-risk institution, and it benefitted from the experience of researchers from ILRI who contributed key technical expertise for the design and testing of the app including experience in crowd sourcing data with pastoral communities.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "STRATEGIC CONSIDERATIONS"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria: Development and Testing of Innovations (immediate). This outcome had strong evidence showing that an app was designed and tested with pastoral communities. No intermediate outcomes were identified in either analysis—both confirmed that the text focused on risk management and ethics protocols rather than medium-term changes in policy, practice, or systems. All other immediate outcomes were marked as not present in the immediate analysis."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_014",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader / Manager comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present. The SOURCE_TEXT contains only a section header and instructional placeholder text with no substantive content describing project activities, achievements, changes, or impacts. No outcomes met the inclusion criteria (all outcomes marked as \"present\": false)."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_015",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "FINANCIAL PERFORMANCE"
+        },
+        {
+          "level": 2,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and tested an ICT-based mobile application specifically designed to be accessible to illiterate individuals, using innovative data collection methods (icons, photos, voice responses, games). The innovation was tested across various scenarios, demonstrating iterative development with meaningful involvement of vulnerable communities.",
+          "quote": "As presented in the PCR, the ICT-based platform developed for this project consisted of a front-end mobile application designed to be user-friendly and operable, even by largely illiterate individuals, along with a back-end web system that serves as a database and dashboard for data analysis.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project formed and strengthened multi-actor partnerships involving local community health workers, government officials, and ILRI researchers. This collaboration combined local knowledge with technical expertise and was noted by the director as a potential model for future initiatives, demonstrating both effectiveness and replicability.",
+          "quote": "The project team worked closely with local partners, including community health workers and government officials, to ensure that the data collection tools were appropriate and effective. Additionally, the team collaborated with researchers from the International Livestock Research Institute (ILRI), who contributed key technical expertise for the design and testing of the app.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Gender Equality and Inclusion Capacity",
+          "justification": "The project strengthened organizational capacity to promote gender equality by developing and implementing approaches to ensure women can access and effectively use data collection tools. This gender-responsive approach has been institutionalized into the organization's gender equality and inclusion framework, representing a capacity change at the institutional level.",
+          "quote": "One illustrative case is how the project team considered and tackled gender-related dynamics, including ensuring that women can access and effectively use the data collection tools. That approach is now a normal part of the gender equality and inclusion framework.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "The project's gender-responsive approach to designing data collection tools has been adopted into standard organizational practice. The Director confirms that this approach is now a normal part of the gender equality and inclusion framework, indicating that the innovation has moved beyond the pilot phase and is informing ongoing practice.",
+          "quote": "One illustrative case is how the project team considered and tackled gender-related dynamics, including ensuring that women can access and effectively use the data collection tools. That approach is now a normal part of the gender equality and inclusion framework.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Sustained Gender Equality and Inclusion Transformations",
+          "justification": "The institutionalization of the gender-responsive approach into the organizational framework represents a structural change that addresses barriers to women's participation in data collection. The fact that this approach is now 'normal' suggests a sustained transformation in how gender is integrated into program design, moving beyond individual project activities to systemic change.",
+          "quote": "One illustrative case is how the project team considered and tackled gender-related dynamics, including ensuring that women can access and effectively use the data collection tools. That approach is now a normal part of the gender equality and inclusion framework.",
+          "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "FINANCIAL PERFORMANCE"
+            },
+            {
+              "level": 2,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": [
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_016",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes (all marked as present: false). The SOURCE_TEXT contained only a section heading 'Action Items / Next Steps' with no substantive content describing completed changes, results, or achievements. Without any outcomes marked as present, there is nothing to evaluate for evidence strength or include in the final outcomes list."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_017",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        },
+        {
+          "level": 2,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no present outcomes in this text section. The section contains only administrative instructions for internal PCR distribution with no substantive programmatic content describing any immediate or intermediate outcomes related to climate-resilient food systems research or development activities."
+    },
+    {
+      "chunk_id": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa_018",
+      "document_name": "PCR 108872 Improving Dietary and Health Data for DM in Agriculture and Nutrition Actions in Africa.pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Action Items / Next Steps"
+        },
+        {
+          "level": 2,
+          "text": "Notes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found no present outcomes in the source text, which contains only administrative notes about document formatting and confidentiality with no substantive content describing program activities, changes, or results."
+    }
+  ]
+}

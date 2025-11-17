@@ -1,0 +1,986 @@
+{
+  "document_id": "109471-PCR-Morocco&Senegal[1]",
+  "timestamp": "20251113_174819",
+  "total_chunks": 33,
+  "chunks": [
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_000",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present. The text section is a prospective project abstract describing planned activities and expected results, not achieved outcomes. No immediate or intermediate outcomes had sufficient evidence to be retained."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_001",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Project Abstract"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT HIGHLIGHTS"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no evidence of any outcomes (all outcomes marked \"present\": false). The SOURCE_TEXT contained only a section header (\"PROJECT HIGHLIGHTS\") and a question prompt with no substantive content describing results, changes, or outcomes. Without actual descriptive content, no Immediate or Intermediate Outcomes could be identified or supported."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_002",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "A. Background, Insights and Reflections"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the criteria for inclusion. The only outcome marked as present was \"Equitable Partnerships and Networks\" (immediate) with moderate evidence strength. However, upon careful review, the justification and quote describe the establishment of project activities and structures (setting up an incubator, recruiting consultants) rather than concrete changes in partnership quality or network functionality. The text explicitly emphasizes \"implementation challenges\" and \"coordination challenges and tensions among partners,\" which undermines the claim of an achieved outcome. The evidence describes project setup activities and intentions, not actual partnership or network strengthening outcomes. Therefore, this moderate-evidence outcome does not meet the threshold for inclusion per Rule 2, which requires moderate outcomes to demonstrate \"a clear justification that links the described change to the outcome definition\" and \"a quote that directly references a concrete change (not just activities, intentions, or vague claims).\" Both analyses confirm this section focuses on administrative and process narratives rather than tangible outcomes."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_003",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "This background triggers two reflections:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the source text. The text contains only meta-level reflections on IDRC's internal operations, budget reallocation processes, and institutional decision-making, with no evidence of any immediate or intermediate outcomes related to climate-resilient food systems."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_004",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "This background triggers two reflections:"
+        },
+        {
+          "level": 2,
+          "text": "B. Important Results"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no substantive content in the SOURCE_TEXT—only a section header (\"B. Important Results\") with no descriptive text, data, or information about changes or results. Without actual content, no Immediate or Intermediate Outcomes can be identified or supported."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_005",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "This background triggers two reflections:"
+        },
+        {
+          "level": 2,
+          "text": "MOROCCO:"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "Women-led cooperatives of goat farmers piloted and tested multiple climate-resilient innovations including agroforestry systems with atriplex, irrigated forages, barley hydroponics, and improved herd management practices to address desertification and low fodder production challenges.",
+          "quote": "The project piloted an agroforestry system with atriplex in combination with annual crops (legumes and cereals), irrigated forages (blue panicum, barley, forage corn, berseem and sorghum) and barley hydroponics.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "This background triggers two reflections:"
+            },
+            {
+              "level": 2,
+              "text": "MOROCCO:"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Women farmers in the goat milk cooperative adopted the piloted climate-resilient innovations in their practices, resulting in a measurable change: milk production increased significantly from 0.3 to 2 liters per day per goat, demonstrating uptake of innovations that promote climate resilience.",
+          "quote": "These upgrading interventions allowed women farmers to increase milk production from 0.3 liter to 2 liters/day/goat.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_005",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "This background triggers two reflections:"
+            },
+            {
+              "level": 2,
+              "text": "MOROCCO:"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "2. Informing and guiding future government-funded investments:"
+        }
+      ],
+      "source_pages": [
+        5
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project generated research and evidence through diagnosis and piloting phases to understand bottlenecks and design solutions in the goat milk value chain, specifically focused on integrating rural women into economic activities. This knowledge was explicitly used to equip government agencies.",
+          "quote": "The project equipped government agencies with the needed knowledge generated from the diagnosis and piloting phases to guide future government-funded investments aiming at better integrating rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "2. Informing and guiding future government-funded investments:"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project designed and piloted solutions to address value chain bottlenecks, involving rural women in dairy cooperatives as beneficiaries. The bottom-up approach included testing innovations with vulnerable communities at the production node.",
+          "quote": "The robust value chain approach adopted by the project to understand bottlenecks, design solutions, pilot them and demonstrate their impact presents a better and more convincing bottom-up approach than the conventional 'Filière' top-down approach followed by the government.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "2. Informing and guiding future government-funded investments:"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Government decision-makers (DPA, ONSSA, ONCA) gained enhanced understanding of value chain bottlenecks and effective solutions for integrating rural women into food systems. This understanding will guide their future investments and approaches.",
+          "quote": "The project equipped government agencies with the needed knowledge generated from the diagnosis and piloting phases to guide future government-funded investments aiming at better integrating rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "2. Informing and guiding future government-funded investments:"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project created synergy and active engagement among researchers, local communities, and government agencies (DPA, ONSSA, ONCA), establishing a collaboration model that strengthened multi-actor partnerships for delivering innovations and knowledge on food systems with rural women's inclusion.",
+          "quote": "The active engagement of government agencies (mainly DPA, ONSSA, and ONCA) in project implementation and the created synergy made this project a model of collaboration between researchers, local communities and government agencies.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "2. Informing and guiding future government-funded investments:"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "Government agencies have been equipped with knowledge that will guide future government-funded investments aimed at integrating rural women into economic activities, representing a change in how government plans and implements investments in the agricultural sector.",
+          "quote": "The project equipped government agencies with the needed knowledge generated from the diagnosis and piloting phases to guide future government-funded investments aiming at better integrating rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "2. Informing and guiding future government-funded investments:"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Government agencies engaged in the project adopted the value chain approach as a better alternative to their conventional top-down 'Filière' approach. The bottom-up methodology for understanding bottlenecks, designing solutions, and demonstrating impact was embraced through the collaboration model.",
+          "quote": "The robust value chain approach adopted by the project to understand bottlenecks, design solutions, pilot them and demonstrate their impact presents a better and more convincing bottom-up approach than the conventional 'Filière' top-down approach followed by the government.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_006",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "2. Informing and guiding future government-funded investments:"
+            }
+          ],
+          "source_pages": [
+            5
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_007",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "SENEGAL:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The SOURCE_TEXT contained only a country header 'SENEGAL:' with no substantive content. Both the Immediate and Intermediate analyses confirmed the absence of any descriptive text, activities, or changes that could support the identification of outcomes at either level."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_008",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "SENEGAL:"
+        },
+        {
+          "level": 2,
+          "text": "3. Detailed diagnosis of the cow milk value chain in Ferlo region:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a comprehensive diagnostic study of the cow milk value chain in the Ferlo region, including mapping actors, analyzing interactions, economic performance, political/legal frameworks, and market studies. This represents high-quality research output providing evidence on food systems with attention to equity issues.",
+          "quote": "This diagnosis included mapping of territorial actors, analysis of interactions between actors, analysis of the economic performance of the sector, analysis of the political and legal framework and market studies.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "SENEGAL:"
+            },
+            {
+              "level": 2,
+              "text": "3. Detailed diagnosis of the cow milk value chain in Ferlo region:"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one immediate outcome (Knowledge Production) met the inclusion criteria with strong evidence. The \"Improved Understanding of Climate and Food System Issues and Policy Solutions\" outcome was rated moderate in the immediate analysis, but upon closer review, the text describes findings and research outputs rather than evidence that decision-makers' or practitioners' understanding was actually improved. The text identifies problems and barriers but does not demonstrate that understanding among any specific audience was enhanced. No intermediate outcomes were supported, as the intermediate analysis correctly identified that the section describes diagnostic findings and existing conditions rather than changes in policy, practice, gender transformations, or leadership resulting from the project."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_009",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "SENEGAL:"
+        },
+        {
+          "level": 2,
+          "text": "4. Upgrading APAFIL to APAFIL+:"
+        }
+      ],
+      "source_pages": [
+        6
+      ],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. Both immediate outcomes identified in the IMMEDIATE_ANALYSIS had \"moderate\" evidence strength. Upon careful review, neither meets the threshold for inclusion under Rule 2: (1) \"Knowledge Production\" is based on a characterization exercise being conducted, but the text is incomplete (cut off mid-sentence) and does not provide clear evidence of actual knowledge produced or its characteristics; (2) \"Improved Understanding of Climate and Food System Issues and Policy Solutions\" claims stakeholders gained clarity on APAFIL's role, but this is a very general statement without concrete evidence of what understanding was gained or how it changed stakeholder capacity. Both justifications note the text is incomplete and lacks detailed evidence. The INTERMEDIATE_ANALYSIS found no intermediate outcomes present. Therefore, the final list contains no outcomes with sufficient evidence strength to be retained."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_010",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The immediate analysis identified one potential outcome (Development and Testing of Innovations) but rated it as weak evidence because the text describes planned activities and proposals rather than completed changes, and lacks evidence of vulnerable community involvement—a key criterion for that outcome type. The intermediate analysis found no outcomes present, noting that the text focuses on activities and proposals rather than actual changes in policy, practice, or systems. After applying the resolution rules, particularly Rule 2 (exclude weak evidence) and the requirement for concrete changes rather than intentions, no outcomes meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_011",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "5. Recommending the establishment of an interprofessional organization:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes meet the inclusion criteria. The IMMEDIATE_ANALYSIS found no present outcomes. The INTERMEDIATE_ANALYSIS identified two outcomes marked as present: (1) \"Informing Policy\" with moderate evidence strength, and (2) \"Sustained Gender Equality and Inclusion Transformations\" with weak evidence strength. The weak outcome is excluded per Rule 2. The moderate \"Informing Policy\" outcome is also excluded because, although it has moderate evidence strength, both analyses agree that the text describes a RECOMMENDATION for future action rather than an actual change that has occurred. The text uses prescriptive/future language (\"is necessary,\" \"would require,\" \"will be made up of\") indicating plans or intentions rather than evidence that policy has actually been informed or influenced. Per Rule 2, moderate outcomes should only be included if they reference a concrete change that has occurred—not just activities, intentions, or vague claims. Since this is explicitly a forward-looking recommendation without evidence of implementation or policy uptake, it does not meet the threshold for inclusion."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_012",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "RESEARCH OUTPUTS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced multiple southern-based research outputs addressing livelihoods, gender (women's cooperatives), and food systems (dairy/livestock value chains), including a scientific article, technical guide, three master's theses, and a policy brief. These outputs directly align with the immediate outcome of knowledge production on climate resilience and inclusive food systems.",
+          "quote": "One scientific article: 'Improving women cooperatives livelihoods through upgrading the local goat milk value chain: Case of Rhamna province in Morocco'.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_012",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "RESEARCH OUTPUTS"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Both analyses agree that this text section describes only research outputs and knowledge products, with no evidence of uptake, adoption, or use by decision-makers or practitioners. Only one immediate outcome (Knowledge Production) has strong evidence. No intermediate outcomes are supported—the technical guide, policy brief, and other outputs are mentioned as deliverables without any information about whether they informed policy or practice changes."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_013",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "PROJECT OUTCOMES"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project conducted research on value chain upgrading and piloting interventions explicitly designed to generate knowledge that would equip government agencies to guide future investments. This represents production of research and evidence to inform decision-making on climate resilience and food systems.",
+          "quote": "In Morocco, the project focused on piloting upgrading interventions to address key challenges facing the nascent goat milk value chain supported by the government with the aim to equip government agencies with the needed knowledge to guide future government-funded investments and better integrate rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project explicitly piloted upgrading interventions to address challenges in the goat milk value chain, involving smallholder farmers and rural women. This represents testing of value chain innovations with vulnerable groups to build climate resilience.",
+          "quote": "In Morocco, the project focused on piloting upgrading interventions to address key challenges facing the nascent goat milk value chain supported by the government with the aim to equip government agencies with the needed knowledge to guide future government-funded investments and better integrate rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Government agencies (decision-makers) gained knowledge through the research to guide their future investment decisions in the milk value chain. This represents improved understanding of solutions to food system challenges among policy actors.",
+          "quote": "In Morocco, the project focused on piloting upgrading interventions to address key challenges facing the nascent goat milk value chain supported by the government with the aim to equip government agencies with the needed knowledge to guide future government-funded investments and better integrate rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The Senegal component brought together actors from different levels with an explicit focus on improving women's agency and inclusion. This represents formation or strengthening of multi-actor networks with an equity dimension.",
+          "quote": "In Senegal, the project focused on bringing together the actors from different levels to improve women agency and inclusion.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The research aimed to equip government agencies with knowledge to guide future government-funded investments, representing a change in how government actors will make investment decisions and allocate resources in the milk value chain sector.",
+          "quote": "In Morocco, the project focused on piloting upgrading interventions to address key challenges facing the nascent goat milk value chain supported by the government with the aim to equip government agencies with the needed knowledge to guide future government-funded investments and better integrate rural women into economic activities.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "PROJECT OUTCOMES"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": "Five outcomes were retained after applying resolution rules. Four immediate outcomes (Knowledge Production, Development and Testing of Innovations, Improved Understanding, and Equitable Partnerships) all had moderate evidence strength with clear justifications and direct quotes linking described changes to outcome definitions. One intermediate outcome (Informing Policy) was retained with moderate evidence showing how government decision-making will be influenced. Two intermediate outcomes from the intermediate analysis were excluded: Informing Practice (weak evidence, focused on piloting rather than sustained adoption) and Sustained Gender Equality and Inclusion Transformations (weak evidence, described aims and intentions rather than actual sustained transformations). The Morocco work supports multiple outcomes at both immediate and intermediate levels, while the Senegal work primarily supports immediate partnership outcomes."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_014",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced a diagnostic study of the cow milk value chain in Senegal, including recommendations for upgrading existing structures and establishing new national-level structures. This represents southern-based research and evidence production on food systems, though without explicit quality or impact assessment.",
+          "quote": "In Senegal, the project focused on the diagnosis of the cow milk value chain, on upgrading an existing structure in this chain and on recommending the establishment of a new structure at national level.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_014",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria. The Knowledge Production immediate outcome has moderate evidence strength but includes a clear justification linking diagnostic research to knowledge production, and a direct quote supporting the change. No intermediate outcomes were identified in the analysis; the INTERMEDIATE_ANALYSIS found no evidence of policy adoption, practice changes, or other medium-term changes beyond project outputs and activities."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_015",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "6. How did this project contribute to one or more of IDRC's strategic/core objectives?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes met the inclusion criteria. The only outcome marked as present was \"Knowledge Production\" (immediate) with moderate evidence strength. However, upon closer examination, the justification and quote describe what the project \"aimed to\" do rather than concrete knowledge outputs that were actually produced. The quote states \"The knowledge generated by the project aimed to upgrade milk value chains\" - this is a statement of intent/purpose rather than evidence of actual knowledge production outcomes (e.g., publications, research findings, datasets produced). The moderate evidence does not meet the threshold for inclusion because it lacks direct reference to concrete changes or outputs. All intermediate outcomes were marked as not present. The text section appears to be describing strategic alignment and project goals rather than documenting realized outcomes."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_016",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "7. ObJectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes were present in either the immediate or intermediate analyses. The SOURCE_TEXT contained only a section header and formatting instructions with no substantive content describing project activities, changes, or outcomes. Therefore, no outcomes meet the inclusion criteria for the final list."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_017",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "Meeting Project Objectives"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both immediate and intermediate analyses found no outcomes present in the source text. The text contains only a section header and instructions for rating project objectives on a 1-4 scale, with no substantive content describing any changes, results, or outcomes. No outcomes met the inclusion criteria (present=true with acceptable evidence strength)."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_018",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. How would you compare the intended and actual results of the project? Why did it happen that way?"
+        },
+        {
+          "level": 2,
+          "text": "General Objective:"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [],
+      "notes": "Both the immediate and intermediate outcome analyses found no outcomes present in the SOURCE_TEXT. The text contained only a statement of project objectives and intended aims, without any evidence of actual changes, results, or achievements. No outcomes met the inclusion criteria of being marked as present with sufficient evidence strength."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_019",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Specific Objective 1:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present in the source text. The text contains only a statement of project objectives (setting up an incubator, supporting innovation systems, establishing a learning network, and setting conditions for scaling value chains) and a numerical rating (3 out of 4 - partially met), but no descriptive evidence of actual changes, outcomes, or impacts. Without any concrete evidence of WHO was affected, WHAT changes occurred, or HOW activities led to results, no outcomes—immediate or intermediate—can be reliably identified or supported. The absence of commentary or filled-in description sections means there is insufficient evidence to meet even moderate evidence strength criteria for any outcome type."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_020",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Specific Objective 1:"
+        },
+        {
+          "level": 2,
+          "text": "Specific Objective 2:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS, no outcomes meet the inclusion criteria. All immediate outcomes were marked \"present: false\" and all intermediate outcomes were marked \"present: false\". Both analyses note that the source text contains only a project objective statement and a checkbox indicating the objective was \"Fully met,\" but provides no descriptive content, narrative, or evidence of actual changes, results, or outcomes achieved. Without any description of what was accomplished, what changes occurred, or who was affected, there are no outcomes with sufficient evidence to be retained in the final outcomes list."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_021",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Specific Objective 1:"
+        },
+        {
+          "level": 2,
+          "text": "Specific Objective 3:"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying resolution rules, no outcomes meet the inclusion criteria. The only outcome identified as present was \"Development and Testing of Innovations\" (Immediate) with moderate evidence strength. However, upon closer examination, the evidence describes an objective and planned activity (\"Develop proofs of concept/prototype...\") rather than a concrete change or completed outcome. The text states this objective was \"partially met\" (achieved in Morocco but not Senegal) and refers to Section 5 for details, but this section itself does not provide sufficient evidence of the actual innovation development, testing results, or changes achieved with communities. Per Rule 2, moderate evidence should only be included if there is clear justification linking described change to the outcome AND a quote directly referencing concrete change—not just activities or intentions. Since the text primarily describes objectives and achievement status rather than demonstrable outcomes, this moderate-strength item is excluded. No intermediate outcomes were identified as present."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_022",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Specific Objective 1:"
+        },
+        {
+          "level": 2,
+          "text": "FINANCIAL PERFORMANCE"
+        }
+      ],
+      "source_pages": [
+        9
+      ],
+      "final_outcomes": [],
+      "notes": "After reviewing both analyses, no outcomes meet the inclusion criteria. Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS found no outcomes present (all marked \"present\": false). The text section describes only internal administrative processes related to project approval, granting arrangements, and minimum project size requirements. No evidence was found for any Immediate Outcomes (Knowledge Production, Development and Testing of Innovations, Improved Understanding, Equitable Partnerships and Networks, Gender Equality and Inclusion Capacity, Strengthening Diverse Southern Perspectives, or Financial Resources Mobilized) or Intermediate Outcomes (Informing Policy, Informing Practice, Sustained Gender Equality and Inclusion Transformations, or Southern Voice and Leadership). Without any outcomes marked as present, there are no candidates to evaluate for evidence strength or to include in the final outcomes list."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_023",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no evidence of any outcomes (all outcomes marked as \"present\": false). The text section described only administrative and financial arrangements, project management activities, and internal procedural matters—not changes, results, or outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_024",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "STRATEGIC CONSIDERATIONS"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "The SOURCE_TEXT contains only a section header (\"STRATEGIC CONSIDERATIONS\") with no substantive content. Both the Immediate Outcomes analysis and Intermediate Outcomes analysis found no evidence for any outcome types. Without descriptive text documenting changes, results, or effects, no outcomes can be coded or retained."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_025",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "9. Were the risk mitigation strategies outlined in the Project Approval Document effective? Were there any unanticipated risks that affected the project?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. The only outcome identified in the immediate analysis (Equitable Partnerships and Networks) was marked with weak evidence strength and therefore excluded per Rule 2. The intermediate analysis found no present outcomes. The text section describes project management activities and challenges rather than achieved outcomes with sufficient evidence of change."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_026",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "10. Are there any lessons arising from the assessment and management of research ethics in the project? You may wish to comment on institutional ethics review process efficacy and capacities; institutional and research team ethics oversight throughout the project; ethics training in the project; role of the IDRC program team and ACRE as appropriate; unforeseen ethical issues and how they were managed."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found no present outcomes in the source text, which contains only the procedural response \"Nothing in particular\" to a question about research ethics lessons. The text provides no evidence of any changes in knowledge, capacity, partnerships, policy influence, practice adoption, or any other outcome type."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_027",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "PROJECT COMPLETION REPORT"
+        },
+        {
+          "level": 2,
+          "text": "Program Leader / Manager comments"
+        }
+      ],
+      "source_pages": [
+        10
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The project produced an inclusive approach to understanding value chain challenges in Morocco that informed government decision-makers' strategy and investments, representing an improved understanding of food system issues and policy solutions among government actors.",
+          "quote": "Morocco had interesting and important outcomes and learning in terms of an inclusive approach to understanding the challenges in the value chain and informing government strategy and investments.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_027",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader / Manager comments"
+            }
+          ],
+          "source_pages": [
+            10
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "In Morocco, the project's inclusive approach to understanding value chain challenges directly informed government strategy and investments, representing a clear intermediate outcome where project evidence influenced government policy planning and resource allocation decisions.",
+          "quote": "Morocco had interesting and important outcomes and learning in terms of an inclusive approach to understanding the challenges in the value chain and informing government strategy and investments.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_027",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "PROJECT COMPLETION REPORT"
+            },
+            {
+              "level": 2,
+              "text": "Program Leader / Manager comments"
+            }
+          ],
+          "source_pages": [
+            10
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_028",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The initiative generated insights that have the potential to inform future initiatives in Morocco and Senegal. The CRSF Director explicitly acknowledges these insights as project achievements, representing knowledge production on climate resilience and food systems, though details are limited.",
+          "quote": "This initiative has generated good insights that have the potential to inform future initiatives both in Morocco and Senegal.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_028",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "Only one outcome met the inclusion criteria. Knowledge Production (immediate) was retained with moderate evidence strength because the Director explicitly mentions insights/knowledge generation as an achievement. However, the evidence is limited—the text is brief, general, and incomplete (ends mid-sentence). No intermediate outcomes were supported: the text describes only potential to inform future initiatives (aspirational language) rather than actual changes in policy, practice, or other intermediate-level outcomes. The incomplete nature of the source text suggests additional outcomes may have been described in sections not provided for analysis."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_029",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        },
+        {
+          "level": 2,
+          "text": "Morrocco"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed and implemented irrigated production systems for fodder production involving smallholder dairy farmers. This represents the development and testing of climate adaptation innovations with vulnerable communities in food systems.",
+          "quote": "The development of a stable and increased fodder production, supported by irrigatedproduction systems",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_029",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            },
+            {
+              "level": 2,
+              "text": "Morrocco"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Government agencies demonstrated improved understanding of climate adaptation and dairy value chain solutions, evidenced by their active engagement and ownership. This indicates decision-makers have developed sufficient understanding of the issues to plan for sustainability and upscaling.",
+          "quote": "Stimulating active government agencies' engagement which represents a gage of ownership and a pathway to sustainability and upscale of the project findings and recommendations",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_029",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            },
+            {
+              "level": 2,
+              "text": "Morrocco"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The establishment of six cooperatives (five for production, one for processing) created collaborative partnerships among dairy value chain actors. The emphasis on 'inclusive' suggests equity considerations in these network structures.",
+          "quote": "The structuration of an inclusive dairy value chain through establishment of six cooperatives (five for milk production and one for mil processing)",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_029",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            },
+            {
+              "level": 2,
+              "text": "Morrocco"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Practice",
+          "justification": "Farmers and value chain actors adopted innovations including irrigated fodder production systems and organized through cooperatives for milk production and processing. This represents concrete changes in practice that promote climate resilience in food systems.",
+          "quote": "The structuration of an inclusive dairy value chain through establishment of six cooperatives (five for milk production and one for mil processing)",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_029",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            },
+            {
+              "level": 2,
+              "text": "Morrocco"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "All four outcomes have moderate evidence strength and meet inclusion criteria. The same cooperative establishment supports both Equitable Partnerships (immediate) and Informing Practice (intermediate), as it represents both the formation of collaborative networks and the adoption of new organizational practices. The irrigated production systems support both Development and Testing of Innovations (immediate, focusing on the development aspect) and Informing Practice (intermediate, focusing on farmer adoption). All outcomes are directly supported by concrete changes described in the text affecting smallholder farmers and government agencies."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_030",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Director comments"
+        },
+        {
+          "level": 2,
+          "text": "Senegal:"
+        }
+      ],
+      "source_pages": [
+        11
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced research evidence on the Senegal cow milk value chain, identifying weaknesses that can inform future government interventions in sectors with high potential for women's economic empowerment and climate change adaptation. This represents high-quality, southern-based research on climate and food systems.",
+          "quote": "Identification of several weaknesses in the Senegal cow milk value chain that can inform future government interventions in the dairy production and processing industry: two sectors with high potential for women economic empowerment and climate change adaptation.",
+          "chunk_id": "109471-PCR-Morocco&Senegal[1]_030",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Director comments"
+            },
+            {
+              "level": 2,
+              "text": "Senegal:"
+            }
+          ],
+          "source_pages": [
+            11
+          ]
+        }
+      ],
+      "notes": "After applying resolution rules: Knowledge Production (immediate) had strong evidence and was retained. Informing Policy (intermediate) was excluded due to weak evidence strength—the text describes only potential to inform future interventions rather than actual policy influence or adoption. No duplication or overlap was found between the two analyses."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_031",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Distribution list"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "This section is purely administrative content (a distribution list) with no substantive project information. Both immediate and intermediate analyses confirmed that no outcomes are present. All outcome types were marked as absent in both analyses, as the section contains no evidence of project activities, outputs, or changes in knowledge, policy, practice, partnerships, capacity, or leadership."
+    },
+    {
+      "chunk_id": "109471-PCR-Morocco&Senegal[1]_032",
+      "document_name": "109471-PCR-Morocco&Senegal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Distribution list"
+        },
+        {
+          "level": 2,
+          "text": "Notes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes were identified in either the immediate or intermediate analyses. Both analyses confirmed that the SOURCE_TEXT contained only administrative notes about document formatting and confidentiality, with no substantive content describing project activities, outputs, or outcomes. Therefore, no outcomes meet the inclusion criteria (present: true with sufficient evidence strength)."
+    }
+  ]
+}

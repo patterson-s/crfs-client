@@ -1,0 +1,935 @@
+{
+  "document_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]",
+  "timestamp": "20251113_175155",
+  "total_chunks": 24,
+  "chunks": [
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_000",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Résumé du projet"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "Both IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS agree that this text is a project summary/proposal describing objectives and planned activities rather than a completion report documenting achieved outcomes. While IMMEDIATE_ANALYSIS marked \"Knowledge Production\" as present, the justification acknowledges this appears to be a \"planned outcome rather than an achieved one.\" The text uses prospective language (\"L'objectif de ce projet est de produire\" = \"The objective of this project is to produce\") indicating intent rather than accomplishment. Following the resolution rules, outcomes must describe actual changes that have occurred, not intentions or planned activities. Therefore, no outcomes meet the inclusion criteria for this text section."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_001",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Résumé du projet"
+        },
+        {
+          "level": 2,
+          "text": "FAITS SAILLANTS DU PROJET"
+        }
+      ],
+      "source_pages": [
+        1
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced significant research outputs including increased knowledge on Senegalese diets and nutritional transition, a nationally representative database on food habits, and a reliable food composition table—all core knowledge products for climate-resilient food systems programming.",
+          "quote": "Le projet a significativement augmenté les connaissances sur les régimes alimentaires sénégalais, la transition nutritionnelle et les principaux moteurs de changements derrière cette transition. Il a également permis de développer une importante base de données nationalement représentative sur les habitudes alimentaires des Sénégalais, ainsi qu'une table de composition des aliments fiable et actuelle",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Résumé du projet"
+            },
+            {
+              "level": 2,
+              "text": "FAITS SAILLANTS DU PROJET"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "CRES created collaborative space for key actors including Hellen Keller International, UNICEF, FAO, World Food Programme, and Canadian Cooperation, alongside academic partners. Regional networking efforts further expanded collaborative capacity across West Africa to advance food systems knowledge and innovation.",
+          "quote": "l'équipe du CRES a montré sa capacité à créer l'espace nécessaire pour accueillir les collaborations d'un bon nombre d'acteurs clés, qui allaient assurer une plus grande portée et visibilité au projet au niveau national (notamment avec Hellen Keller International, I'UNICEF, la FAO, le Programme alimentaire mondial, et la Coopération Canadienne)",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Résumé du projet"
+            },
+            {
+              "level": 2,
+              "text": "FAITS SAILLANTS DU PROJET"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "CRES (a southern think tank) strengthened its leadership on food systems policies and transformation in African countries through regional networking and collaboration. This increased awareness of West African realities and possibilities in regional dialogues, demonstrating enhanced representation of southern perspectives in food systems discussions.",
+          "quote": "La conduite du projet a permis au CRES de renforcer son leadership ainsi que celui de ses partenaires en matière de politiques et de transformation des systèmes alimentaires dans les pays d'Afrique. Le think tank et ses partenaires ont rejoint les efforts de réseautage et de collaboration au sein de la région, ce qui a permis d'accroître la sensibilisation aux réalités de l'Afrique occidentale",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Résumé du projet"
+            },
+            {
+              "level": 2,
+              "text": "FAITS SAILLANTS DU PROJET"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "CRES strengthened its leadership and influence in national, regional, and international policy dialogues on food systems. The organization positioned itself favorably with key government actors (Ministry of Health), created collaboration spaces with multiple development partners, and joined regional networks that increased awareness of West African realities in policy debates.",
+          "quote": "La conduite du projet a permis au CRES de renforcer son leadership ainsi que celui de ses partenaires en matière de politiques et de transformation des systèmes alimentaires dans les pays d'Afrique. Le think tank et ses partenaires ont rejoint les efforts de réseautage et de collaboration au sein de la région, ce qui a permis d'accroître la sensibilisation aux réalités de l'Afrique occidentale et aux possibilités de transformation et de succès de santé publique qu'elles ont à offrir.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_001",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Résumé du projet"
+            },
+            {
+              "level": 2,
+              "text": "FAITS SAILLANTS DU PROJET"
+            }
+          ],
+          "source_pages": [
+            1
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_002",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "EXTRANTS DE RECHERCHE"
+        }
+      ],
+      "source_pages": [
+        2
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced multiple high-quality research outputs including technical reports on household consumption patterns, food distribution circuits, sociocultural factors in food choices, and price/income elasticity of food demand in Senegal. These research products explicitly aim to inform food systems, nutrition, and public health policy solutions in a southern context.",
+          "quote": "L'hétérogénéité de la sensibilité de la demande de biens alimentaires nutritifs et non nutritifs aux prix et aux revenus des ménages sénégalais (FTR, Annex 4), qui évalue l'élasticité de la demande de certains aliments, permettant d'orienter l'adoption de politiques fiscales visant à promouvoir une alimentation saine une santé publique accrue.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_002",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "EXTRANTS DE RECHERCHE"
+            }
+          ],
+          "source_pages": [
+            2
+          ]
+        }
+      ],
+      "notes": "After applying resolution rules, only one outcome met the inclusion criteria. The Knowledge Production immediate outcome had strong evidence with clear research outputs described. No intermediate outcomes were present in either analysis—both analyses confirmed that while the text mentions potential policy applications, there is no evidence of actual policy adoption, practice change, or systemic transformation. The text describes outputs and deliverables rather than changes in decision-making, behavior, or systems."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_003",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the immediate and intermediate analyses found that the source text contains only a procedural response (\"Ne s'applique pas\" / \"Not applicable\") to a question about output quality issues. The text describes no changes, results, or outcomes at either the immediate or intermediate level."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_004",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "RÉ́SULTATS DU PROJET"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found that the SOURCE_TEXT contained only a section header \"RÉSULTATS DU PROJET\" (Project Results) with no substantive content describing any outcomes, changes, or results. Without descriptive text, no Immediate or Intermediate Outcomes can be identified or supported."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_005",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "4. Comment le projet a-t-il contribué au champ d'étude ou de recherche ?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After applying the resolution rules, no outcomes meet the criteria for inclusion. The only outcome identified in the immediate analysis was \"Knowledge Production\" with moderate evidence strength. However, upon closer examination, the justification reveals that the text uses past tense (\"était nécessaire\" = \"was necessary\") to describe why a study was needed, but does not explicitly confirm that the study was completed or provide concrete evidence of knowledge production outputs. The text is primarily context-setting and problem justification rather than describing achieved results. Since the moderate evidence does not clearly link a concrete change to the outcome definition (Rule 2), and the quote references the need for research rather than its completion, this outcome is excluded. No intermediate outcomes were identified as present in the intermediate analysis."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_006",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "Principales constations scientifiques :"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found that the SOURCE_TEXT contained only a section heading in French (\"Principales constations scientifiques:\" / \"Main scientific findings:\") with no substantive content. Without any actual text describing outcomes, changes, or results, it is impossible to identify evidence of any Immediate or Intermediate Outcomes. All outcome types were marked as \"present: false\" in both analyses."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_007",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "1. Diagnostique du système alimentaire sénégalais"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced multiple high-quality research outputs on Senegal's food system, including a comprehensive national dietary survey, a detailed food composition table previously lacking in the country and region, and a model food basket analyzing optimal nutrition at acceptable cost. These outputs directly support evidence-based food system policy decisions.",
+          "quote": "l'équipe a pu formuler un panier alimentaire modèle qui offre autant une quantité optimale de nutriments qu'un coût acceptable, qui formera la base des recommandations gouvernementales concernant les mesures à prendre pour favoriser l'accès à la population à une alimentation saine",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "1. Diagnostique du système alimentaire sénégalais"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The model food basket developed from the project's research is being integrated into government policy frameworks and will form the basis of official recommendations on measures to promote population access to healthy food. This represents the project's evidence informing policy development related to healthy, sustainable, and inclusive food systems.",
+          "quote": "l'équipe a pu formuler un panier alimentaire modèle qui offre autant une quantité optimale de nutriments qu'un coût acceptable, qui formera la base des recommandations gouvernementales concernant les mesures à prendre pour favoriser l'accès à la population à une alimentation saine.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_007",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "1. Diagnostique du système alimentaire sénégalais"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "The \"Improved Understanding of Climate and Food System Issues and Policy Solutions\" immediate outcome was excluded because the evidence was rated moderate and the text describes the potential for improving understanding (the research will form the basis for recommendations) rather than explicitly describing that decision-makers' understanding has already been improved. Two outcomes are retained: (1) Knowledge Production (immediate) with strong evidence of concrete research outputs, and (2) Informing Policy (intermediate) with moderate but acceptable evidence showing integration into government policy frameworks, despite the future tense indicating the policy process is ongoing rather than complete."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_008",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+        },
+        {
+          "level": 2,
+          "text": "2. Analyse des circuits de distribution et les pratiques d'achats"
+        }
+      ],
+      "source_pages": [
+        3
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The study produced southern-based research evidence on food distribution channels and consumer purchasing practices in Senegal, including quantitative findings (e.g., 60% of foods in traditional markets are minimally processed) and analysis of socio-economic factors affecting food systems.",
+          "quote": "L'étude a permis de déterminer la disponibilité d'aliments sains et malsains dans les circuits de distribution et les pratiques d'achat des consommateurs sénégalais, expliqués par des facteurs socio-économiques.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "2. Analyse des circuits de distribution et les pratiques d'achats"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers gained improved understanding of socio-economic factors influencing food habits and potential policy solutions, including regulation of modern retail, protection of traditional markets, and control of product composition through labeling and advertising regulations.",
+          "quote": "Cette meilleure compréhension des facteurs socio-économiques influant sur les habitudes alimentaires servira d'outil à la mise en œuvre de politiques appropriées axées par exemple, sur la réglementation des lieux de vente modernes, la protection et promotion des lieux de vente traditionnels et le contrôle de la composition des produits, notamment par l'étiquetage et la réglementation relative à la publicité sur les produits alimentaires.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_008",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. S'il y a lieu, donner les raisons pour lesquelles les extrants n'ont pas vu le jour ou étaient de piètre qualité."
+            },
+            {
+              "level": 2,
+              "text": "2. Analyse des circuits de distribution et les pratiques d'achats"
+            }
+          ],
+          "source_pages": [
+            3
+          ]
+        }
+      ],
+      "notes": "Two immediate outcomes retained with strong evidence. No intermediate outcomes met inclusion criteria: the text describes potential future policy use rather than actual policy adoption or implementation. All other outcome types showed no evidence of presence in both analyses."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_009",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. Analyse des facteurs socioculturels dans les choix alimentaires des femmes et des hommes sénégalais"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The text describes detailed research findings on Senegalese people's food perceptions, women's understanding of healthy eating, knowledge gaps regarding nutritional values, and cultural factors associated with gender in dietary choices. This represents high-quality, evidence-based research on food systems with explicit attention to gender and equity dimensions.",
+          "quote": "Les résultats révèlent que les Sénégalais en général perçoivent la nourriture comme un moyen de satisfaire un besoin physiologique avant tout et qu'ils accordent une priorité à son goût plaisant. Étant donné que les tâches liées à l'alimentation sont principalement confiées aux femmes, leur perception d'une alimentation saine a été attentivement sondée.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_009",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. Analyse des facteurs socioculturels dans les choix alimentaires des femmes et des hommes sénégalais"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "One immediate outcome retained. Knowledge Production has strong evidence through explicit research findings on food perceptions, nutritional knowledge, and gender-related cultural factors in Senegal. The 'Improved Understanding of Climate and Food System Issues and Policy Solutions' outcome was excluded because it had only moderate evidence and was based on inference from a policy recommendation rather than documented change in decision-makers' understanding. No intermediate outcomes were supported by the text—the recommendation for nutritional education represents a research output rather than evidence of actual policy adoption or implementation."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_010",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "3. Analyse des facteurs socioculturels dans les choix alimentaires des femmes et des hommes sénégalais"
+        },
+        {
+          "level": 2,
+          "text": "4. Simulation des politiques de taxation et de subvention sur les prix des aliments : sensibilité de la demande alimentaire aux changements de prix et de revenus et son influence les habitudes alimentaires"
+        }
+      ],
+      "source_pages": [
+        4
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The research produced simulation-based evidence on how taxation and subsidy policies affect food demand, dietary patterns, and nutritional outcomes. This knowledge explicitly addresses policy solutions for healthier and more sustainable food systems.",
+          "quote": "Les simulations montrent que l'introduction de taxes sur les aliments malsains, notamment ceux à haute teneur en sel, sucre et matières grasses, permettrait de réduire leur consommation et d'augmenter celle des aliments sains comme les légumes, les fruits, les noix et graines et les laits.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_010",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "3. Analyse des facteurs socioculturels dans les choix alimentaires des femmes et des hommes sénégalais"
+            },
+            {
+              "level": 2,
+              "text": "4. Simulation des politiques de taxation et de subvention sur les prix des aliments : sensibilité de la demande alimentaire aux changements de prix et de revenus et son influence les habitudes alimentaires"
+            }
+          ],
+          "source_pages": [
+            4
+          ]
+        }
+      ],
+      "notes": "After applying resolution rules: The immediate outcome \"Knowledge Production\" has strong evidence and is clearly supported. The intermediate outcome \"Informing Policy\" was rated moderate and was excluded because the text describes simulation findings and research outputs rather than concrete evidence that decision-makers have actually been informed or that policy adoption is underway. The text represents knowledge generation (immediate) but does not demonstrate the next step of policy influence (intermediate)."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_011",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "After reviewing both the IMMEDIATE_ANALYSIS and INTERMEDIATE_ANALYSIS, no outcomes meet the inclusion criteria. Both analyses consistently found that no immediate or intermediate outcomes are present in this PCR text section. The section describes only internal project management decisions—reductions in effort on certain objectives, increased focus on others, and budget reallocations—which are administrative/operational adjustments rather than evidence of actual outcomes. There are no descriptions of changes in knowledge, capacity, understanding, partnerships, policy influence, practice changes, gender transformations, or leadership that would qualify as either immediate or intermediate outcomes. Therefore, the final outcomes list is empty."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_012",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+        },
+        {
+          "level": 2,
+          "text": "6. En quoi ce projet a-t-il contribué à un ou à plusieurs objectifs stratégiques du CRDI ?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes could be retained. Both the immediate and intermediate analyses confirm that the SOURCE_TEXT contains only a section header/prompt in French (question #6) asking how the project contributed to IDRC strategic objectives, with no actual substantive content, narrative, or data describing any changes, results, or outcomes. All outcome types were marked as not present in both analyses. Therefore, no outcomes meet the inclusion criteria."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_013",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+        },
+        {
+          "level": 2,
+          "text": "Savoir et changements positifs à grande échelle"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced new research evidence on the relationship between food/diet and non-communicable diseases in Senegal, filling an important evidence gap in Africa where such studies were scarce. This represents southern-based research on food systems and health outcomes.",
+          "quote": "Les travaux qui ont été menés sur la relation entre l'alimentation et la montée des prévalences des MNT au Sénégal ont fourni de nouvelles connaissances, qui sont venues enrichir celles que le Centre avait commencé à soutenir en Afrique, qui souffrait encore d'une importante rareté de travaux dans ce domaine au moment de l'élaboration du projet.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Savoir et changements positifs à grande échelle"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Key decision-makers in Senegal used the research data and results to inform a research agenda and national policy formulation related to food and health, demonstrating improved understanding of food system issues and policy solutions among these actors.",
+          "quote": "Les données et résultats produits ont permis à plusieurs acteurs clés au Sénégal d'informer un agenda de recherche et la formulation de politiques nationales.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Savoir et changements positifs à grande échelle"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Informing Policy",
+          "justification": "The data and results produced by the project enabled key actors in Senegal to inform national policy formulation on nutrition and non-communicable diseases, representing integration of research evidence into policy frameworks at the national level.",
+          "quote": "Les données et résultats produits ont permis à plusieurs acteurs clés au Sénégal d'informer un agenda de recherche et la formulation de politiques nationales.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_013",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Savoir et changements positifs à grande échelle"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_014",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+        },
+        {
+          "level": 2,
+          "text": "Forger les chefs de file"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project recruited and strengthened the research capacity of eight researchers (five senior and three junior) at CRES, a southern-based research organization in Africa, in an emerging field. This represents concrete capacity building that strengthens African researchers' ability to contribute diverse southern perspectives on food systems.",
+          "quote": "Le projet a permis de recruter une équipe de huit chercheurs et chercheuses (cinq seniors et trois juniors) et de renforcer leurs capacités de recherche dans ce domaine essentiel mais encore émergent en Afrique.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_014",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Forger les chefs de file"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "After filtering by evidence strength and applying resolution rules: (1) \"Knowledge Production\" was excluded because the evidence is moderate and describes only the creation of databases (research infrastructure) rather than actual research outputs or knowledge produced; (2) \"Improved Understanding of Climate and Food System Issues and Policy Solutions\" was excluded because the evidence is moderate and only describes making databases available to decision-makers to encourage future research, not demonstrated improvement in their understanding; (3) \"Strengthening Diverse Southern Perspectives\" was retained as it has strong evidence and clearly describes concrete capacity building of southern researchers. No intermediate outcomes were identified in either analysis, so none are included in the final list."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_015",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+        },
+        {
+          "level": 2,
+          "text": "Partenaire de choix"
+        }
+      ],
+      "source_pages": [
+        5,
+        6
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project explicitly aimed to produce a solid evidence base on food systems in Senegal to support public intervention for universal access to healthy food, directly aligning with southern-based research production on climate-resilient food systems.",
+          "quote": "L'objectif général du projet est de produire une base solide de données probantes sur laquelle peut être bâtie une intervention publique forte pour un accès universel à une alimentation saine au Sénégal.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Partenaire de choix"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project connected recipients from various projects to enhance multidisciplinary approaches and increase programming impacts in the sub-region, as evidenced by new collaborative projects being developed with the Rockefeller Foundation under the Climate-Resilient Food Systems division.",
+          "quote": "Le projet a aidé à mettre les récipiendaires de divers projets en relation afin de bonifier les approches multidisciplinaires et d'augmenter les incidences de la programmation du Centre dans la sous-région, comme le témoigne les nouveaux projets en cours d'élaboration sous la division des Systèmes alimentaires résilients au climat, en partenariat avec la Fondation Rockefeller.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Partenaire de choix"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "New projects are being developed in partnership with the Rockefeller Foundation under the Climate-Resilient Food Systems division, representing additional financial resources mobilized as a result of the project's work in connecting actors and strengthening the knowledge base.",
+          "quote": "comme le témoigne les nouveaux projets en cours d'élaboration sous la division des Systèmes alimentaires résilients au climat, en partenariat avec la Fondation Rockefeller.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_015",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "5. En quoi les résultats atteints se distinguent-ils des résultats escomptés? Pour quels motifs les choses se sont-elles passées ainsi?"
+            },
+            {
+              "level": 2,
+              "text": "Partenaire de choix"
+            }
+          ],
+          "source_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_016",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. The SOURCE_TEXT contains only a section header (\"CONSIDÉRATIONS D'ORDRE STRATÉGIQUE\" / \"Strategic Considerations\") with no substantive content. Both the Immediate and Intermediate analyses confirmed that there is no descriptive text, discussion of changes, activities, or outcomes to analyze. Without any actual content, it is impossible to identify or support any Immediate or Intermediate Outcomes."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_017",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+        },
+        {
+          "level": 2,
+          "text": "9. Les stratégies d'atténuation des risques décrites dans le document d'approbation de projet ont-elles été efficaces ? Des risques imprévus ont-ils modifié le projet ?"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Development and Testing of Innovations",
+          "justification": "The project developed methodological tools for a national survey through a participatory process that was extended to allow all interested stakeholders to participate. This represents co-creation of an innovation (survey methodology) with meaningful engagement of diverse parties.",
+          "quote": "le projet a généré un tel intérêt que les lenteurs ont plutôt été dues au besoin d'échelonner le processus d'élaboration des outils méthodologiques de l'enquête national sur plusieurs mois supplémentaires, afin de permettre à toutes les parties intéressées d'y prendre part.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_017",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "9. Les stratégies d'atténuation des risques décrites dans le document d'approbation de projet ont-elles été efficaces ? Des risques imprévus ont-ils modifié le projet ?"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "A multi-sector advisory committee was established with representatives from both public and private sectors to support the project's work. This represents the formation of a multi-stakeholder network around the project's objectives.",
+          "quote": "ceux notés lors de l'approbation concernaient les lenteurs attendues en cours de route, principalement en ce qui a trait à la désignation de représentants des secteurs publics et privés au comité consultatif et à ses activés associées",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_017",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "9. Les stratégies d'atténuation des risques décrites dans le document d'approbation de projet ont-elles été efficaces ? Des risques imprévus ont-ils modifié le projet ?"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_018",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+        },
+        {
+          "level": 2,
+          "text": "10. Y a-t-il des leçons qui découlent de l'évaluation et de la gestion de l'éthique de recherche relatives au projet ? Il est possible de formuler des commentaires sur l'efficacité et la capacité du processus d'évaluation de l'éthique institutionnelle; la surveillance de l'éthique institutionnelle et de l'éthique de l'équipe de recherche tout au long du projet; la formation en éthique dans le cadre du projet; le rôle de l'équipe de programme du CRDI et du Comité consultatif sur l'éthique de la recherche, le cas échéant; les questions imprévues d'ordre éthique et la façon dont elles ont été traitées."
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate Outcomes analysis and the Intermediate Outcomes analysis found no outcomes present in this text section. The section describes only procedural and administrative activities related to research ethics approval, with no evidence of any changes in knowledge, capacity, understanding, partnerships, policy, practice, gender equality transformations, or southern leadership that would constitute either immediate or intermediate outcomes."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+        },
+        {
+          "level": 2,
+          "text": "Observations du chef ou du gestionnaire de programme"
+        }
+      ],
+      "source_pages": [
+        7
+      ],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project produced high-quality, southern-based research on food systems, nutrition transitions, and health through CRES (a respected African think tank in Senegal), addressing a dearth of evidence in West Africa and bolstering understanding of the Senegalese diet and nutrition transition drivers.",
+          "quote": "The results from this project have bolstered understanding of the Senegalese diet, the nutrition transition, and the economic and policy drivers of this transition.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "Decision-makers and partners gained enhanced understanding of food system challenges and policy-relevant evidence, with CRES now positioned to provide reliable evidence for policy discourse with nutrition and health partners including University of Cheikh Anta Diop.",
+          "quote": "The project has positioned them well with other nutrition and health partners (namely the nutrition department at University of Cheikh Anta Diop) to provide reliable evidence for policy discourse and to facilitate that discourse as they have on other issues in Senegal and across the region",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Equitable Partnerships and Networks",
+          "justification": "The project strengthened equitable partnerships between southern organizations (CRES and UCAD), enabling Senegalese leadership within the region on food systems and population health through regional collaboration and networking.",
+          "quote": "Ultimately, this project, along with new projects running in parallel with UCAD are providing for Senegalese leadership within the region on food systems and population health. They form part of regional collaboration and networking and give important profile to the realities and possibilities in West Africa",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Strengthening Diverse Southern Perspectives",
+          "justification": "The project increased visibility and representation of West African perspectives in food systems dialogues, giving profile to regional realities and possibilities to international partners like Rockefeller who had limited prior engagement in West Africa.",
+          "quote": "They form part of regional collaboration and networking and give important profile to the realities and possibilities in West Africa, to our partners like Rockefeller and others who have had limited engagement in the region to date.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Financial Resources Mobilized",
+          "justification": "The initial project led to mobilization of additional financial support for follow-on work, with the CCHeFS initiative supporting a subsequent CRES project to take policy prioritization further in partnership with UCAD.",
+          "quote": "The CCHeFS initiative is now supporting a subsequent CRES project that will take the policy prioritisation further, in concert with UCAD.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        },
+        {
+          "outcome_time": "intermediate",
+          "outcome_type": "Southern Voice and Leadership",
+          "justification": "CRES and UCAD demonstrated increased influence and leadership in regional and international dialogues on food systems and population health, with Senegalese organizations providing regional leadership and gaining profile with international partners who had limited prior West African engagement.",
+          "quote": "Ultimately, this project, along with new projects running in parallel with UCAD are providing for Senegalese leadership within the region on food systems and population health. They form part of regional collaboration and networking and give important profile to the realities and possibilities in West Africa, to our partners like Rockefeller and others who have had limited engagement in the region to date.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_019",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "CONSIDÉRATIONS D'ORDRE STRATÉGIQUE"
+            },
+            {
+              "level": 2,
+              "text": "Observations du chef ou du gestionnaire de programme"
+            }
+          ],
+          "source_pages": [
+            7
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_020",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du directeur"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Knowledge Production",
+          "justification": "The project developed tools and methods to analyze food systems and proposed innovative solutions based on local needs, representing the production of southern-based research evidence on food systems in Senegal. This meets the definition of increased production of high-quality, southern-based research.",
+          "quote": "Le projet a permis de développer des outils et des méthodes pour analyser les systèmes alimentaires, de proposer des solutions innovantes basées sur les besoins locaux",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": []
+        },
+        {
+          "outcome_time": "immediate",
+          "outcome_type": "Improved Understanding of Climate and Food System Issues and Policy Solutions",
+          "justification": "The project contributed to understanding food systems in Senegal and their public health effects, highlighting opportunities and challenges for promoting healthy and sustainable diets while considering economic, social, cultural, and political dimensions. This represents improved understanding of food system issues among relevant stakeholders.",
+          "quote": "Le projet a contribué à la compréhension des systèmes alimentaires au Sénégal et de leurs effets sur la santé publique. Il a mis en évidence les opportunités et les défis pour promouvoir une alimentation saine et durable, en tenant compte des dimensions économiques, sociales, culturelles et politiques.",
+          "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_020",
+          "heading_path": [
+            {
+              "level": 1,
+              "text": "Observations du directeur"
+            }
+          ],
+          "source_pages": []
+        }
+      ],
+      "notes": "After applying the resolution rules, only two immediate outcomes with strong evidence were retained. The two outcomes with weak evidence ('Development and Testing of Innovations' and 'Equitable Partnerships and Networks') were excluded because their justifications lacked explicit evidence of key definitional elements (vulnerable group involvement in co-creation, and equitable nature of partnerships). No intermediate outcomes were identified in the intermediate analysis, so none were included in the final list."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_021",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du directeur"
+        },
+        {
+          "level": 2,
+          "text": "Mesures à prendre/Prochaines étapes"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes had sufficient evidence to be retained. Both the Immediate and Intermediate analyses found no outcomes present in the source text. The text is a brief administrative section in French (\"Measures to take/Next steps\") that simply states \"No measures to highlight\" (Aucune mesure à souligner), containing no substantive content describing any changes, results, or outcomes."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_022",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations du directeur"
+        },
+        {
+          "level": 2,
+          "text": "Liste de distribution"
+        }
+      ],
+      "source_pages": [
+        8
+      ],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the immediate and intermediate analyses found no outcomes present in this text section. The section contains only administrative information (a distribution list for the report) with no evidence of any immediate or intermediate outcomes."
+    },
+    {
+      "chunk_id": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1]_023",
+      "document_name": "PCR_109097_Comprendre_les_systèmes_alimentaires_changeants_afin_de_diminuer_le_triple_fardeau_nutritionnel_au_Sénégal[1].pdf",
+      "heading_path": [
+        {
+          "level": 1,
+          "text": "Observations"
+        }
+      ],
+      "source_pages": [],
+      "final_outcomes": [],
+      "notes": "No outcomes met the inclusion criteria. Both the Immediate and Intermediate analyses found no outcomes present in the SOURCE_TEXT. The text contained only administrative instructions in French about document attachment procedures and confidentiality statements, with no substantive content describing program activities, changes, results, or outcomes at either the immediate or intermediate level."
+    }
+  ]
+}
